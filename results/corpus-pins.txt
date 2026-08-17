@@ -1,0 +1,4 @@
+nodegoat c5cb68a7084e4ae7dcc60e6a98768720a81841e8
+juice-shop 160f3062d6d7c30033ec505596b5b54d32932d8f
+benchproctor-release 2026.07.22
+benchproctor-repo 4fab1221316fca7a848bc663c86e6d13c8fe10fb

@@ -1,0 +1,5 @@
+tool,mode,corpus,corpus_sha,ground_truth,tp,fp,fn,precision,recall,f1,duration_ms,engine_tip,run_date,scoring,receipt
+VANTAGE,pattern,OWASP NodeGoat,c5cb68a7084e4ae7dcc60e6a98768720a81841e8,4,4,0,0,1.000,1.000,1.000,122,ac47fe09,2026-08-02,LINE_TOLERANCE=5 strict-suffix type-match,results/receipt-v2-matched-oss-2026-08-02.json
+VANTAGE,pattern,OWASP Juice Shop,160f3062d6d7c30033ec505596b5b54d32932d8f,9,8,11,1,0.421,0.889,0.571,212,ac47fe09,2026-08-02,LINE_TOLERANCE=5 strict-suffix type-match,results/receipt-v2-matched-oss-2026-08-02.json
+VANTAGE,semantic,OWASP NodeGoat,c5cb68a7084e4ae7dcc60e6a98768720a81841e8,4,4,3,0,0.571,1.000,0.727,,ac47fe09,2026-08-02,LINE_TOLERANCE=5 strict-suffix type-match,results/receipt-v2-matched-oss-2026-08-02.json
+VANTAGE,semantic,OWASP Juice Shop,160f3062d6d7c30033ec505596b5b54d32932d8f,9,5,17,4,0.227,0.556,0.323,,ac47fe09,2026-08-02,LINE_TOLERANCE=5 strict-suffix type-match,results/receipt-v2-matched-oss-2026-08-02.json
