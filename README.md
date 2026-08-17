@@ -35,13 +35,23 @@ from the TP/FP/FN columns above.
 > where the tainted value crosses 15 assignments before reaching `pug.compile` — not to raise
 > aggregate score. If you run `--semantic` expecting the pattern number, you will not get it.
 
-### Synthetic board
+### Synthetic board — reported, but not a capability claim
 
-Against BenchProctor quicktest, js-normal, and a **held-out** TypeScript set:
+Against BenchProctor quicktest, js-normal, and TypeScript sets, VANTAGE's JavaScript/TypeScript
+detectors reach **100% TPR / 0% FPR**.
 
-> **100% TPR · 0% FPR**
-
-Held-out means the set was not used during detector development.
+> **Read this number with the caveat attached, or don't read it.** Those detectors were developed
+> across roughly 58 tuning iterations measured against these boards — including sets we described
+> internally as "held out." A set you iterate against is no longer held out. The figure is an
+> honest measure of *how well the engine does the thing it was tuned to do*, and it is a weak
+> predictor of performance on code it has not seen.
+>
+> We know this because we measured it. When the same architecture was pointed at a genuinely
+> untuned corpus — a new language, held-out Flask — it scored **Youden +0.8%**, in the same range
+> as third-party tools on these synthetic sets. That result is published below.
+>
+> **The OWASP results are the ones to weigh.** NodeGoat and Juice Shop are real applications with
+> independent ground truth that no VANTAGE detector was fitted to.
 
 ### Scale and speed
 
@@ -136,11 +146,30 @@ result was inconvenient.
 
 Work in progress, listed so absence is not mistaken for completeness:
 
+### Python — early, and losing
+
+A Python front end exists and lowers into the same IR as JavaScript. It is **not competitive**
+and we are publishing that rather than waiting until it is.
+
+| Measure | Result |
+|---|---|
+| Held-out Flask quicktest | **Youden +0.8%** — TP 150 · FP 125 · FN 2,900 · TN 2,925 |
+| Bandit, same corpus | **Youden +8.1%** — roughly 10× better |
+| Python detector catalog | **38 lines**, against 415 for JavaScript |
+
+The scoring harness passed its positive control on this corpus before the number was taken
+(corrupt URI → 0, strip CWE → 0, line-shift unchanged), so the result is real and not an
+artifact. It reflects detector coverage, not a broken architecture — but a reason is not a
+defence. **On Python today, use Bandit.**
+
+### Other open runs
+
 | Run | Status |
 |---|---|
-| SonarQube, OWASP NodeGoat | Scored, **not gated**, no board number issued |
-| SonarQube, OWASP Juice Shop | **Blocked** — scanner JS/TS bridge unavailable under an amd64 image on arm64 |
-| Python, Go, Java front ends | Not started. Corpus ground truth exists; the engine does not yet |
+| SonarQube, both OWASP corpora | Scans complete; **no score** — its SARIF carries no structured CWE tags, so CWE-mode matching cannot grade it. No number issued. |
+| Bearer | **No score** — official SARIF v2.1.0 output emits 0 CWE identifiers. |
+| Go, Java front ends | Not started. Ground truth exists; the engine does not. |
+| C / C++ | Deliberately last. |
 
 ---
 
