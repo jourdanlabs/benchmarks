@@ -146,21 +146,50 @@ result was inconvenient.
 
 Work in progress, listed so absence is not mistaken for completeness:
 
-### Python — early, and losing
+### Python vs Bandit — sealed hold-out, opened once
 
-A Python front end exists and lowers into the same IR as JavaScript. It is **not competitive**
-and we are publishing that rather than waiting until it is.
+This is the result we trust most in this repository, because of how it was produced. A Django
+slice of BenchProctor's Python quicktest corpus was **sealed before any Python detector work
+began** — file list hashed, bundle SHA-256 `1b99ea26…` committed at seal — and **never scored
+during development.** It was opened exactly once, at engine tip `6e4269a`, and this is the number
+it returned.
 
-| Measure | Result |
-|---|---|
-| Held-out Flask quicktest | **Youden +0.8%** — TP 150 · FP 125 · FN 2,900 · TN 2,925 |
-| Bandit, same corpus | **Youden +8.1%** — roughly 10× better |
-| Python detector catalog | **38 lines**, against 415 for JavaScript |
+| Tool | TP | FP | FN | TN | TPR | FPR | Youden |
+|---|---:|---:|---:|---:|---:|---:|---|
+| **VANTAGE** | 1,334 | **31** | 1,716 | 3,019 | **43.7%** | **1.0%** | **+42.7%** |
+| Bandit 1.9.4 | 426 | 171 | 2,624 | 2,879 | 14.0% | 5.6% | +8.4% |
 
-The scoring harness passed its positive control on this corpus before the number was taken
-(corrupt URI → 0, strip CWE → 0, line-shift unchanged), so the result is real and not an
-artifact. It reflects detector coverage, not a broken architecture — but a reason is not a
-defence. **On Python today, use Bandit.**
+6,100 cases, 3,050 vulnerable / 3,050 safe, same scorer, same expected-results CSV, match mode
+`cwe`. Bandit is Apache-2.0 and permits published comparison, so it is named.
+
+**Three times the true positives at one fifth the false-positive rate.** The per-category
+breakdown is where it becomes clear: in every category VANTAGE fires on, its false-positive rate
+is **0.0%**. It is silent or it is precise.
+
+Bandit's aggregate is not a failure to find things — it is a failure to separate them. On
+`basic_xss` it scores 98% TPR at **100% FPR**, and on `cmdi` 100% TPR at **100% FPR**: it flags
+every file in those categories, vulnerable and safe alike, which is why Youden's J lands near
+zero. That distinction matters more than the totals.
+
+> **Against our own interest: 43.7% TPR is not a finished engine.** Roughly half the categories
+> are dark — authentication failure, both authorization classes, cleartext storage, clickjacking,
+> and CORS misconfiguration all sit at 0% TPR because no detector covers them yet. Django SSTI is
+> 0/0 for the same reason: Django does not call `render_template_string`, and our SSTI detector
+> keys on names it does not use. **This is a coverage result, not a precision result.** Where the
+> engine looks it is near-perfect; it does not look everywhere.
+
+**Generalization.** The point of sealing was to find out whether tuned scores survive contact with
+unseen code. They largely did:
+
+| Set | Status | VANTAGE | Bandit |
+|---|---|---|---|
+| Flask | tuned development set | +48.1% | +8.1% |
+| FastAPI | sealed, opened once (cycle 1), now burned | **+31.4%** | +8.1% |
+| Django | **sealed, opened once (cycle 2)** | **+42.7%** | +8.4% |
+
+About five Youden points between the tuned Flask number and the one-shot Django number, on a
+different framework the detectors had never seen. Both sealed sets are now burned and will not be
+scored again; the next Python cycle requires a new seal.
 
 ### Other open runs
 

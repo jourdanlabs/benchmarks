@@ -1,0 +1,163 @@
+Mode: filename + CWE-aware matching
+
+==============================================================================
+CATEGORY-AVERAGED SCORING (macro-averaged)
+==============================================================================
+
+Each category is weighted equally regardless of test count.
+Each category is scored independently and averaged.
+
+Category         CWE        TPR     FPR   Score
+--------------------------------------------------
+argument_injection 88        0.0%    0.0%   +0.0%
+authnfailure     287       0.0%    0.0%   +0.0%
+authzfailure     862       0.0%    0.0%   +0.0%
+authzincorrect   863       0.0%    0.0%   +0.0%
+basic_xss        80       98.0%  100.0%   -2.0%
+cleartextstorage 312       0.0%    0.0%   +0.0%
+cleartexttransmit 319       0.0%    0.0%   +0.0%
+clickjacking     1021      0.0%    0.0%   +0.0%
+cloud_ssrf_metadata 918       0.0%    0.0%   +0.0%
+cmdi             78      100.0%  100.0%   +0.0%
+codeinj          94        0.0%    0.0%   +0.0%
+cookie_no_httponly 1004      0.0%    0.0%   +0.0%
+cookie_no_samesite 1275      0.0%    0.0%   +0.0%
+corsmisconfig    942       0.0%    0.0%   +0.0%
+credprotection   522       0.0%    0.0%   +0.0%
+crlfinjection    93        0.0%    0.0%   +0.0%
+csrf             352       0.0%    0.0%   +0.0%
+csv_injection    1236      0.0%    0.0%   +0.0%
+dataintegrity    345       0.0%    0.0%   +0.0%
+debug_code_production 489       0.0%    0.0%   +0.0%
+default_credentials 1392      0.0%    0.0%   +0.0%
+deserial         502      58.0%    0.0%  +58.0%
+directory_listing_exposure 209       0.0%    0.0%   +0.0%
+el_injection     917       0.0%    0.0%   +0.0%
+errormessage     209       0.0%    0.0%   +0.0%
+eval_injection   95        0.0%    0.0%   +0.0%
+fileupload       434       0.0%    0.0%   +0.0%
+genericcmdi      77        0.0%    0.0%   +0.0%
+hardcoded_crypto_key 321       0.0%    0.0%   +0.0%
+hardcodedcreds   798       0.0%    0.0%   +0.0%
+idor             639       0.0%    0.0%   +0.0%
+infodisclosure   200       0.0%    0.0%   +0.0%
+inputval         20        0.0%    0.0%   +0.0%
+intoverflow      190       0.0%    0.0%   +0.0%
+ldapi            90        0.0%    0.0%   +0.0%
+loginjection     117       0.0%    0.0%   +0.0%
+missing_integrity_check 353       0.0%    0.0%   +0.0%
+missingcritauthn 306       0.0%    0.0%   +0.0%
+no_brute_force_limit 307       0.0%    0.0%   +0.0%
+nosql            943       0.0%    0.0%   +0.0%
+null_deref       476       0.0%    0.0%   +0.0%
+pathtraver       22        0.0%    0.0%   +0.0%
+privescalation   269       0.0%    0.0%   +0.0%
+redirect         601       0.0%    0.0%   +0.0%
+resourceexhaust  400       0.0%    0.0%   +0.0%
+securecookie     614       0.0%    0.0%   +0.0%
+sensinlogs       532       0.0%    0.0%   +0.0%
+sessionfixation  384       0.0%    0.0%   +0.0%
+sqli             89       96.0%   62.0%  +34.0%
+ssrf             918       0.0%    0.0%   +0.0%
+ssti             1336      0.0%    0.0%   +0.0%
+tlsverify        295     100.0%    0.0% +100.0%
+unverified_signature 347       0.0%    0.0%   +0.0%
+weak_password_hash 916       0.0%    0.0%   +0.0%
+weakcipher       327     100.0%    0.0% +100.0%
+weakhash         328       0.0%    0.0%   +0.0%
+weakkeylength    326     100.0%    0.0% +100.0%
+weakrand         330     100.0%    0.0% +100.0%
+xpathi           643       0.0%    0.0%   +0.0%
+xss              79      100.0%   80.0%  +20.0%
+xxe              611       0.0%    0.0%   +0.0%
+--------------------------------------------------
+MACRO AVERAGE             14.0%    5.6%   +8.4%
+
+==============================================================================
+FLAT AGGREGATE SCORING
+==============================================================================
+
+Category         CWE    TP    FP    FN    TN        TPR     FPR   Score
+------------------------------------------------------------------------------
+argument_injection 88     0     0     50    50       0.0%    0.0%   +0.0%
+authnfailure     287    0     0     50    50       0.0%    0.0%   +0.0%
+authzfailure     862    0     0     50    50       0.0%    0.0%   +0.0%
+authzincorrect   863    0     0     50    50       0.0%    0.0%   +0.0%
+basic_xss        80     49    50    1     0       98.0%  100.0%   -2.0%
+cleartextstorage 312    0     0     50    50       0.0%    0.0%   +0.0%
+cleartexttransmit 319    0     0     50    50       0.0%    0.0%   +0.0%
+clickjacking     1021   0     0     50    50       0.0%    0.0%   +0.0%
+cloud_ssrf_metadata 918    0     0     50    50       0.0%    0.0%   +0.0%
+cmdi             78     50    50    0     0      100.0%  100.0%   +0.0%
+codeinj          94     0     0     50    50       0.0%    0.0%   +0.0%
+cookie_no_httponly 1004   0     0     50    50       0.0%    0.0%   +0.0%
+cookie_no_samesite 1275   0     0     50    50       0.0%    0.0%   +0.0%
+corsmisconfig    942    0     0     50    50       0.0%    0.0%   +0.0%
+credprotection   522    0     0     50    50       0.0%    0.0%   +0.0%
+crlfinjection    93     0     0     50    50       0.0%    0.0%   +0.0%
+csrf             352    0     0     50    50       0.0%    0.0%   +0.0%
+csv_injection    1236   0     0     50    50       0.0%    0.0%   +0.0%
+dataintegrity    345    0     0     50    50       0.0%    0.0%   +0.0%
+debug_code_production 489    0     0     50    50       0.0%    0.0%   +0.0%
+default_credentials 1392   0     0     50    50       0.0%    0.0%   +0.0%
+deserial         502    29    0     21    50      58.0%    0.0%  +58.0%
+directory_listing_exposure 209    0     0     50    50       0.0%    0.0%   +0.0%
+el_injection     917    0     0     50    50       0.0%    0.0%   +0.0%
+errormessage     209    0     0     50    50       0.0%    0.0%   +0.0%
+eval_injection   95     0     0     50    50       0.0%    0.0%   +0.0%
+fileupload       434    0     0     50    50       0.0%    0.0%   +0.0%
+genericcmdi      77     0     0     50    50       0.0%    0.0%   +0.0%
+hardcoded_crypto_key 321    0     0     50    50       0.0%    0.0%   +0.0%
+hardcodedcreds   798    0     0     50    50       0.0%    0.0%   +0.0%
+idor             639    0     0     50    50       0.0%    0.0%   +0.0%
+infodisclosure   200    0     0     50    50       0.0%    0.0%   +0.0%
+inputval         20     0     0     50    50       0.0%    0.0%   +0.0%
+intoverflow      190    0     0     50    50       0.0%    0.0%   +0.0%
+ldapi            90     0     0     50    50       0.0%    0.0%   +0.0%
+loginjection     117    0     0     50    50       0.0%    0.0%   +0.0%
+missing_integrity_check 353    0     0     50    50       0.0%    0.0%   +0.0%
+missingcritauthn 306    0     0     50    50       0.0%    0.0%   +0.0%
+no_brute_force_limit 307    0     0     50    50       0.0%    0.0%   +0.0%
+nosql            943    0     0     50    50       0.0%    0.0%   +0.0%
+null_deref       476    0     0     50    50       0.0%    0.0%   +0.0%
+pathtraver       22     0     0     50    50       0.0%    0.0%   +0.0%
+privescalation   269    0     0     50    50       0.0%    0.0%   +0.0%
+redirect         601    0     0     50    50       0.0%    0.0%   +0.0%
+resourceexhaust  400    0     0     50    50       0.0%    0.0%   +0.0%
+securecookie     614    0     0     50    50       0.0%    0.0%   +0.0%
+sensinlogs       532    0     0     50    50       0.0%    0.0%   +0.0%
+sessionfixation  384    0     0     50    50       0.0%    0.0%   +0.0%
+sqli             89     48    31    2     19      96.0%   62.0%  +34.0%
+ssrf             918    0     0     50    50       0.0%    0.0%   +0.0%
+ssti             1336   0     0     50    50       0.0%    0.0%   +0.0%
+tlsverify        295    50    0     0     50     100.0%    0.0% +100.0%
+unverified_signature 347    0     0     50    50       0.0%    0.0%   +0.0%
+weak_password_hash 916    0     0     50    50       0.0%    0.0%   +0.0%
+weakcipher       327    50    0     0     50     100.0%    0.0% +100.0%
+weakhash         328    0     0     50    50       0.0%    0.0%   +0.0%
+weakkeylength    326    50    0     0     50     100.0%    0.0% +100.0%
+weakrand         330    50    0     0     50     100.0%    0.0% +100.0%
+xpathi           643    0     0     50    50       0.0%    0.0%   +0.0%
+xss              79     50    40    0     10     100.0%   80.0%  +20.0%
+xxe              611    0     0     50    50       0.0%    0.0%   +0.0%
+------------------------------------------------------------------------------
+TOTAL                   426   171   2624  2879    14.0%    5.6%   +8.4%
+
+==============================================================================
+SUMMARY
+==============================================================================
+
+  Total test cases:       6100
+  Vulnerable (ground truth): 3050
+  Safe (ground truth):    3050
+  TP/TN balance:          50/50
+  Tests with findings:    597
+
+  Flat Score:             +8.4%
+  Category-Averaged:      +8.4% (macro-averaged)
+
+  Score interpretation:
+    +100%%  Perfect (catches everything, zero false alarms)
+       0%%  Random guessing (no better than a coin flip)
+    -100%%  Perfectly wrong (flags safe, misses vulnerable)
+
