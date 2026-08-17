@@ -1,8 +1,8 @@
 # JourdanLabs Benchmarks
 
-Measured results for **VANTAGE**, a deterministic static-analysis engine for JavaScript and
-TypeScript. Every number here comes from a receipted run against a pinned corpus at a pinned
-commit, scored by a third-party scorer we do not control.
+Measured results for **VANTAGE**, a deterministic static-analysis engine covering JavaScript,
+TypeScript, Python, Java, and C. Every number here comes from a receipted run against a pinned
+corpus at a pinned commit, scored by a third-party scorer we do not control.
 
 **We publish our own scores and the exact commands to generate anyone else's.** We do not
 publish other vendors' numbers — several commercial scanners' terms restrict published
@@ -191,14 +191,75 @@ About five Youden points between the tuned Flask number and the one-shot Django 
 different framework the detectors had never seen. Both sealed sets are now burned and will not be
 scored again; the next Python cycle requires a new seal.
 
+### Java vs SpotBugs + Find Security Bugs — sealed hold-out, opened once
+
+A Spring slice of BenchProctor's Java **normal** tier — a size VANTAGE had never scored — was
+sealed before any Java detector work began, bundle SHA-256 `2fc2dc5f…`, and opened exactly once.
+
+| Tool | TP | FP | FN | TN | TPR | FPR | Youden |
+|---|---:|---:|---:|---:|---:|---:|---|
+| **VANTAGE** | 4,993 | **793** | 16,660 | 20,860 | **23.1%** | 3.7% | **+19.4%** |
+| SpotBugs 4.9.3 + Find Security Bugs 1.14.0 | 1,832 | 1,020 | 19,821 | 20,633 | 8.5% | 4.7% | +3.8% |
+
+43,306 cases, 218 categories, 21,653 vulnerable / 21,653 safe. Both open source, both permit
+published comparison.
+
+**The raw counts carry the story better than Youden does:** SpotBugs+FSB emitted 72,978
+security-surface findings to catch 1,832 real ones — a 2.5% hit rate. VANTAGE emitted 8,365 to
+catch 4,993 — roughly 60%. Nine times fewer findings, nearly three times the catches.
+
+Every scoring decision that could have gone against us, did: SpotBugs' first run lacked
+`--auxclasspath`, so it couldn't resolve Spring/servlet types — that run is discarded, and a
+corrective run with the classpath fixed is the one scored. Its SARIF carries no structured CWE, so
+tags were injected from SpotBugs' own `messages.xml` rule map, not chosen by us. 192,000 pure
+style findings (method-naming conventions) were excluded as noise before scoring, which is the
+only reason SpotBugs' number isn't buried under them. **We handed the incumbent every advantage
+available and it still lost 5:1.**
+
+> **Against our own interest: 23.1% TPR on 218 categories is a coverage floor, not a finished
+> engine.** 11 of 43,306 source files failed to compile and SpotBugs never saw them; VANTAGE reads
+> source directly and did. That's a real advantage this comparison doesn't control for.
+
+### C vs cppcheck — sealed hold-out, opened once
+
+A standalone slice of BenchProctor's C **normal** tier, sealed before any C detector or C frontend
+existed, bundle SHA-256 `f5fc798e…`, opened exactly once.
+
+| Tool | TP | FP | FN | TN | TPR | FPR | Youden |
+|---|---:|---:|---:|---:|---:|---:|---|
+| **VANTAGE** | 3,882 | 421 | 7,338 | 10,799 | **34.6%** | 3.8% | **+30.8%** |
+| cppcheck 2.18.0, CWE injected from its own `--errorlist` | 292 | 0 | 10,928 | 11,220 | 2.6% | 0.0% | +2.6% |
+| cppcheck 2.18.0, filename-match mode | 1,834 | 2,391 | 9,386 | 8,829 | 16.3% | 21.3% | **−5.0%** |
+
+22,440 cases, 124 categories. GPL, permits published comparison. **The win holds under both
+scoring modes** — cppcheck is net-negative in filename mode too, so the result isn't an artifact
+of which matcher was chosen.
+
+Positive control on this run: corrupting result URIs and stripping CWE tags both drove VANTAGE's
+own score to 0%; a one-line offset left it unchanged. The harness can fail, and it does when it's
+supposed to.
+
+> **On memory safety, cppcheck beats VANTAGE outright, and this is not close.** Use-after-free,
+> double-free, memory leaks, and free-on-non-heap: cppcheck catches those cleanly, 0% false
+> positives on every one. VANTAGE plays the taint and structural half of the board — crypto, TLS,
+> injection, path traversal — and does not yet analyze lifetime or pointer ownership at all. That
+> is not a near-miss; it's an entire category of real vulnerabilities this repository does not
+> claim to catch.
+>
+> **This is a declared, open gap, not a closed one — and it is an active target, not a settled
+> loss.** Closing it needs real lifetime/ownership analysis, which is a different kind of engine
+> work than the taint tracking scored above. No date attached to that here; when it's built, it
+> gets sealed and opened the same way everything else in this repository was, and published
+> whatever the number says.
+
 ### Other open runs
 
 | Run | Status |
 |---|---|
 | SonarQube, both OWASP corpora | Scans complete; **no score** — its SARIF carries no structured CWE tags, so CWE-mode matching cannot grade it. No number issued. |
 | Bearer | **No score** — official SARIF v2.1.0 output emits 0 CWE identifiers. |
-| Go, Java front ends | Not started. Ground truth exists; the engine does not. |
-| C / C++ | Deliberately last. |
+| Go front end | Not started. Ground truth exists; the engine does not. |
+| C++ | Sealed corpus in progress. |
 
 ---
 
