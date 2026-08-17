@@ -1,3 +1,7 @@
+# Environment pins for the 2026-08-02 runs.
+# Third-party analyzer versions are listed so you can reproduce a comparison yourself.
+# Their SCORES are not published here — see ../reproduce/README.md.
+
 codeql 2.26.2
 semgrep 1.136.0
 vantage 1.0.0 tip=81abb6b branch=toph/vantage-sarif-recert-2026-08-02
@@ -5,4 +9,3 @@ node v24.18.0
 nodegoat c5cb68a7084e4ae7dcc60e6a98768720a81841e8
 juice-shop 160f3062d6d7c30033ec505596b5b54d32932d8f
 benchproctor 4fab1221316fca7a848bc663c86e6d13c8fe10fb release=2026.07.22
-workroot /Users/sokpyeon/projects/vantage-recert-2026-08-02
