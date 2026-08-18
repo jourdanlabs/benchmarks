@@ -1,0 +1,46 @@
+{
+  "date": "2026-08-17",
+  "evidenceClass": "real-application",
+  "notASealedHoldout": true,
+  "readyForGate": false,
+  "notGated": false,
+  "tool": "SonarQube Community Build",
+  "edition": "community",
+  "version": "26.8.0.126808",
+  "cweInjection": "Sonar api/rules/search?rule_key=&facets=cwe (securityStandards HTTP 400 on this edition)",
+  "scope": "sonar.inclusions=**/*.js,**/*.jsx,**/*.ts,**/*.tsx,**/*.mjs,**/*.cjs",
+  "wording": "SonarQube Community Build 26.8, CWE injected from Sonar's own rule metadata, scored on OWASP NodeGoat and Juice Shop at pinned SHAs, both match modes published.",
+  "rows": [
+    {
+      "corpus": "nodegoat",
+      "sha": "c5cb68a7084e4ae7dcc60e6a98768720a81841e8",
+      "shaMatch": true,
+      "mode": "cwe-aware",
+      "tp": 2,
+      "fp": 3,
+      "fn": 2,
+      "f1": 0.4444444444444445,
+      "raw": 13,
+      "typed": 5
+    },
+    {
+      "corpus": "juice-shop",
+      "sha": "160f3062d6d7c30033ec505596b5b54d32932d8f",
+      "shaMatch": true,
+      "mode": "cwe-aware",
+      "tp": 1,
+      "fp": 66,
+      "fn": 8,
+      "f1": 0.026315789473684213,
+      "raw": 138,
+      "typed": 67
+    }
+  ],
+  "controls": {
+    "pathCorrupt": 0,
+    "cweStrip": 0,
+    "lineShiftUnchanged": true
+  },
+  "vantageNodegoatF1": 1.0,
+  "receipt": "vantage-recert-2026-08-02/receipts/sonar-owasp-2026-08-17/"
+}
