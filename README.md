@@ -89,6 +89,14 @@ The Zod control is the load-bearing one: near-silence on a codebase with nothing
 
 ## Methodology
 
+**No model — generative or otherwise — sits in VANTAGE's decision path at runtime.** The engines
+that produce a verdict are static analysis and taint tracking: pattern matching and IR-level
+reasoning. This is why the numbers on this page are reproducible at all: the same commit against
+the same corpus SHA produces the identical result every time, because nothing in the verdict path
+has temperature, sampling, or a model version to drift across. A scanner with a model anywhere in
+its decision path cannot make that claim — its benchmark is a snapshot of one run, not a
+measurement anyone else can rederive.
+
 Full detail in [`METHODOLOGY.md`](METHODOLOGY.md). The three things that matter most:
 
 **1. No number is published before a positive control passes.** Before any score is reported,
