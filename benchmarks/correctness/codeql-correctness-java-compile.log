@@ -1,0 +1,13 @@
+==== per-file javac (Kepler planted unreachable is expected fail) ====
+OK ClockCorr.java
+OK ConcurrencyCorr.java
+OK ContractDriftCorr.java
+OK CorrectnessTest.java
+OK CostCorr.java
+KeplerCorr.java:20: error: unreachable statement
+        reset();
+        ^
+1 error
+FAIL KeplerCorr.java
+OK PrivacyCorr.java
+OK ResourceLeakCorr.java

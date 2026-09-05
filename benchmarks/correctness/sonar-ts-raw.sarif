@@ -1,0 +1,218 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "SonarQube Community",
+          "semanticVersion": "26.8.0.126808",
+          "informationUri": "https://www.sonarsource.com/products/sonarqube/community-edition/",
+          "rules": [
+            {
+              "id": "typescript:S2245",
+              "name": "Pseudorandom number generators (PRNGs) should not be used in security contexts",
+              "shortDescription": {
+                "text": "Pseudorandom number generators (PRNGs) should not be used in security contexts"
+              },
+              "properties": {
+                "tags": [
+                  "security"
+                ],
+                "security-severity": "HIGH"
+              }
+            },
+            {
+              "id": "typescript:S5852",
+              "name": "Regular expressions should not cause catastrophic backtracking",
+              "shortDescription": {
+                "text": "Regular expressions should not cause catastrophic backtracking"
+              },
+              "properties": {
+                "tags": [
+                  "security"
+                ],
+                "security-severity": "CRITICAL"
+              }
+            },
+            {
+              "id": "typescript:S4790",
+              "name": "Weak hashing algorithms should not be used",
+              "shortDescription": {
+                "text": "Weak hashing algorithms should not be used"
+              },
+              "properties": {
+                "tags": [
+                  "security"
+                ],
+                "security-severity": "CRITICAL"
+              }
+            }
+          ]
+        }
+      },
+      "results": [
+        {
+          "ruleId": "typescript:S2245",
+          "level": "error",
+          "message": {
+            "text": "Make sure that using this pseudorandom number generator is safe here."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "ts_random.ts"
+                },
+                "region": {
+                  "startLine": 7
+                }
+              }
+            }
+          ],
+          "properties": {}
+        },
+        {
+          "ruleId": "typescript:S2245",
+          "level": "error",
+          "message": {
+            "text": "Make sure that using this pseudorandom number generator is safe here."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "ts_random.ts"
+                },
+                "region": {
+                  "startLine": 12
+                }
+              }
+            }
+          ],
+          "properties": {}
+        },
+        {
+          "ruleId": "typescript:S2245",
+          "level": "error",
+          "message": {
+            "text": "Make sure that using this pseudorandom number generator is safe here."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "ts_random.ts"
+                },
+                "region": {
+                  "startLine": 17
+                }
+              }
+            }
+          ],
+          "properties": {}
+        },
+        {
+          "ruleId": "typescript:S5852",
+          "level": "error",
+          "message": {
+            "text": "Fix this regular expression that is vulnerable to exponential backtracking, as it can lead to denial of service."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "ts_redos.ts"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ],
+          "properties": {}
+        },
+        {
+          "ruleId": "typescript:S5852",
+          "level": "error",
+          "message": {
+            "text": "Fix this regular expression that is vulnerable to exponential backtracking, as it can lead to denial of service."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "ts_redos.ts"
+                },
+                "region": {
+                  "startLine": 19
+                }
+              }
+            }
+          ],
+          "properties": {}
+        },
+        {
+          "ruleId": "typescript:S4790",
+          "level": "error",
+          "message": {
+            "text": "Make sure this weak hash algorithm is not used in a sensitive context here."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "ts_weakhash.ts"
+                },
+                "region": {
+                  "startLine": 8
+                }
+              }
+            }
+          ],
+          "properties": {}
+        },
+        {
+          "ruleId": "typescript:S4790",
+          "level": "error",
+          "message": {
+            "text": "Make sure this weak hash algorithm is not used in a sensitive context here."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "ts_weakhash.ts"
+                },
+                "region": {
+                  "startLine": 12
+                }
+              }
+            }
+          ],
+          "properties": {}
+        },
+        {
+          "ruleId": "typescript:S4790",
+          "level": "error",
+          "message": {
+            "text": "Make sure this weak hash algorithm is not used in a sensitive context here."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "ts_weakhash.ts"
+                },
+                "region": {
+                  "startLine": 16
+                }
+              }
+            }
+          ],
+          "properties": {}
+        }
+      ]
+    }
+  ]
+}

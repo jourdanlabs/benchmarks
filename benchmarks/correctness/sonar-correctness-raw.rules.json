@@ -1,0 +1,298 @@
+{
+  "javascript:S2189": {
+    "rule": {
+      "key": "javascript:S2189",
+      "repo": "javascript",
+      "name": "Loops should not be infinite",
+      "createdAt": "2026-08-17T03:16:33+0000",
+      "severity": "BLOCKER",
+      "status": "READY",
+      "isTemplate": false,
+      "tags": [],
+      "sysTags": [],
+      "lang": "js",
+      "langName": "JavaScript",
+      "params": [],
+      "defaultDebtRemFnType": "CONSTANT_ISSUE",
+      "debtRemFnType": "CONSTANT_ISSUE",
+      "type": "BUG",
+      "defaultRemFnType": "CONSTANT_ISSUE",
+      "defaultRemFnBaseEffort": "15min",
+      "remFnType": "CONSTANT_ISSUE",
+      "remFnBaseEffort": "15min",
+      "remFnOverloaded": false,
+      "scope": "MAIN",
+      "isExternal": false,
+      "descriptionSections": [
+        {
+          "key": "root_cause",
+          "content": "<p>A loop is a control structure that allows a block of code to be executed repeatedly until a certain condition is met. The basic idea behind a loop\nis to automate repetitive tasks, such as iterating over a collection of data or performing a calculation multiple times with different inputs.</p>\n<p>An infinite loop is a loop that runs indefinitely without ever terminating. In other words, the loop condition is always true, and the loop never\nexits. This can happen when the loop condition is not defined or when the loop condition is never met.</p>\n<p>Infinite loops can cause a program to hang or crash, as the program will continue to execute the loop indefinitely.</p>\n<p>This rule will raise an issue on <code>for</code>, <code>while</code> and <code>do...while</code> loops where no clear exit condition has been\nfound.</p>\n<p>There are some known limitations for this rule:</p>\n<ul>\n  <li>False positives: when an exception is raised by a function invoked within the loop.</li>\n  <li>False negatives: when a loop condition is based on an element of an array or object.</li>\n</ul>\n<pre data-diff-id=\"1\" data-diff-type=\"noncompliant\">\nfor (;;) {  // Noncompliant: end condition omitted\n  // ...\n}\n\nlet j = 0;\nwhile (true) { // Noncompliant: constant end condition\n  j++;\n}\n\nlet k;\nlet b = true;\nwhile (b) { // Noncompliant: constant end condition\n  k++;\n}\n</pre>\n<p>Ensure the loop condition is defined or use a <code>break</code> statement.</p>\n<pre data-diff-id=\"1\" data-diff-type=\"compliant\">\nfor (let i = 0; i &lt; 5; i++) {\n  // ...\n}\n\nlet j = 0;\nwhile (true) {\n  j++;\n  if (j &lt; 5) {\n    break;\n  }\n}\n\nlet k;\nlet b = true;\nwhile (b) {\n  k++;\n  b = k &lt; 10;\n}\n</pre>"
+        },
+        {
+          "key": "resources",
+          "content": "<h3>Documentation</h3>\n<ul>\n  <li><a href=\"https://eslint.org\">eslint</a> - Rule <a\n  href=\"https://eslint.org/docs/latest/rules/no-unmodified-loop-condition\">no-unmodified-loop-condition</a></li>\n  <li>MDN web docs - <a href=\"https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration\">Loops and iteration</a></li>\n  <li>MDN web docs - <a href=\"https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for\"><code>for</code></a></li>\n  <li>MDN web docs - <a href=\"https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/while\"><code>while</code></a></li>\n  <li>MDN web docs - <a\n  href=\"https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/do...while\"><code>do...while</code></a></li>\n  <li>MDN web docs - <a href=\"https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/break\"><code>break</code></a></li>\n  <li>Wikipedia - <a href=\"https://en.wikipedia.org/wiki/Infinite_loop\">Infinite loop</a></li>\n</ul>"
+        }
+      ],
+      "educationPrinciples": [],
+      "updatedAt": "2026-08-17T03:16:33+0000",
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "BLOCKER"
+        }
+      ]
+    },
+    "actives": []
+  },
+  "javascript:S1763": {
+    "rule": {
+      "key": "javascript:S1763",
+      "repo": "javascript",
+      "name": "All code should be reachable",
+      "createdAt": "2026-08-17T03:16:33+0000",
+      "severity": "MAJOR",
+      "status": "READY",
+      "isTemplate": false,
+      "tags": [],
+      "sysTags": [
+        "cwe",
+        "unused"
+      ],
+      "lang": "js",
+      "langName": "JavaScript",
+      "params": [],
+      "defaultDebtRemFnType": "CONSTANT_ISSUE",
+      "debtRemFnType": "CONSTANT_ISSUE",
+      "type": "BUG",
+      "defaultRemFnType": "CONSTANT_ISSUE",
+      "defaultRemFnBaseEffort": "5min",
+      "remFnType": "CONSTANT_ISSUE",
+      "remFnBaseEffort": "5min",
+      "remFnOverloaded": false,
+      "scope": "MAIN",
+      "isExternal": false,
+      "descriptionSections": [
+        {
+          "key": "resources",
+          "content": "<h3>Documentation</h3>\n<ul>\n  <li><a href=\"https://eslint.org\">eslint</a> - Rule <a href=\"https://eslint.org/docs/latest/rules/no-unreachable\">no-unreachable</a></li>\n  <li>MDN web docs - <a href=\"https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/return\"><code>return</code></a></li>\n  <li>MDN web docs - <a href=\"https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/break\"><code>break</code></a></li>\n  <li>MDN web docs - <a href=\"https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/throw\"><code>throw</code></a></li>\n  <li>MDN web docs - <a href=\"https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/continue\"><code>continue</code></a></li>\n  <li>MDN web docs - <a href=\"https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Errors/Stmt_after_return\">Warning: unreachable code\n  after return statement</a></li>\n</ul>"
+        },
+        {
+          "key": "root_cause",
+          "content": "<p>Unreachable code is the code whose statements cannot be executed under any circumstances. Jump statements, like <code>return</code>,\n<code>break</code>, <code>continue</code>, and <code>throw</code>, alter the normal flow of control within a program, making it possible to skip\ncertain parts of the code, terminate loops prematurely, or exit from functions. So any statements that come after a jump are effectively\nunreachable.</p>\n<p>Unreachable statements can be a sign of a logical error or oversight in the program’s design, leading to unexpected behavior at runtime.</p>\n<pre data-diff-id=\"1\" data-diff-type=\"noncompliant\">\nfunction func(a) {\n  let i = 10;\n  return i + a;\n  i++; // Noncompliant: this is never executed\n}\n</pre>\n<p>Identify and remove unreachable statements from your code.</p>\n<pre data-diff-id=\"1\" data-diff-type=\"compliant\">\nfunction func(a) {\n  let i = 10;\n  return i + a;\n}\n</pre>"
+        }
+      ],
+      "educationPrinciples": [],
+      "updatedAt": "2026-08-17T03:16:33+0000",
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
+    "actives": []
+  },
+  "javascript:S2688": {
+    "rule": {
+      "key": "javascript:S2688",
+      "repo": "javascript",
+      "name": "\"NaN\" should not be used in comparisons",
+      "createdAt": "2026-08-17T03:16:33+0000",
+      "severity": "MAJOR",
+      "status": "READY",
+      "isTemplate": false,
+      "tags": [],
+      "sysTags": [],
+      "lang": "js",
+      "langName": "JavaScript",
+      "params": [],
+      "defaultDebtRemFnType": "CONSTANT_ISSUE",
+      "debtRemFnType": "CONSTANT_ISSUE",
+      "type": "BUG",
+      "defaultRemFnType": "CONSTANT_ISSUE",
+      "defaultRemFnBaseEffort": "5min",
+      "remFnType": "CONSTANT_ISSUE",
+      "remFnBaseEffort": "5min",
+      "remFnOverloaded": false,
+      "scope": "MAIN",
+      "isExternal": false,
+      "descriptionSections": [
+        {
+          "key": "resources",
+          "content": "<h3>Documentation</h3>\n<ul>\n  <li><a href=\"https://eslint.org\">eslint</a> - Rule <a href=\"https://eslint.org/docs/latest/rules/use-isnan\">use-isnan</a></li>\n  <li>MDN web docs - <a href=\"https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/NaN\"><code>NaN</code></a></li>\n  <li>MDN web docs - <a href=\"https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/isNaN\"><code>isNaN()</code></a></li>\n  <li>MDN web docs - <a\n  href=\"https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/isNaN\"><code>Number.isNaN()</code></a></li>\n  <li>MDN web docs - <a href=\"https://developer.mozilla.org/en-US/docs/Glossary/Type_Conversion\">Type conversion</a></li>\n</ul>"
+        },
+        {
+          "key": "root_cause",
+          "content": "<p>In JavaScript, <code>NaN</code> stands for \"Not-a-Number.\" It is a special value representing a numeric data type that is not a valid number.\n<code>NaN</code> is returned as a result when an arithmetic operation or mathematical function is performed, and the result is undefined or\nunrepresentable as a valid number.</p>\n<p>Comparing a value with <code>NaN</code> in JavaScript can be problematic because of the way <code>NaN</code> behaves in comparison operations. The\nreason is that <code>NaN</code> is not equal to any value, including itself, and this behavior can lead to unexpected results.</p>\n<pre data-diff-id=\"1\" data-diff-type=\"noncompliant\">\nconst a = NaN;\n\nif (a === NaN) { // Noncompliant: Always false\n  console.log(\"a is not a number\"); // This is dead code\n}\n\nif (a !== NaN) { // Noncompliant: Always true\n  console.log(\"a is not NaN\"); // This statement is not necessarily true\n}\n</pre>\n<p>To check if a value is <code>NaN</code>, you should use the <code>isNaN()</code> function:</p>\n<pre data-diff-id=\"1\" data-diff-type=\"compliant\">\nconst a = NaN;\n\nif (isNaN(a)) {\n  console.log(\"a is not a number\");\n}\n\nif (!isNaN(a)) {\n  console.log(\"a is not NaN\");\n}\n</pre>\n<p>Keep in mind that <code>isNaN()</code> can be a bit quirky since it tries to convert its argument into a number before checking if it is\n<code>NaN</code>. If the argument cannot be converted into a number, <code>isNaN()</code> will return true, which may not be the desired behavior in\nall cases.</p>\n<p>Instead, you should prefer using the <code>Number.isNaN()</code> method over <code>isNaN()</code> to perform a strict check for <code>NaN</code>\nwithout any type conversion:</p>\n<pre data-diff-id=\"1\" data-diff-type=\"compliant\">\nconst a = NaN;\n\nif (Number.isNaN(a)) {\n  console.log(\"a is not a number\");\n}\n\nif (!Number.isNaN(a)) {\n  console.log(\"a is not NaN\");\n}\n</pre>"
+        }
+      ],
+      "educationPrinciples": [],
+      "updatedAt": "2026-08-17T03:16:33+0000",
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
+    "actives": []
+  },
+  "javascript:S4125": {
+    "rule": {
+      "key": "javascript:S4125",
+      "repo": "javascript",
+      "name": "\"typeof\" expressions should only be compared to valid values",
+      "createdAt": "2026-08-17T03:16:33+0000",
+      "severity": "CRITICAL",
+      "status": "READY",
+      "isTemplate": false,
+      "tags": [],
+      "sysTags": [],
+      "lang": "js",
+      "langName": "JavaScript",
+      "params": [],
+      "defaultDebtRemFnType": "CONSTANT_ISSUE",
+      "debtRemFnType": "CONSTANT_ISSUE",
+      "type": "BUG",
+      "defaultRemFnType": "CONSTANT_ISSUE",
+      "defaultRemFnBaseEffort": "5min",
+      "remFnType": "CONSTANT_ISSUE",
+      "remFnBaseEffort": "5min",
+      "remFnOverloaded": false,
+      "scope": "MAIN",
+      "isExternal": false,
+      "descriptionSections": [
+        {
+          "key": "root_cause",
+          "content": "<p>The <code>typeof</code> operator returns a string indicating the type of its argument, and the set of returned values is limited:</p>\n<ul>\n  <li><code>\"undefined\"</code></li>\n  <li><code>\"boolean\"</code></li>\n  <li><code>\"number\"</code></li>\n  <li><code>\"string\"</code></li>\n  <li><code>\"symbol\"</code> (since ECMAScript 2015)</li>\n  <li><code>\"function\"</code></li>\n  <li><code>\"object\"</code> (for <code>null</code> and any other object)</li>\n  <li><code>\"bigint\"</code> (since ECMAScript 2020)</li>\n</ul>\n<p>Compare a <code>typeof</code> expression to anything else, and the result will always be <code>false</code>.</p>\n<pre data-diff-id=\"1\" data-diff-type=\"noncompliant\">\nfunction isNumber(x) {\n  return typeof x === \"Number\"; // Noncompliant: the function always returns 'false'\n}\n</pre>\n<p>Instead, make sure you are always comparing the expression against one of the seven possible values.</p>\n<pre data-diff-id=\"1\" data-diff-type=\"compliant\">\nfunction isNumber(x) {\n  return typeof x === \"number\";\n}\n</pre>"
+        },
+        {
+          "key": "resources",
+          "content": "<h3>Documentation</h3>\n<ul>\n  <li><a href=\"https://eslint.org\">eslint</a> - Rule <a href=\"https://eslint.org/docs/latest/rules/valid-typeof\">valid-typeof</a></li>\n  <li>MDN web docs - <a href=\"https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/typeof\">typeof</a></li>\n  <li>MDN web docs - <a href=\"https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#primitive_values\">Primitive values</a></li>\n</ul>"
+        }
+      ],
+      "educationPrinciples": [],
+      "updatedAt": "2026-08-17T03:16:33+0000",
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "HIGH"
+        }
+      ]
+    },
+    "actives": []
+  },
+  "python:S2711": {
+    "rule": {
+      "key": "python:S2711",
+      "repo": "python",
+      "name": "\"yield\" and \"return\" should not be used outside functions",
+      "createdAt": "2026-08-17T03:16:32+0000",
+      "severity": "BLOCKER",
+      "status": "READY",
+      "isTemplate": false,
+      "tags": [],
+      "sysTags": [
+        "syntax",
+        "pitfall"
+      ],
+      "lang": "py",
+      "langName": "Python",
+      "params": [],
+      "defaultDebtRemFnType": "CONSTANT_ISSUE",
+      "debtRemFnType": "CONSTANT_ISSUE",
+      "type": "BUG",
+      "defaultRemFnType": "CONSTANT_ISSUE",
+      "defaultRemFnBaseEffort": "15min",
+      "remFnType": "CONSTANT_ISSUE",
+      "remFnBaseEffort": "15min",
+      "remFnOverloaded": false,
+      "scope": "MAIN",
+      "isExternal": false,
+      "descriptionSections": [
+        {
+          "key": "introduction",
+          "content": "<p>This rule raises an issue when <code>return</code> or <code>yield</code> are used outside of a function.</p>"
+        },
+        {
+          "key": "resources",
+          "content": "<h3>Documentation</h3>\n<ul>\n  <li>Python Documentation - <a href=\"https://docs.python.org/3/reference/expressions.html?highlight=yield#yield-expressions\">Yield\n  expressions</a></li>\n  <li>Python Documentation - <a href=\"https://docs.python.org/3/reference/simple_stmts.html?highlight=return%20tatement#the-return-statement\">Return\n  statement</a></li>\n</ul>"
+        },
+        {
+          "key": "root_cause",
+          "content": "<p><code>yield</code> and <code>return</code> only make sense in the context of functions. Using them outside a function raises a\n<code>SyntaxError</code>.</p>\n<p>If the goal is to break out of a loop, use <code>break</code> instead of <code>return</code>.</p>\n\n<h4>Noncompliant code example</h4>\n<pre data-diff-id=\"1\" data-diff-type=\"noncompliant\">\na = 1\nwhile a &lt; 3:\n    if a % 2 == 0:\n        return # Noncompliant: return is outside of a function\n    a += 1\n\nfor n in range(5):\n  yield n # Noncompliant: yield is outside of a function\n</pre>\n<h4>Compliant solution</h4>\n<pre data-diff-id=\"1\" data-diff-type=\"compliant\">\na = 1\nwhile a &lt; 3:\n    if a % 2 == 0:\n        break\n    a += 1\n\ndef gen():\n    for n in range(5):\n      yield n\n</pre>"
+        }
+      ],
+      "educationPrinciples": [],
+      "updatedAt": "2026-08-17T03:16:32+0000",
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "BLOCKER"
+        }
+      ]
+    },
+    "actives": []
+  },
+  "python:S1143": {
+    "rule": {
+      "key": "python:S1143",
+      "repo": "python",
+      "name": "Break, continue and return statements should not occur in \"finally\" blocks",
+      "createdAt": "2026-08-17T03:16:32+0000",
+      "severity": "CRITICAL",
+      "status": "READY",
+      "isTemplate": false,
+      "tags": [],
+      "sysTags": [
+        "cwe",
+        "error-handling",
+        "pitfall"
+      ],
+      "lang": "py",
+      "langName": "Python",
+      "params": [],
+      "defaultDebtRemFnType": "CONSTANT_ISSUE",
+      "debtRemFnType": "CONSTANT_ISSUE",
+      "type": "BUG",
+      "defaultRemFnType": "CONSTANT_ISSUE",
+      "defaultRemFnBaseEffort": "30min",
+      "remFnType": "CONSTANT_ISSUE",
+      "remFnBaseEffort": "30min",
+      "remFnOverloaded": false,
+      "scope": "ALL",
+      "isExternal": false,
+      "descriptionSections": [
+        {
+          "key": "root_cause",
+          "content": "<p>Using <code>return</code>, <code>break</code> or <code>continue</code> in a <code>finally</code> block suppresses the propagation of any unhandled\nexception which was raised in the <code>try</code>, <code>else</code> or <code>except</code> blocks. It will also ignore their return statements.</p>\n<p><code><a href=\"https://docs.python.org/3/library/exceptions.html#SystemExit\">SystemExit</a></code> is raised when <code>sys.exit()</code> is\ncalled. <code><a href=\"https://docs.python.org/3/library/exceptions.html#KeyboardInterrupt\">KeyboardInterrupt</a></code> is raised when the user asks\nthe program to stop by pressing interrupt keys. Both exceptions are expected to propagate up until the application stops. It is ok to catch them when\na clean-up is necessary but they should be raised again immediately. They should never be ignored.</p>\n<p>If you need to ignore every other exception you can simply catch the <code>Exception</code> class. However you should be very careful when you do\nthis as it will ignore other important exceptions such as <code><a\nhref=\"https://docs.python.org/3/library/exceptions.html#MemoryError\">MemoryError</a></code></p>\n<p>In python 2 it is possible to raise old style classes. You can use a bare <code>except:</code> statement to catch every exception. Remember to\nstill reraise <code>SystemExit</code> and <code>KeyboardInterrupt</code>.</p>\n<p>This rule raises an issue when a jump statement (<code>break</code>, <code>continue</code>, <code>return</code>) would force the control flow to\nleave a finally block.</p>\n<h3>Noncompliant code example</h3>\n<pre>\ndef find_file_which_contains(expected_content, paths):\n    file = None\n    for path in paths:\n        try:\n            # \"open\" will raise IsADirectoryError if the provided path is a directory but it will be stopped by the  \"return\" and \"continue\"\n            file = open(path, 'r')\n            actual_content = file.read()\n        except FileNotFoundError as exception:\n            # This exception will never pass the \"finally\" block because of \"return\" and \"continue\"\n            raise ValueError(f\"'paths' should only contain existing files. File ${path} does not exist.\")\n        finally:\n            file.close()\n            if actual_content != expected_content:\n                # Note that \"continue\" is allowed in a \"finally\" block only since python 3.8\n                continue  # Noncompliant. This will prevent exceptions raised by the \"try\" block and \"except\" block from raising.\n            else:\n                return path # Noncompliant. Same as for \"continue\"\n    return None\n\n# This will return None instead of raising ValueError from the \"except\" block\nfind_file_which_contains(\"some content\", [\"file_which_does_not_exist\"])\n\n# This will return None instead of raising IsADirectoryError from the \"try\" block\nfind_file_which_contains(\"some content\", [\"a_directory\"])\n\nimport sys\n\nwhile True:\n    try:\n        sys.exit(1)\n    except (SystemExit) as e:\n        print(\"Exiting\")\n        raise\n    finally:\n        break  # This will prevent SystemExit from raising\n\ndef continue_whatever_happens_noncompliant():\n    for i in range(10):\n        try:\n            raise ValueError()\n        finally:\n            continue  # Noncompliant\n</pre>\n<h3>Compliant solution</h3>\n<pre>\n# Note that using \"with open(...) as\" would be better. We keep the example as is just for demonstration purpose.\n\ndef find_file_which_contains(expected_content, paths):\n    file = None\n    for path in paths:\n        try:\n            file = open(path, 'r')\n            actual_content = file.read()\n            if actual_content != expected_content:\n                continue\n            else:\n                return path\n        except FileNotFoundError as exception:\n            raise ValueError(f\"'paths' should only contain existing files. File ${path} does not exist.\")\n        finally:\n            if file:\n                file.close()\n    return None\n\n# This raises ValueError\nfind_file_which_contains(\"some content\", [\"file_which_does_not_exist\"])\n\n# This raises IsADirectoryError\nfind_file_which_contains(\"some content\", [\"a_directory\"])\n\nimport sys\n\nwhile True:\n    try:\n        sys.exit(1)\n    except (SystemExit) as e:\n        print(\"Exiting\")\n        raise # SystemExit is re-raised\n\nimport logging\n\ndef continue_whatever_happens_compliant():\n    for i in range(10):\n        try:\n            raise ValueError()\n        except Exception:\n            logging.exception(\"Failed\")  # Ignore all \"Exception\" subclasses yet allow SystemExit and other important exceptions to pass\n</pre>"
+        },
+        {
+          "key": "resources",
+          "content": "<ul>\n  <li>Python documentation - <a href=\"https://docs.python.org/3/reference/compound_stmts.html#except\">the <code>try</code> statement</a></li>\n</ul>"
+        }
+      ],
+      "educationPrinciples": [],
+      "updatedAt": "2026-08-17T03:16:32+0000",
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "HIGH"
+        }
+      ]
+    },
+    "actives": []
+  }
+}

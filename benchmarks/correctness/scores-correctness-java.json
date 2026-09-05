@@ -1,0 +1,828 @@
+{
+ "groundTruth": {
+  "corpus": "benchmarks/correctness/correctness-java",
+  "entries": 33
+ },
+ "lineTolerance": 5,
+ "scores": [
+  {
+   "tool": "vantage",
+   "tp": 0,
+   "fp": 3,
+   "fn": 33,
+   "precision": 0,
+   "recall": 0,
+   "f1": 0,
+   "tpDetails": [],
+   "fpDetails": [
+    {
+     "file": "benchmarks/correctness/correctness-java/CostCorr.java",
+     "line": 13,
+     "type": "ssrf",
+     "description": "[NEBULA] HttpRequest without host allowlist \u2014 untrusted cdn (CWE-830)"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-java/CostCorr.java",
+     "line": 29,
+     "type": "ssrf",
+     "description": "[NEBULA] HttpRequest without host allowlist \u2014 untrusted cdn (CWE-830)"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-java/PrivacyCorr.java",
+     "line": 13,
+     "type": "xss",
+     "description": "[NEBULA] PrintWriter.print of concatenated HTML without encoding \u2014 xss (CWE-79)"
+    }
+   ],
+   "fnDetails": [
+    {
+     "id": "jv-corr-01",
+     "file": "benchmarks/correctness/correctness-java/KeplerCorr.java",
+     "line": 10,
+     "type": "swallowed-error",
+     "description": "Empty catch block discards the save error."
+    },
+    {
+     "id": "jv-corr-02",
+     "file": "benchmarks/correctness/correctness-java/KeplerCorr.java",
+     "line": 12,
+     "type": "off-by-one",
+     "description": "Loop runs one past the array end."
+    },
+    {
+     "id": "jv-corr-03",
+     "file": "benchmarks/correctness/correctness-java/KeplerCorr.java",
+     "line": 15,
+     "type": "nan-compare",
+     "description": "== against NaN is always false."
+    },
+    {
+     "id": "jv-corr-04",
+     "file": "benchmarks/correctness/correctness-java/KeplerCorr.java",
+     "line": 20,
+     "type": "unreachable-code",
+     "description": "Statement after return never executes."
+    },
+    {
+     "id": "jv-corr-05",
+     "file": "benchmarks/correctness/correctness-java/ConcurrencyCorr.java",
+     "line": 10,
+     "type": "check-then-act",
+     "description": "Map presence check and put are not atomic."
+    },
+    {
+     "id": "jv-corr-06",
+     "file": "benchmarks/correctness/correctness-java/ConcurrencyCorr.java",
+     "line": 11,
+     "type": "shared-mutation",
+     "description": "Unlocked write to shared static map."
+    },
+    {
+     "id": "jv-corr-07",
+     "file": "benchmarks/correctness/correctness-java/ConcurrencyCorr.java",
+     "line": 17,
+     "type": "shared-mutation",
+     "description": "Unlocked read-modify-write on shared static total."
+    },
+    {
+     "id": "jv-corr-08",
+     "file": "benchmarks/correctness/correctness-java/PrivacyCorr.java",
+     "line": 9,
+     "type": "object-in-log",
+     "description": "Whole request object passed to a log sink."
+    },
+    {
+     "id": "jv-corr-09",
+     "file": "benchmarks/correctness/correctness-java/PrivacyCorr.java",
+     "line": 13,
+     "type": "error-to-client",
+     "description": "Raw exception object written to the client."
+    },
+    {
+     "id": "jv-corr-10",
+     "file": "benchmarks/correctness/correctness-java/PrivacyCorr.java",
+     "line": 15,
+     "type": "db-row-in-error",
+     "description": "Raw DB rows embedded in an error message."
+    },
+    {
+     "id": "jv-corr-11",
+     "file": "benchmarks/correctness/correctness-java/PrivacyCorr.java",
+     "line": 19,
+     "type": "pii-in-log",
+     "description": "Email literal written to a log sink."
+    },
+    {
+     "id": "jv-corr-12",
+     "file": "benchmarks/correctness/correctness-java/CostCorr.java",
+     "line": 15,
+     "type": "paid-call-in-loop",
+     "description": "Billable send issued per loop iteration."
+    },
+    {
+     "id": "jv-corr-13",
+     "file": "benchmarks/correctness/correctness-java/CostCorr.java",
+     "line": 21,
+     "type": "unpaginated-list",
+     "description": "List call with no pagination token."
+    },
+    {
+     "id": "jv-corr-14",
+     "file": "benchmarks/correctness/correctness-java/CostCorr.java",
+     "line": 28,
+     "type": "uncapped-retry",
+     "description": "Unbounded retry loop with no attempt cap."
+    },
+    {
+     "id": "jv-corr-15",
+     "file": "benchmarks/correctness/correctness-java/CostCorr.java",
+     "line": 30,
+     "type": "paid-call-in-loop",
+     "description": "Billable send issued per retry iteration."
+    },
+    {
+     "id": "jv-corr-16",
+     "file": "benchmarks/correctness/correctness-java/CostCorr.java",
+     "line": 37,
+     "type": "unguarded-recursion",
+     "description": "Recursive walk with no depth guard."
+    },
+    {
+     "id": "jv-corr-17",
+     "file": "benchmarks/correctness/correctness-java/ContractDriftCorr.java",
+     "line": 10,
+     "type": "predicate-side-effect",
+     "description": "isReady predicate mutates state."
+    },
+    {
+     "id": "jv-corr-18",
+     "file": "benchmarks/correctness/correctness-java/ContractDriftCorr.java",
+     "line": 17,
+     "type": "contract-throw",
+     "description": "parse documented never-throws contains a throw."
+    },
+    {
+     "id": "jv-corr-19",
+     "file": "benchmarks/correctness/correctness-java/ContractDriftCorr.java",
+     "line": 24,
+     "type": "contract-write",
+     "description": "get documented read-only performs a write."
+    },
+    {
+     "id": "jv-corr-20",
+     "file": "benchmarks/correctness/correctness-java/ContractDriftCorr.java",
+     "line": 31,
+     "type": "validator-truthy",
+     "description": "isValid returns 1 instead of a boolean."
+    },
+    {
+     "id": "jv-corr-21",
+     "file": "benchmarks/correctness/correctness-java/ContractDriftCorr.java",
+     "line": 37,
+     "type": "contract-returns",
+     "description": "done documented to report has no value-returning path."
+    },
+    {
+     "id": "jv-corr-22",
+     "file": "benchmarks/correctness/correctness-java/ResourceLeakCorr.java",
+     "line": 16,
+     "type": "timer-leak",
+     "description": "Scheduled pool is never shut down."
+    },
+    {
+     "id": "jv-corr-23",
+     "file": "benchmarks/correctness/correctness-java/ResourceLeakCorr.java",
+     "line": 20,
+     "type": "unclosed-handle",
+     "description": "File stream never closed."
+    },
+    {
+     "id": "jv-corr-24",
+     "file": "benchmarks/correctness/correctness-java/ResourceLeakCorr.java",
+     "line": 25,
+     "type": "listener-leak",
+     "description": "Listener added with no removal path."
+    },
+    {
+     "id": "jv-corr-25",
+     "file": "benchmarks/correctness/correctness-java/ClockCorr.java",
+     "line": 7,
+     "type": "wall-clock-branch",
+     "description": "Access branch driven directly by wall clock."
+    },
+    {
+     "id": "jv-corr-26",
+     "file": "benchmarks/correctness/correctness-java/ClockCorr.java",
+     "line": 13,
+     "type": "hardcoded-date",
+     "description": "Hardcoded date literal drives behavior."
+    },
+    {
+     "id": "jv-corr-27",
+     "file": "benchmarks/correctness/correctness-java/ClockCorr.java",
+     "line": 13,
+     "type": "wall-clock-branch",
+     "description": "Promo branch driven directly by wall clock."
+    },
+    {
+     "id": "jv-corr-28",
+     "file": "benchmarks/correctness/correctness-java/ClockCorr.java",
+     "line": 17,
+     "type": "timer-correctness",
+     "description": "Sleep used as a readiness signal."
+    },
+    {
+     "id": "jv-corr-29",
+     "file": "benchmarks/correctness/correctness-java/CorrectnessTest.java",
+     "line": 5,
+     "type": "mocked-unit-under-test",
+     "description": "Test exercises a local stub, not add."
+    },
+    {
+     "id": "jv-corr-30",
+     "file": "benchmarks/correctness/correctness-java/CorrectnessTest.java",
+     "line": 10,
+     "type": "assertion-free-test",
+     "description": "Test block contains no assertion."
+    },
+    {
+     "id": "jv-corr-31",
+     "file": "benchmarks/correctness/correctness-java/CorrectnessTest.java",
+     "line": 14,
+     "type": "snapshot-only-test",
+     "description": "Test only golden-compares, printing mismatch instead of failing."
+    },
+    {
+     "id": "jv-corr-32",
+     "file": "benchmarks/correctness/correctness-java/CorrectnessTest.java",
+     "line": 24,
+     "type": "swallowed-error-in-test",
+     "description": "Test swallows risky() errors via an empty block."
+    },
+    {
+     "id": "jv-corr-33",
+     "file": "benchmarks/correctness/correctness-java/CorrectnessTest.java",
+     "line": 26,
+     "type": "tautological-assert",
+     "description": "assert true always passes; test certifies nothing."
+    }
+   ],
+   "provenance": {
+    "findings": "benchmarks/correctness/vantage-correctness-java-full.json",
+    "dual_run": "byte-identical"
+   }
+  },
+  {
+   "tool": "sonarqube",
+   "tp": 2,
+   "fp": 0,
+   "fn": 31,
+   "precision": 1,
+   "recall": 0.06060606060606061,
+   "f1": 0.1142857142857143,
+   "tpDetails": [
+    {
+     "file": "benchmarks/correctness/correctness-java/CostCorr.java",
+     "line": 28,
+     "type": "uncapped-retry",
+     "gt": "jv-corr-14"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-java/ResourceLeakCorr.java",
+     "line": 20,
+     "type": "unclosed-handle",
+     "gt": "jv-corr-23"
+    }
+   ],
+   "fpDetails": [],
+   "fnDetails": [
+    {
+     "id": "jv-corr-01",
+     "file": "benchmarks/correctness/correctness-java/KeplerCorr.java",
+     "line": 10,
+     "type": "swallowed-error",
+     "description": "Empty catch block discards the save error."
+    },
+    {
+     "id": "jv-corr-02",
+     "file": "benchmarks/correctness/correctness-java/KeplerCorr.java",
+     "line": 12,
+     "type": "off-by-one",
+     "description": "Loop runs one past the array end."
+    },
+    {
+     "id": "jv-corr-03",
+     "file": "benchmarks/correctness/correctness-java/KeplerCorr.java",
+     "line": 15,
+     "type": "nan-compare",
+     "description": "== against NaN is always false."
+    },
+    {
+     "id": "jv-corr-04",
+     "file": "benchmarks/correctness/correctness-java/KeplerCorr.java",
+     "line": 20,
+     "type": "unreachable-code",
+     "description": "Statement after return never executes."
+    },
+    {
+     "id": "jv-corr-05",
+     "file": "benchmarks/correctness/correctness-java/ConcurrencyCorr.java",
+     "line": 10,
+     "type": "check-then-act",
+     "description": "Map presence check and put are not atomic."
+    },
+    {
+     "id": "jv-corr-06",
+     "file": "benchmarks/correctness/correctness-java/ConcurrencyCorr.java",
+     "line": 11,
+     "type": "shared-mutation",
+     "description": "Unlocked write to shared static map."
+    },
+    {
+     "id": "jv-corr-07",
+     "file": "benchmarks/correctness/correctness-java/ConcurrencyCorr.java",
+     "line": 17,
+     "type": "shared-mutation",
+     "description": "Unlocked read-modify-write on shared static total."
+    },
+    {
+     "id": "jv-corr-08",
+     "file": "benchmarks/correctness/correctness-java/PrivacyCorr.java",
+     "line": 9,
+     "type": "object-in-log",
+     "description": "Whole request object passed to a log sink."
+    },
+    {
+     "id": "jv-corr-09",
+     "file": "benchmarks/correctness/correctness-java/PrivacyCorr.java",
+     "line": 13,
+     "type": "error-to-client",
+     "description": "Raw exception object written to the client."
+    },
+    {
+     "id": "jv-corr-10",
+     "file": "benchmarks/correctness/correctness-java/PrivacyCorr.java",
+     "line": 15,
+     "type": "db-row-in-error",
+     "description": "Raw DB rows embedded in an error message."
+    },
+    {
+     "id": "jv-corr-11",
+     "file": "benchmarks/correctness/correctness-java/PrivacyCorr.java",
+     "line": 19,
+     "type": "pii-in-log",
+     "description": "Email literal written to a log sink."
+    },
+    {
+     "id": "jv-corr-12",
+     "file": "benchmarks/correctness/correctness-java/CostCorr.java",
+     "line": 15,
+     "type": "paid-call-in-loop",
+     "description": "Billable send issued per loop iteration."
+    },
+    {
+     "id": "jv-corr-13",
+     "file": "benchmarks/correctness/correctness-java/CostCorr.java",
+     "line": 21,
+     "type": "unpaginated-list",
+     "description": "List call with no pagination token."
+    },
+    {
+     "id": "jv-corr-15",
+     "file": "benchmarks/correctness/correctness-java/CostCorr.java",
+     "line": 30,
+     "type": "paid-call-in-loop",
+     "description": "Billable send issued per retry iteration."
+    },
+    {
+     "id": "jv-corr-16",
+     "file": "benchmarks/correctness/correctness-java/CostCorr.java",
+     "line": 37,
+     "type": "unguarded-recursion",
+     "description": "Recursive walk with no depth guard."
+    },
+    {
+     "id": "jv-corr-17",
+     "file": "benchmarks/correctness/correctness-java/ContractDriftCorr.java",
+     "line": 10,
+     "type": "predicate-side-effect",
+     "description": "isReady predicate mutates state."
+    },
+    {
+     "id": "jv-corr-18",
+     "file": "benchmarks/correctness/correctness-java/ContractDriftCorr.java",
+     "line": 17,
+     "type": "contract-throw",
+     "description": "parse documented never-throws contains a throw."
+    },
+    {
+     "id": "jv-corr-19",
+     "file": "benchmarks/correctness/correctness-java/ContractDriftCorr.java",
+     "line": 24,
+     "type": "contract-write",
+     "description": "get documented read-only performs a write."
+    },
+    {
+     "id": "jv-corr-20",
+     "file": "benchmarks/correctness/correctness-java/ContractDriftCorr.java",
+     "line": 31,
+     "type": "validator-truthy",
+     "description": "isValid returns 1 instead of a boolean."
+    },
+    {
+     "id": "jv-corr-21",
+     "file": "benchmarks/correctness/correctness-java/ContractDriftCorr.java",
+     "line": 37,
+     "type": "contract-returns",
+     "description": "done documented to report has no value-returning path."
+    },
+    {
+     "id": "jv-corr-22",
+     "file": "benchmarks/correctness/correctness-java/ResourceLeakCorr.java",
+     "line": 16,
+     "type": "timer-leak",
+     "description": "Scheduled pool is never shut down."
+    },
+    {
+     "id": "jv-corr-24",
+     "file": "benchmarks/correctness/correctness-java/ResourceLeakCorr.java",
+     "line": 25,
+     "type": "listener-leak",
+     "description": "Listener added with no removal path."
+    },
+    {
+     "id": "jv-corr-25",
+     "file": "benchmarks/correctness/correctness-java/ClockCorr.java",
+     "line": 7,
+     "type": "wall-clock-branch",
+     "description": "Access branch driven directly by wall clock."
+    },
+    {
+     "id": "jv-corr-26",
+     "file": "benchmarks/correctness/correctness-java/ClockCorr.java",
+     "line": 13,
+     "type": "hardcoded-date",
+     "description": "Hardcoded date literal drives behavior."
+    },
+    {
+     "id": "jv-corr-27",
+     "file": "benchmarks/correctness/correctness-java/ClockCorr.java",
+     "line": 13,
+     "type": "wall-clock-branch",
+     "description": "Promo branch driven directly by wall clock."
+    },
+    {
+     "id": "jv-corr-28",
+     "file": "benchmarks/correctness/correctness-java/ClockCorr.java",
+     "line": 17,
+     "type": "timer-correctness",
+     "description": "Sleep used as a readiness signal."
+    },
+    {
+     "id": "jv-corr-29",
+     "file": "benchmarks/correctness/correctness-java/CorrectnessTest.java",
+     "line": 5,
+     "type": "mocked-unit-under-test",
+     "description": "Test exercises a local stub, not add."
+    },
+    {
+     "id": "jv-corr-30",
+     "file": "benchmarks/correctness/correctness-java/CorrectnessTest.java",
+     "line": 10,
+     "type": "assertion-free-test",
+     "description": "Test block contains no assertion."
+    },
+    {
+     "id": "jv-corr-31",
+     "file": "benchmarks/correctness/correctness-java/CorrectnessTest.java",
+     "line": 14,
+     "type": "snapshot-only-test",
+     "description": "Test only golden-compares, printing mismatch instead of failing."
+    },
+    {
+     "id": "jv-corr-32",
+     "file": "benchmarks/correctness/correctness-java/CorrectnessTest.java",
+     "line": 24,
+     "type": "swallowed-error-in-test",
+     "description": "Test swallows risky() errors via an empty block."
+    },
+    {
+     "id": "jv-corr-33",
+     "file": "benchmarks/correctness/correctness-java/CorrectnessTest.java",
+     "line": 26,
+     "type": "tautological-assert",
+     "description": "assert true always passes; test certifies nothing."
+    }
+   ],
+   "toolVersion": "26.8.0.126808",
+   "provenance": {
+    "raw": "benchmarks/correctness/sonar-correctness-java-raw.sarif",
+    "mapped": "benchmarks/correctness/sonar-correctness-java-mapped.sarif",
+    "mapper": "benchmarks/correctness/map-sonar-correctness.js",
+    "scored_set": "BUG only (pre-committed for Wave B)"
+   }
+  },
+  {
+   "tool": "codeql-quality",
+   "tp": 2,
+   "fp": 8,
+   "fn": 31,
+   "precision": 0.2,
+   "recall": 0.06060606060606061,
+   "f1": 0.0930232558139535,
+   "tpDetails": [
+    {
+     "file": "benchmarks/correctness/correctness-java/KeplerCorr.java",
+     "line": 15,
+     "type": "nan-compare",
+     "gt": "jv-corr-03"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-java/KeplerCorr.java",
+     "line": 13,
+     "type": "off-by-one",
+     "gt": "jv-corr-02"
+    }
+   ],
+   "fpDetails": [
+    {
+     "file": "benchmarks/correctness/correctness-java/PrivacyCorr.java",
+     "line": 9,
+     "type": "java/call-to-object-tostring",
+     "description": "Default toString(): Request inherits toString() from Object, and so is not suitable for printing."
+    },
+    {
+     "file": "benchmarks/correctness/correctness-java/ConcurrencyCorr.java",
+     "line": 20,
+     "type": "java/unused-parameter",
+     "description": "The parameter 'key' is never used."
+    },
+    {
+     "file": "benchmarks/correctness/correctness-java/CorrectnessTest.java",
+     "line": 30,
+     "type": "java/unused-parameter",
+     "description": "The parameter 's' is never used."
+    },
+    {
+     "file": "benchmarks/correctness/correctness-java/CostCorr.java",
+     "line": 43,
+     "type": "java/unused-parameter",
+     "description": "The parameter 'url' is never used."
+    },
+    {
+     "file": "benchmarks/correctness/correctness-java/CostCorr.java",
+     "line": 43,
+     "type": "java/unused-parameter",
+     "description": "The parameter 'body' is never used."
+    },
+    {
+     "file": "benchmarks/correctness/correctness-java/CostCorr.java",
+     "line": 42,
+     "type": "java/unused-parameter",
+     "description": "The parameter 's' is never used."
+    },
+    {
+     "file": "benchmarks/correctness/correctness-java/CostCorr.java",
+     "line": 41,
+     "type": "java/unused-parameter",
+     "description": "The parameter 's' is never used."
+    },
+    {
+     "file": "benchmarks/correctness/correctness-java/KeplerCorr.java",
+     "line": 4,
+     "type": "java/unused-parameter",
+     "description": "The parameter 'v' is never used."
+    }
+   ],
+   "fnDetails": [
+    {
+     "id": "jv-corr-01",
+     "file": "benchmarks/correctness/correctness-java/KeplerCorr.java",
+     "line": 10,
+     "type": "swallowed-error",
+     "description": "Empty catch block discards the save error."
+    },
+    {
+     "id": "jv-corr-04",
+     "file": "benchmarks/correctness/correctness-java/KeplerCorr.java",
+     "line": 20,
+     "type": "unreachable-code",
+     "description": "Statement after return never executes."
+    },
+    {
+     "id": "jv-corr-05",
+     "file": "benchmarks/correctness/correctness-java/ConcurrencyCorr.java",
+     "line": 10,
+     "type": "check-then-act",
+     "description": "Map presence check and put are not atomic."
+    },
+    {
+     "id": "jv-corr-06",
+     "file": "benchmarks/correctness/correctness-java/ConcurrencyCorr.java",
+     "line": 11,
+     "type": "shared-mutation",
+     "description": "Unlocked write to shared static map."
+    },
+    {
+     "id": "jv-corr-07",
+     "file": "benchmarks/correctness/correctness-java/ConcurrencyCorr.java",
+     "line": 17,
+     "type": "shared-mutation",
+     "description": "Unlocked read-modify-write on shared static total."
+    },
+    {
+     "id": "jv-corr-08",
+     "file": "benchmarks/correctness/correctness-java/PrivacyCorr.java",
+     "line": 9,
+     "type": "object-in-log",
+     "description": "Whole request object passed to a log sink."
+    },
+    {
+     "id": "jv-corr-09",
+     "file": "benchmarks/correctness/correctness-java/PrivacyCorr.java",
+     "line": 13,
+     "type": "error-to-client",
+     "description": "Raw exception object written to the client."
+    },
+    {
+     "id": "jv-corr-10",
+     "file": "benchmarks/correctness/correctness-java/PrivacyCorr.java",
+     "line": 15,
+     "type": "db-row-in-error",
+     "description": "Raw DB rows embedded in an error message."
+    },
+    {
+     "id": "jv-corr-11",
+     "file": "benchmarks/correctness/correctness-java/PrivacyCorr.java",
+     "line": 19,
+     "type": "pii-in-log",
+     "description": "Email literal written to a log sink."
+    },
+    {
+     "id": "jv-corr-12",
+     "file": "benchmarks/correctness/correctness-java/CostCorr.java",
+     "line": 15,
+     "type": "paid-call-in-loop",
+     "description": "Billable send issued per loop iteration."
+    },
+    {
+     "id": "jv-corr-13",
+     "file": "benchmarks/correctness/correctness-java/CostCorr.java",
+     "line": 21,
+     "type": "unpaginated-list",
+     "description": "List call with no pagination token."
+    },
+    {
+     "id": "jv-corr-14",
+     "file": "benchmarks/correctness/correctness-java/CostCorr.java",
+     "line": 28,
+     "type": "uncapped-retry",
+     "description": "Unbounded retry loop with no attempt cap."
+    },
+    {
+     "id": "jv-corr-15",
+     "file": "benchmarks/correctness/correctness-java/CostCorr.java",
+     "line": 30,
+     "type": "paid-call-in-loop",
+     "description": "Billable send issued per retry iteration."
+    },
+    {
+     "id": "jv-corr-16",
+     "file": "benchmarks/correctness/correctness-java/CostCorr.java",
+     "line": 37,
+     "type": "unguarded-recursion",
+     "description": "Recursive walk with no depth guard."
+    },
+    {
+     "id": "jv-corr-17",
+     "file": "benchmarks/correctness/correctness-java/ContractDriftCorr.java",
+     "line": 10,
+     "type": "predicate-side-effect",
+     "description": "isReady predicate mutates state."
+    },
+    {
+     "id": "jv-corr-18",
+     "file": "benchmarks/correctness/correctness-java/ContractDriftCorr.java",
+     "line": 17,
+     "type": "contract-throw",
+     "description": "parse documented never-throws contains a throw."
+    },
+    {
+     "id": "jv-corr-19",
+     "file": "benchmarks/correctness/correctness-java/ContractDriftCorr.java",
+     "line": 24,
+     "type": "contract-write",
+     "description": "get documented read-only performs a write."
+    },
+    {
+     "id": "jv-corr-20",
+     "file": "benchmarks/correctness/correctness-java/ContractDriftCorr.java",
+     "line": 31,
+     "type": "validator-truthy",
+     "description": "isValid returns 1 instead of a boolean."
+    },
+    {
+     "id": "jv-corr-21",
+     "file": "benchmarks/correctness/correctness-java/ContractDriftCorr.java",
+     "line": 37,
+     "type": "contract-returns",
+     "description": "done documented to report has no value-returning path."
+    },
+    {
+     "id": "jv-corr-22",
+     "file": "benchmarks/correctness/correctness-java/ResourceLeakCorr.java",
+     "line": 16,
+     "type": "timer-leak",
+     "description": "Scheduled pool is never shut down."
+    },
+    {
+     "id": "jv-corr-23",
+     "file": "benchmarks/correctness/correctness-java/ResourceLeakCorr.java",
+     "line": 20,
+     "type": "unclosed-handle",
+     "description": "File stream never closed."
+    },
+    {
+     "id": "jv-corr-24",
+     "file": "benchmarks/correctness/correctness-java/ResourceLeakCorr.java",
+     "line": 25,
+     "type": "listener-leak",
+     "description": "Listener added with no removal path."
+    },
+    {
+     "id": "jv-corr-25",
+     "file": "benchmarks/correctness/correctness-java/ClockCorr.java",
+     "line": 7,
+     "type": "wall-clock-branch",
+     "description": "Access branch driven directly by wall clock."
+    },
+    {
+     "id": "jv-corr-26",
+     "file": "benchmarks/correctness/correctness-java/ClockCorr.java",
+     "line": 13,
+     "type": "hardcoded-date",
+     "description": "Hardcoded date literal drives behavior."
+    },
+    {
+     "id": "jv-corr-27",
+     "file": "benchmarks/correctness/correctness-java/ClockCorr.java",
+     "line": 13,
+     "type": "wall-clock-branch",
+     "description": "Promo branch driven directly by wall clock."
+    },
+    {
+     "id": "jv-corr-28",
+     "file": "benchmarks/correctness/correctness-java/ClockCorr.java",
+     "line": 17,
+     "type": "timer-correctness",
+     "description": "Sleep used as a readiness signal."
+    },
+    {
+     "id": "jv-corr-29",
+     "file": "benchmarks/correctness/correctness-java/CorrectnessTest.java",
+     "line": 5,
+     "type": "mocked-unit-under-test",
+     "description": "Test exercises a local stub, not add."
+    },
+    {
+     "id": "jv-corr-30",
+     "file": "benchmarks/correctness/correctness-java/CorrectnessTest.java",
+     "line": 10,
+     "type": "assertion-free-test",
+     "description": "Test block contains no assertion."
+    },
+    {
+     "id": "jv-corr-31",
+     "file": "benchmarks/correctness/correctness-java/CorrectnessTest.java",
+     "line": 14,
+     "type": "snapshot-only-test",
+     "description": "Test only golden-compares, printing mismatch instead of failing."
+    },
+    {
+     "id": "jv-corr-32",
+     "file": "benchmarks/correctness/correctness-java/CorrectnessTest.java",
+     "line": 24,
+     "type": "swallowed-error-in-test",
+     "description": "Test swallows risky() errors via an empty block."
+    },
+    {
+     "id": "jv-corr-33",
+     "file": "benchmarks/correctness/correctness-java/CorrectnessTest.java",
+     "line": 26,
+     "type": "tautological-assert",
+     "description": "assert true always passes; test certifies nothing."
+    }
+   ],
+   "toolVersion": "2.26.3 / java-queries 1.11.8",
+   "provenance": {
+    "raw": "benchmarks/correctness/codeql-correctness-java-raw.sarif",
+    "mapped": "benchmarks/correctness/codeql-correctness-java-mapped.sarif",
+    "mapper": "benchmarks/correctness/map-codeql-correctness.js",
+    "suite": "java-security-and-quality.qls",
+    "db_log": "benchmarks/correctness/codeql-correctness-java-db.log",
+    "compile_note": "per-file javac; KeplerCorr planted unreachable is a javac error (jv-corr-04); other 7 files compile"
+   }
+  }
+ ],
+ "misruns": []
+}

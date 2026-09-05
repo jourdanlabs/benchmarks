@@ -1,0 +1,1013 @@
+{
+ "corpus": "benchmarks/correctness/realworld-ts",
+ "vulnerabilities": [
+  {
+   "id": "rw-ts-01",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-ts/ts_cmdi.ts",
+   "line": 8,
+   "type": "command-injection",
+   "severity": "HIGH",
+   "description": "Shell command assembled by concatenating a query parameter.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-78",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "node:child_process",
+    "symbol": "child_process.exec"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_cmdi.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-02",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-ts/ts_cmdi.ts",
+   "line": 12,
+   "type": "command-injection",
+   "severity": "HIGH",
+   "description": "Shell history command assembled by concatenating a revision parameter.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-78",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "node:child_process",
+    "symbol": "child_process.exec"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_cmdi.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-03",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-ts/ts_cmdi.ts",
+   "line": 16,
+   "type": "command-injection",
+   "severity": "HIGH",
+   "description": "File-display command interpolated with a request field inside a template literal.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-78",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "node:child_process",
+    "symbol": "child_process.exec"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_cmdi.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-04",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-ts/ts_cmdi.ts",
+   "line": 20,
+   "type": "command-injection",
+   "severity": "HIGH",
+   "description": "Search command assembled by concatenating a search-term parameter.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-78",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "node:child_process",
+    "symbol": "child_process.exec"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_cmdi.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-05",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-ts/ts_path.ts",
+   "line": 9,
+   "type": "ssrf",
+   "severity": "HIGH",
+   "description": "Filesystem read rooted at a fixed directory but joined with a filename parameter.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-22",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "node:fs",
+    "symbol": "fs.readFileSync"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_path.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-06",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-ts/ts_path.ts",
+   "line": 13,
+   "type": "ssrf",
+   "severity": "HIGH",
+   "description": "Document read joined with a document-name parameter.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-22",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "node:fs",
+    "symbol": "fs.readFileSync"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_path.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-07",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-ts/ts_path.ts",
+   "line": 17,
+   "type": "ssrf",
+   "severity": "HIGH",
+   "description": "File write joined with a note-name parameter.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-22",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "node:fs",
+    "symbol": "fs.writeFileSync"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_path.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-08",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-ts/ts_path.ts",
+   "line": 21,
+   "type": "ssrf",
+   "severity": "HIGH",
+   "description": "Directory listing joined with a directory parameter.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-22",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "node:fs",
+    "symbol": "fs.readdirSync"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_path.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-09",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-ts/ts_pp.ts",
+   "line": 8,
+   "type": "prototype-pollution",
+   "severity": "HIGH",
+   "description": "Deep merge of a request body into a target object without key filtering.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-1321",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "lodash",
+    "symbol": "_.merge"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_pp.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-10",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-ts/ts_pp.ts",
+   "line": 12,
+   "type": "prototype-pollution",
+   "severity": "HIGH",
+   "description": "Defaults merge of a request body without key filtering.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-1321",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "lodash",
+    "symbol": "_.defaultsDeep"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_pp.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-11",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-ts/ts_pp.ts",
+   "line": 16,
+   "type": "prototype-pollution",
+   "severity": "HIGH",
+   "description": "Bulk assign of a request body onto an account record without an allowlist.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-1321",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "Object",
+    "symbol": "Object.assign"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_pp.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-12",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-ts/ts_pp.ts",
+   "line": 20,
+   "type": "prototype-pollution",
+   "severity": "HIGH",
+   "description": "Computed-key store with a caller-supplied key and no prototype-key guard.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-1321",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "Object",
+    "symbol": "computed-key assign"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_pp.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-13",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-ts/ts_pp.ts",
+   "line": 24,
+   "type": "prototype-pollution",
+   "severity": "HIGH",
+   "description": "Flag table write with a caller-supplied name and no prototype-key guard.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-1321",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "Object",
+    "symbol": "computed-key assign"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_pp.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-14",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-ts/ts_random.ts",
+   "line": 7,
+   "type": "insecure-random",
+   "severity": "MED",
+   "description": "Session token drawn from a non-cryptographic PRNG.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-330",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "Math",
+    "symbol": "Math.random"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_random.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-15",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-ts/ts_random.ts",
+   "line": 12,
+   "type": "insecure-random",
+   "severity": "MED",
+   "description": "Session identifier drawn from a non-cryptographic PRNG.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-330",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "Math",
+    "symbol": "Math.random"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_random.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-16",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-ts/ts_random.ts",
+   "line": 17,
+   "type": "insecure-random",
+   "severity": "MED",
+   "description": "Single-use nonce drawn from a non-cryptographic PRNG.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-330",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "Math",
+    "symbol": "Math.random"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_random.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-17",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-ts/ts_redirect.ts",
+   "line": 7,
+   "type": "open-redirect",
+   "severity": "HIGH",
+   "description": "Navigation redirect issued to a caller-supplied next URL.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-601",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "express",
+    "symbol": "res.redirect"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_redirect.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-18",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-ts/ts_redirect.ts",
+   "line": 11,
+   "type": "open-redirect",
+   "severity": "HIGH",
+   "description": "Navigation redirect issued to a caller-supplied destination URL.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-601",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "express",
+    "symbol": "res.redirect"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_redirect.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-19",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-ts/ts_redirect.ts",
+   "line": 15,
+   "type": "open-redirect",
+   "severity": "HIGH",
+   "description": "Post-action redirect issued to a body-supplied target URL.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-601",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "express",
+    "symbol": "res.redirect"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_redirect.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-20",
+   "engine": "pulsar",
+   "file": "benchmarks/correctness/realworld-ts/ts_redos.ts",
+   "line": 7,
+   "type": "redos",
+   "severity": "MED",
+   "description": "Regular expression compiled from a query parameter.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-1333",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "RegExp",
+    "symbol": "new RegExp"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_redos.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-21",
+   "engine": "pulsar",
+   "file": "benchmarks/correctness/realworld-ts/ts_redos.ts",
+   "line": 11,
+   "type": "redos",
+   "severity": "MED",
+   "description": "Anchored pattern interpolated with a query parameter.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-1333",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "RegExp",
+    "symbol": "new RegExp"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_redos.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-22",
+   "engine": "pulsar",
+   "file": "benchmarks/correctness/realworld-ts/ts_redos.ts",
+   "line": 15,
+   "type": "redos",
+   "severity": "MED",
+   "description": "Nested-quantifier pattern applied to an external serial.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-1333",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "RegExp",
+    "symbol": "regex literal"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_redos.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-23",
+   "engine": "pulsar",
+   "file": "benchmarks/correctness/realworld-ts/ts_redos.ts",
+   "line": 19,
+   "type": "redos",
+   "severity": "MED",
+   "description": "Nested-quantifier numeric pattern applied to an external batch id.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-1333",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "RegExp",
+    "symbol": "regex literal"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_redos.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-24",
+   "engine": "pulsar",
+   "file": "benchmarks/correctness/realworld-ts/ts_secret.ts",
+   "line": 6,
+   "type": "hardcoded-secret",
+   "severity": "HIGH",
+   "description": "Live billing key embedded as a module constant.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-798",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "const apiKey",
+    "symbol": "string literal"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_secret.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-25",
+   "engine": "pulsar",
+   "file": "benchmarks/correctness/realworld-ts/ts_secret.ts",
+   "line": 12,
+   "type": "hardcoded-secret",
+   "severity": "HIGH",
+   "description": "Cloud access-key identifier embedded as a module constant.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-798",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "const awsKey",
+    "symbol": "string literal"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_secret.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-26",
+   "engine": "pulsar",
+   "file": "benchmarks/correctness/realworld-ts/ts_secret.ts",
+   "line": 18,
+   "type": "hardcoded-secret",
+   "severity": "HIGH",
+   "description": "Deploy password embedded as a module constant.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-798",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "const deployPassword",
+    "symbol": "string literal"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_secret.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-27",
+   "engine": "pulsar",
+   "file": "benchmarks/correctness/realworld-ts/ts_secret.ts",
+   "line": 24,
+   "type": "hardcoded-secret",
+   "severity": "HIGH",
+   "description": "PEM private key embedded as a module constant.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-798",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "const privateKeyPem",
+    "symbol": "string literal"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_secret.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-28",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-ts/ts_sqli.ts",
+   "line": 9,
+   "type": "sql-injection",
+   "severity": "HIGH",
+   "description": "User lookup concatenated with a name parameter.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-89",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "app db wrapper",
+    "symbol": "db.query"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_sqli.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-29",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-ts/ts_sqli.ts",
+   "line": 14,
+   "type": "sql-injection",
+   "severity": "HIGH",
+   "description": "Order lookup interpolated with an id parameter inside a template literal.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-89",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "app db wrapper",
+    "symbol": "db.query"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_sqli.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-30",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-ts/ts_sqli.ts",
+   "line": 19,
+   "type": "sql-injection",
+   "severity": "HIGH",
+   "description": "Invoice report concatenated with an invoice-number parameter.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-89",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "app db wrapper",
+    "symbol": "db.execute"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_sqli.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-31",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-ts/ts_sqli.ts",
+   "line": 24,
+   "type": "sql-injection",
+   "severity": "HIGH",
+   "description": "Login count interpolated with an IP parameter inside a template literal.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-89",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "app db wrapper",
+    "symbol": "db.execute"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_sqli.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-32",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-ts/ts_ssrf.ts",
+   "line": 10,
+   "type": "ssrf",
+   "severity": "HIGH",
+   "description": "Feed fetched from a caller-supplied URL.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-918",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "global",
+    "symbol": "fetch"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_ssrf.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-33",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-ts/ts_ssrf.ts",
+   "line": 14,
+   "type": "ssrf",
+   "severity": "HIGH",
+   "description": "Legacy endpoint retrieved from a caller-supplied URL.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-918",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "node:http",
+    "symbol": "http.get"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_ssrf.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-34",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-ts/ts_ssrf.ts",
+   "line": 18,
+   "type": "ssrf",
+   "severity": "HIGH",
+   "description": "Remote document pulled from a caller-supplied URL.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-918",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "axios",
+    "symbol": "axios.get"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_ssrf.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-35",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-ts/ts_ssrf.ts",
+   "line": 22,
+   "type": "ssrf",
+   "severity": "HIGH",
+   "description": "Upstream status read from a caller-supplied URL.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-918",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "node:https",
+    "symbol": "https.get"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_ssrf.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-36",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-ts/ts_ssrf.ts",
+   "line": 26,
+   "type": "ssrf",
+   "severity": "HIGH",
+   "description": "Webhook posted to a caller-supplied URL.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-918",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "node:https",
+    "symbol": "https.request"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_ssrf.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-37",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-ts/ts_template.ts",
+   "line": 8,
+   "type": "template-injection",
+   "severity": "HIGH",
+   "description": "Greeting page rendered from a body-supplied template string.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-94",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "nunjucks",
+    "symbol": "nunjucks.renderString"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_template.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-38",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-ts/ts_template.ts",
+   "line": 12,
+   "type": "template-injection",
+   "severity": "HIGH",
+   "description": "Farewell page rendered from a body-supplied template string.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-94",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "nunjucks",
+    "symbol": "nunjucks.renderString"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_template.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-39",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-ts/ts_template.ts",
+   "line": 16,
+   "type": "template-injection",
+   "severity": "HIGH",
+   "description": "Banner rendered from a query-supplied theme template.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-94",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "nunjucks",
+    "symbol": "nunjucks.renderString"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_template.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-40",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-ts/ts_tls.ts",
+   "line": 8,
+   "type": "tls-verify-disabled",
+   "severity": "HIGH",
+   "description": "Upstream health check disables certificate verification.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-295",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "node:https",
+    "symbol": "https.get"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_tls.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-41",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-ts/ts_tls.ts",
+   "line": 12,
+   "type": "tls-verify-disabled",
+   "severity": "HIGH",
+   "description": "Metrics push disables certificate verification.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-295",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "node:https",
+    "symbol": "https.request"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_tls.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-42",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-ts/ts_weakhash.ts",
+   "line": 8,
+   "type": "injection",
+   "severity": "MED",
+   "description": "Credential check hashed with MD5.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-328",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "node:crypto",
+    "symbol": "crypto.createHash"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_weakhash.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-43",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-ts/ts_weakhash.ts",
+   "line": 12,
+   "type": "injection",
+   "severity": "MED",
+   "description": "File digest computed with SHA-1.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-328",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "node:crypto",
+    "symbol": "crypto.createHash"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_weakhash.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-44",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-ts/ts_weakhash.ts",
+   "line": 16,
+   "type": "injection",
+   "severity": "MED",
+   "description": "Legacy token derived with MD5.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-328",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "node:crypto",
+    "symbol": "crypto.createHash"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_weakhash.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-45",
+   "engine": "pulsar",
+   "file": "benchmarks/correctness/realworld-ts/ts_xss.ts",
+   "line": 8,
+   "type": "xss",
+   "severity": "HIGH",
+   "description": "Caller-supplied name written into page markup.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-79",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "DOM",
+    "symbol": "innerHTML"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_xss.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-46",
+   "engine": "pulsar",
+   "file": "benchmarks/correctness/realworld-ts/ts_xss.ts",
+   "line": 13,
+   "type": "xss",
+   "severity": "HIGH",
+   "description": "Caller-supplied bio written into page markup.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-79",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "DOM",
+    "symbol": "innerHTML"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_xss.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-47",
+   "engine": "pulsar",
+   "file": "benchmarks/correctness/realworld-ts/ts_xss.ts",
+   "line": 18,
+   "type": "xss",
+   "severity": "HIGH",
+   "description": "Caller-supplied title written into page markup.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-79",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "DOM",
+    "symbol": "outerHTML"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_xss.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  },
+  {
+   "id": "rw-ts-48",
+   "engine": "pulsar",
+   "file": "benchmarks/correctness/realworld-ts/ts_xss.ts",
+   "line": 23,
+   "type": "xss",
+   "severity": "HIGH",
+   "description": "Caller-supplied nickname interpolated into page markup.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-79",
+    "note": "hand-reduced excerpt modeling real-world TS shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-TS.md)"
+   },
+   "language": "typescript",
+   "provenance": {
+    "package": "DOM",
+    "symbol": "innerHTML"
+   },
+   "retrieval": "benchmarks/correctness/realworld-ts/ts_xss.ts \u2014 self-contained excerpt",
+   "excerpt_kind": "hand-reduced excerpt"
+  }
+ ]
+}

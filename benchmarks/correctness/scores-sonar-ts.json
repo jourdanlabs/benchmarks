@@ -1,0 +1,381 @@
+{
+ "groundTruth": {
+  "corpus": "benchmarks/correctness/realworld-ts",
+  "entries": 48
+ },
+ "lineTolerance": 5,
+ "scores": [
+  {
+   "tool": "sonarqube",
+   "tp": 5,
+   "fp": 3,
+   "fn": 43,
+   "precision": 0.625,
+   "recall": 0.10416666666666667,
+   "f1": 0.1785714285714286,
+   "tpDetails": [
+    {
+     "file": "benchmarks/correctness/realworld-ts/ts_random.ts",
+     "line": 7,
+     "type": "insecure-random",
+     "gt": "rw-ts-14"
+    },
+    {
+     "file": "benchmarks/correctness/realworld-ts/ts_random.ts",
+     "line": 12,
+     "type": "insecure-random",
+     "gt": "rw-ts-15"
+    },
+    {
+     "file": "benchmarks/correctness/realworld-ts/ts_random.ts",
+     "line": 17,
+     "type": "insecure-random",
+     "gt": "rw-ts-16"
+    },
+    {
+     "file": "benchmarks/correctness/realworld-ts/ts_redos.ts",
+     "line": 15,
+     "type": "redos",
+     "gt": "rw-ts-21"
+    },
+    {
+     "file": "benchmarks/correctness/realworld-ts/ts_redos.ts",
+     "line": 19,
+     "type": "redos",
+     "gt": "rw-ts-22"
+    }
+   ],
+   "fpDetails": [
+    {
+     "file": "benchmarks/correctness/realworld-ts/ts_weakhash.ts",
+     "line": 8,
+     "type": "typescript:S4790",
+     "description": "Make sure this weak hash algorithm is not used in a sensitive context here."
+    },
+    {
+     "file": "benchmarks/correctness/realworld-ts/ts_weakhash.ts",
+     "line": 12,
+     "type": "typescript:S4790",
+     "description": "Make sure this weak hash algorithm is not used in a sensitive context here."
+    },
+    {
+     "file": "benchmarks/correctness/realworld-ts/ts_weakhash.ts",
+     "line": 16,
+     "type": "typescript:S4790",
+     "description": "Make sure this weak hash algorithm is not used in a sensitive context here."
+    }
+   ],
+   "fnDetails": [
+    {
+     "id": "rw-ts-01",
+     "file": "benchmarks/correctness/realworld-ts/ts_cmdi.ts",
+     "line": 8,
+     "type": "command-injection",
+     "description": "Shell command assembled by concatenating a query parameter."
+    },
+    {
+     "id": "rw-ts-02",
+     "file": "benchmarks/correctness/realworld-ts/ts_cmdi.ts",
+     "line": 12,
+     "type": "command-injection",
+     "description": "Shell history command assembled by concatenating a revision parameter."
+    },
+    {
+     "id": "rw-ts-03",
+     "file": "benchmarks/correctness/realworld-ts/ts_cmdi.ts",
+     "line": 16,
+     "type": "command-injection",
+     "description": "File-display command interpolated with a request field inside a template literal."
+    },
+    {
+     "id": "rw-ts-04",
+     "file": "benchmarks/correctness/realworld-ts/ts_cmdi.ts",
+     "line": 20,
+     "type": "command-injection",
+     "description": "Search command assembled by concatenating a search-term parameter."
+    },
+    {
+     "id": "rw-ts-05",
+     "file": "benchmarks/correctness/realworld-ts/ts_path.ts",
+     "line": 9,
+     "type": "ssrf",
+     "description": "Filesystem read rooted at a fixed directory but joined with a filename parameter."
+    },
+    {
+     "id": "rw-ts-06",
+     "file": "benchmarks/correctness/realworld-ts/ts_path.ts",
+     "line": 13,
+     "type": "ssrf",
+     "description": "Document read joined with a document-name parameter."
+    },
+    {
+     "id": "rw-ts-07",
+     "file": "benchmarks/correctness/realworld-ts/ts_path.ts",
+     "line": 17,
+     "type": "ssrf",
+     "description": "File write joined with a note-name parameter."
+    },
+    {
+     "id": "rw-ts-08",
+     "file": "benchmarks/correctness/realworld-ts/ts_path.ts",
+     "line": 21,
+     "type": "ssrf",
+     "description": "Directory listing joined with a directory parameter."
+    },
+    {
+     "id": "rw-ts-09",
+     "file": "benchmarks/correctness/realworld-ts/ts_pp.ts",
+     "line": 8,
+     "type": "prototype-pollution",
+     "description": "Deep merge of a request body into a target object without key filtering."
+    },
+    {
+     "id": "rw-ts-10",
+     "file": "benchmarks/correctness/realworld-ts/ts_pp.ts",
+     "line": 12,
+     "type": "prototype-pollution",
+     "description": "Defaults merge of a request body without key filtering."
+    },
+    {
+     "id": "rw-ts-11",
+     "file": "benchmarks/correctness/realworld-ts/ts_pp.ts",
+     "line": 16,
+     "type": "prototype-pollution",
+     "description": "Bulk assign of a request body onto an account record without an allowlist."
+    },
+    {
+     "id": "rw-ts-12",
+     "file": "benchmarks/correctness/realworld-ts/ts_pp.ts",
+     "line": 20,
+     "type": "prototype-pollution",
+     "description": "Computed-key store with a caller-supplied key and no prototype-key guard."
+    },
+    {
+     "id": "rw-ts-13",
+     "file": "benchmarks/correctness/realworld-ts/ts_pp.ts",
+     "line": 24,
+     "type": "prototype-pollution",
+     "description": "Flag table write with a caller-supplied name and no prototype-key guard."
+    },
+    {
+     "id": "rw-ts-17",
+     "file": "benchmarks/correctness/realworld-ts/ts_redirect.ts",
+     "line": 7,
+     "type": "open-redirect",
+     "description": "Navigation redirect issued to a caller-supplied next URL."
+    },
+    {
+     "id": "rw-ts-18",
+     "file": "benchmarks/correctness/realworld-ts/ts_redirect.ts",
+     "line": 11,
+     "type": "open-redirect",
+     "description": "Navigation redirect issued to a caller-supplied destination URL."
+    },
+    {
+     "id": "rw-ts-19",
+     "file": "benchmarks/correctness/realworld-ts/ts_redirect.ts",
+     "line": 15,
+     "type": "open-redirect",
+     "description": "Post-action redirect issued to a body-supplied target URL."
+    },
+    {
+     "id": "rw-ts-20",
+     "file": "benchmarks/correctness/realworld-ts/ts_redos.ts",
+     "line": 7,
+     "type": "redos",
+     "description": "Regular expression compiled from a query parameter."
+    },
+    {
+     "id": "rw-ts-23",
+     "file": "benchmarks/correctness/realworld-ts/ts_redos.ts",
+     "line": 19,
+     "type": "redos",
+     "description": "Nested-quantifier numeric pattern applied to an external batch id."
+    },
+    {
+     "id": "rw-ts-24",
+     "file": "benchmarks/correctness/realworld-ts/ts_secret.ts",
+     "line": 6,
+     "type": "hardcoded-secret",
+     "description": "Live billing key embedded as a module constant."
+    },
+    {
+     "id": "rw-ts-25",
+     "file": "benchmarks/correctness/realworld-ts/ts_secret.ts",
+     "line": 12,
+     "type": "hardcoded-secret",
+     "description": "Cloud access-key identifier embedded as a module constant."
+    },
+    {
+     "id": "rw-ts-26",
+     "file": "benchmarks/correctness/realworld-ts/ts_secret.ts",
+     "line": 18,
+     "type": "hardcoded-secret",
+     "description": "Deploy password embedded as a module constant."
+    },
+    {
+     "id": "rw-ts-27",
+     "file": "benchmarks/correctness/realworld-ts/ts_secret.ts",
+     "line": 24,
+     "type": "hardcoded-secret",
+     "description": "PEM private key embedded as a module constant."
+    },
+    {
+     "id": "rw-ts-28",
+     "file": "benchmarks/correctness/realworld-ts/ts_sqli.ts",
+     "line": 9,
+     "type": "sql-injection",
+     "description": "User lookup concatenated with a name parameter."
+    },
+    {
+     "id": "rw-ts-29",
+     "file": "benchmarks/correctness/realworld-ts/ts_sqli.ts",
+     "line": 14,
+     "type": "sql-injection",
+     "description": "Order lookup interpolated with an id parameter inside a template literal."
+    },
+    {
+     "id": "rw-ts-30",
+     "file": "benchmarks/correctness/realworld-ts/ts_sqli.ts",
+     "line": 19,
+     "type": "sql-injection",
+     "description": "Invoice report concatenated with an invoice-number parameter."
+    },
+    {
+     "id": "rw-ts-31",
+     "file": "benchmarks/correctness/realworld-ts/ts_sqli.ts",
+     "line": 24,
+     "type": "sql-injection",
+     "description": "Login count interpolated with an IP parameter inside a template literal."
+    },
+    {
+     "id": "rw-ts-32",
+     "file": "benchmarks/correctness/realworld-ts/ts_ssrf.ts",
+     "line": 10,
+     "type": "ssrf",
+     "description": "Feed fetched from a caller-supplied URL."
+    },
+    {
+     "id": "rw-ts-33",
+     "file": "benchmarks/correctness/realworld-ts/ts_ssrf.ts",
+     "line": 14,
+     "type": "ssrf",
+     "description": "Legacy endpoint retrieved from a caller-supplied URL."
+    },
+    {
+     "id": "rw-ts-34",
+     "file": "benchmarks/correctness/realworld-ts/ts_ssrf.ts",
+     "line": 18,
+     "type": "ssrf",
+     "description": "Remote document pulled from a caller-supplied URL."
+    },
+    {
+     "id": "rw-ts-35",
+     "file": "benchmarks/correctness/realworld-ts/ts_ssrf.ts",
+     "line": 22,
+     "type": "ssrf",
+     "description": "Upstream status read from a caller-supplied URL."
+    },
+    {
+     "id": "rw-ts-36",
+     "file": "benchmarks/correctness/realworld-ts/ts_ssrf.ts",
+     "line": 26,
+     "type": "ssrf",
+     "description": "Webhook posted to a caller-supplied URL."
+    },
+    {
+     "id": "rw-ts-37",
+     "file": "benchmarks/correctness/realworld-ts/ts_template.ts",
+     "line": 8,
+     "type": "template-injection",
+     "description": "Greeting page rendered from a body-supplied template string."
+    },
+    {
+     "id": "rw-ts-38",
+     "file": "benchmarks/correctness/realworld-ts/ts_template.ts",
+     "line": 12,
+     "type": "template-injection",
+     "description": "Farewell page rendered from a body-supplied template string."
+    },
+    {
+     "id": "rw-ts-39",
+     "file": "benchmarks/correctness/realworld-ts/ts_template.ts",
+     "line": 16,
+     "type": "template-injection",
+     "description": "Banner rendered from a query-supplied theme template."
+    },
+    {
+     "id": "rw-ts-40",
+     "file": "benchmarks/correctness/realworld-ts/ts_tls.ts",
+     "line": 8,
+     "type": "tls-verify-disabled",
+     "description": "Upstream health check disables certificate verification."
+    },
+    {
+     "id": "rw-ts-41",
+     "file": "benchmarks/correctness/realworld-ts/ts_tls.ts",
+     "line": 12,
+     "type": "tls-verify-disabled",
+     "description": "Metrics push disables certificate verification."
+    },
+    {
+     "id": "rw-ts-42",
+     "file": "benchmarks/correctness/realworld-ts/ts_weakhash.ts",
+     "line": 8,
+     "type": "injection",
+     "description": "Credential check hashed with MD5."
+    },
+    {
+     "id": "rw-ts-43",
+     "file": "benchmarks/correctness/realworld-ts/ts_weakhash.ts",
+     "line": 12,
+     "type": "injection",
+     "description": "File digest computed with SHA-1."
+    },
+    {
+     "id": "rw-ts-44",
+     "file": "benchmarks/correctness/realworld-ts/ts_weakhash.ts",
+     "line": 16,
+     "type": "injection",
+     "description": "Legacy token derived with MD5."
+    },
+    {
+     "id": "rw-ts-45",
+     "file": "benchmarks/correctness/realworld-ts/ts_xss.ts",
+     "line": 8,
+     "type": "xss",
+     "description": "Caller-supplied name written into page markup."
+    },
+    {
+     "id": "rw-ts-46",
+     "file": "benchmarks/correctness/realworld-ts/ts_xss.ts",
+     "line": 13,
+     "type": "xss",
+     "description": "Caller-supplied bio written into page markup."
+    },
+    {
+     "id": "rw-ts-47",
+     "file": "benchmarks/correctness/realworld-ts/ts_xss.ts",
+     "line": 18,
+     "type": "xss",
+     "description": "Caller-supplied title written into page markup."
+    },
+    {
+     "id": "rw-ts-48",
+     "file": "benchmarks/correctness/realworld-ts/ts_xss.ts",
+     "line": 23,
+     "type": "xss",
+     "description": "Caller-supplied nickname interpolated into page markup."
+    }
+   ],
+   "toolVersion": "26.8.0.126808",
+   "provenance": {
+    "raw": "benchmarks/correctness/sonar-ts-raw.sarif",
+    "mapped": "benchmarks/correctness/sonar-ts-mapped.sarif",
+    "mapper": "benchmarks/correctness/map-sonar.js",
+    "note": "S4790 deliberately unmapped (GT says injection, rule is weak-hash class). Relabeled from codeql-quality scorer row; sealed scores-ts.json untouched."
+   }
+  }
+ ],
+ "misruns": []
+}

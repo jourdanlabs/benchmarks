@@ -1,0 +1,56 @@
+{
+  "go:S1763": {
+    "rule": {
+      "key": "go:S1763",
+      "repo": "go",
+      "name": "All code should be reachable",
+      "createdAt": "2026-08-17T03:16:34+0000",
+      "severity": "MAJOR",
+      "status": "READY",
+      "isTemplate": false,
+      "tags": [],
+      "sysTags": [
+        "cwe",
+        "unused"
+      ],
+      "lang": "go",
+      "langName": "Go",
+      "params": [],
+      "defaultDebtRemFnType": "CONSTANT_ISSUE",
+      "debtRemFnType": "CONSTANT_ISSUE",
+      "type": "BUG",
+      "defaultRemFnType": "CONSTANT_ISSUE",
+      "defaultRemFnBaseEffort": "5min",
+      "remFnType": "CONSTANT_ISSUE",
+      "remFnBaseEffort": "5min",
+      "remFnOverloaded": false,
+      "scope": "MAIN",
+      "isExternal": false,
+      "descriptionSections": [
+        {
+          "key": "introduction",
+          "content": "<p>Once control flow has been moved out of the current code block, any subsequent statements become effectively unreachable.</p>"
+        },
+        {
+          "key": "root_cause",
+          "content": "<p>Some statements (<code>return</code>, <code>break</code>, <code>continue</code>, <code>goto</code>, <code>switch</code>) and <code>throw</code>\nexpressions move control flow out of the current code block. So any unlabeled statements that come after such a jump are unreachable, and either this\ndead code should be removed, or the logic should be corrected.</p>\n<h3>Noncompliant code example</h3>\n<pre>\nfunc add(x, y int) int {\n\treturn x + y // Noncompliant\n\tz := x + y // dead code\n}\n</pre>\n<h3>Compliant solution</h3>\n<pre>\nfunc add(x, y int) int {\n\treturn x + y // Compliant\n}\n</pre>"
+        },
+        {
+          "key": "resources",
+          "content": "<ul>\n  <li>CWE - <a href=\"https://cwe.mitre.org/data/definitions/561\">CWE-561 - Dead Code</a></li>\n</ul>"
+        }
+      ],
+      "educationPrinciples": [],
+      "updatedAt": "2026-08-17T03:16:34+0000",
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
+    "actives": []
+  }
+}

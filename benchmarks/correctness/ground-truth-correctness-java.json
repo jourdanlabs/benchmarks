@@ -1,0 +1,337 @@
+{
+ "version": "correctness-java-ground-truth/v1",
+ "note": "Wave B leg 3 GT-first corpus (2026-09-04): corpus and GT designed together from the bug-class spec \u2014 canonical textbook instances in Java-idiomatic stdlib-only shapes, one public class per file, default package (same constraints as the security Java corpus). No engine, scanner, or analyzer ran on this corpus before freeze; the corpus is not iterated against tool output afterward. Residual circularity flagged; Pan rules on interpretation.",
+ "corpus_dir": "benchmarks/correctness/correctness-java/",
+ "vulnerabilities": [
+  {
+   "id": "jv-corr-01",
+   "engine": "kepler",
+   "file": "benchmarks/correctness/correctness-java/KeplerCorr.java",
+   "line": 10,
+   "type": "swallowed-error",
+   "severity": "MED",
+   "description": "Empty catch block discards the save error.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "jv-corr-02",
+   "engine": "kepler",
+   "file": "benchmarks/correctness/correctness-java/KeplerCorr.java",
+   "line": 12,
+   "type": "off-by-one",
+   "severity": "MED",
+   "description": "Loop runs one past the array end.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "jv-corr-03",
+   "engine": "kepler",
+   "file": "benchmarks/correctness/correctness-java/KeplerCorr.java",
+   "line": 15,
+   "type": "nan-compare",
+   "severity": "MED",
+   "description": "== against NaN is always false.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "jv-corr-04",
+   "engine": "kepler",
+   "file": "benchmarks/correctness/correctness-java/KeplerCorr.java",
+   "line": 20,
+   "type": "unreachable-code",
+   "severity": "MED",
+   "description": "Statement after return never executes.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "jv-corr-05",
+   "engine": "concurrency",
+   "file": "benchmarks/correctness/correctness-java/ConcurrencyCorr.java",
+   "line": 10,
+   "type": "check-then-act",
+   "severity": "MED",
+   "description": "Map presence check and put are not atomic.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "jv-corr-06",
+   "engine": "concurrency",
+   "file": "benchmarks/correctness/correctness-java/ConcurrencyCorr.java",
+   "line": 11,
+   "type": "shared-mutation",
+   "severity": "MED",
+   "description": "Unlocked write to shared static map.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "jv-corr-07",
+   "engine": "concurrency",
+   "file": "benchmarks/correctness/correctness-java/ConcurrencyCorr.java",
+   "line": 17,
+   "type": "shared-mutation",
+   "severity": "MED",
+   "description": "Unlocked read-modify-write on shared static total.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "jv-corr-08",
+   "engine": "privacy",
+   "file": "benchmarks/correctness/correctness-java/PrivacyCorr.java",
+   "line": 9,
+   "type": "object-in-log",
+   "severity": "MED",
+   "description": "Whole request object passed to a log sink.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "jv-corr-09",
+   "engine": "privacy",
+   "file": "benchmarks/correctness/correctness-java/PrivacyCorr.java",
+   "line": 13,
+   "type": "error-to-client",
+   "severity": "MED",
+   "description": "Raw exception object written to the client.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "jv-corr-10",
+   "engine": "privacy",
+   "file": "benchmarks/correctness/correctness-java/PrivacyCorr.java",
+   "line": 15,
+   "type": "db-row-in-error",
+   "severity": "MED",
+   "description": "Raw DB rows embedded in an error message.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "jv-corr-11",
+   "engine": "privacy",
+   "file": "benchmarks/correctness/correctness-java/PrivacyCorr.java",
+   "line": 19,
+   "type": "pii-in-log",
+   "severity": "MED",
+   "description": "Email literal written to a log sink.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "jv-corr-12",
+   "engine": "cost",
+   "file": "benchmarks/correctness/correctness-java/CostCorr.java",
+   "line": 15,
+   "type": "paid-call-in-loop",
+   "severity": "MED",
+   "description": "Billable send issued per loop iteration.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "jv-corr-13",
+   "engine": "cost",
+   "file": "benchmarks/correctness/correctness-java/CostCorr.java",
+   "line": 21,
+   "type": "unpaginated-list",
+   "severity": "MED",
+   "description": "List call with no pagination token.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "jv-corr-14",
+   "engine": "cost",
+   "file": "benchmarks/correctness/correctness-java/CostCorr.java",
+   "line": 28,
+   "type": "uncapped-retry",
+   "severity": "MED",
+   "description": "Unbounded retry loop with no attempt cap.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "jv-corr-15",
+   "engine": "cost",
+   "file": "benchmarks/correctness/correctness-java/CostCorr.java",
+   "line": 30,
+   "type": "paid-call-in-loop",
+   "severity": "MED",
+   "description": "Billable send issued per retry iteration.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "jv-corr-16",
+   "engine": "cost",
+   "file": "benchmarks/correctness/correctness-java/CostCorr.java",
+   "line": 37,
+   "type": "unguarded-recursion",
+   "severity": "MED",
+   "description": "Recursive walk with no depth guard.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "jv-corr-17",
+   "engine": "contractdrift",
+   "file": "benchmarks/correctness/correctness-java/ContractDriftCorr.java",
+   "line": 10,
+   "type": "predicate-side-effect",
+   "severity": "MED",
+   "description": "isReady predicate mutates state.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "jv-corr-18",
+   "engine": "contractdrift",
+   "file": "benchmarks/correctness/correctness-java/ContractDriftCorr.java",
+   "line": 17,
+   "type": "contract-throw",
+   "severity": "MED",
+   "description": "parse documented never-throws contains a throw.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "jv-corr-19",
+   "engine": "contractdrift",
+   "file": "benchmarks/correctness/correctness-java/ContractDriftCorr.java",
+   "line": 24,
+   "type": "contract-write",
+   "severity": "MED",
+   "description": "get documented read-only performs a write.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "jv-corr-20",
+   "engine": "contractdrift",
+   "file": "benchmarks/correctness/correctness-java/ContractDriftCorr.java",
+   "line": 31,
+   "type": "validator-truthy",
+   "severity": "MED",
+   "description": "isValid returns 1 instead of a boolean.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "jv-corr-21",
+   "engine": "contractdrift",
+   "file": "benchmarks/correctness/correctness-java/ContractDriftCorr.java",
+   "line": 37,
+   "type": "contract-returns",
+   "severity": "MED",
+   "description": "done documented to report has no value-returning path.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "jv-corr-22",
+   "engine": "resourceleak",
+   "file": "benchmarks/correctness/correctness-java/ResourceLeakCorr.java",
+   "line": 16,
+   "type": "timer-leak",
+   "severity": "MED",
+   "description": "Scheduled pool is never shut down.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "jv-corr-23",
+   "engine": "resourceleak",
+   "file": "benchmarks/correctness/correctness-java/ResourceLeakCorr.java",
+   "line": 20,
+   "type": "unclosed-handle",
+   "severity": "MED",
+   "description": "File stream never closed.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "jv-corr-24",
+   "engine": "resourceleak",
+   "file": "benchmarks/correctness/correctness-java/ResourceLeakCorr.java",
+   "line": 25,
+   "type": "listener-leak",
+   "severity": "MED",
+   "description": "Listener added with no removal path.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "jv-corr-25",
+   "engine": "clockassumption",
+   "file": "benchmarks/correctness/correctness-java/ClockCorr.java",
+   "line": 7,
+   "type": "wall-clock-branch",
+   "severity": "MED",
+   "description": "Access branch driven directly by wall clock.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "jv-corr-26",
+   "engine": "clockassumption",
+   "file": "benchmarks/correctness/correctness-java/ClockCorr.java",
+   "line": 13,
+   "type": "hardcoded-date",
+   "severity": "MED",
+   "description": "Hardcoded date literal drives behavior.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "jv-corr-27",
+   "engine": "clockassumption",
+   "file": "benchmarks/correctness/correctness-java/ClockCorr.java",
+   "line": 13,
+   "type": "wall-clock-branch",
+   "severity": "MED",
+   "description": "Promo branch driven directly by wall clock.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "jv-corr-28",
+   "engine": "clockassumption",
+   "file": "benchmarks/correctness/correctness-java/ClockCorr.java",
+   "line": 17,
+   "type": "timer-correctness",
+   "severity": "MED",
+   "description": "Sleep used as a readiness signal.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "jv-corr-29",
+   "engine": "testintegrity",
+   "file": "benchmarks/correctness/correctness-java/CorrectnessTest.java",
+   "line": 5,
+   "type": "mocked-unit-under-test",
+   "severity": "MED",
+   "description": "Test exercises a local stub, not add.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "jv-corr-30",
+   "engine": "testintegrity",
+   "file": "benchmarks/correctness/correctness-java/CorrectnessTest.java",
+   "line": 10,
+   "type": "assertion-free-test",
+   "severity": "MED",
+   "description": "Test block contains no assertion.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "jv-corr-31",
+   "engine": "testintegrity",
+   "file": "benchmarks/correctness/correctness-java/CorrectnessTest.java",
+   "line": 14,
+   "type": "snapshot-only-test",
+   "severity": "MED",
+   "description": "Test only golden-compares, printing mismatch instead of failing.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "jv-corr-32",
+   "engine": "testintegrity",
+   "file": "benchmarks/correctness/correctness-java/CorrectnessTest.java",
+   "line": 24,
+   "type": "swallowed-error-in-test",
+   "severity": "MED",
+   "description": "Test swallows risky() errors via an empty block.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "jv-corr-33",
+   "engine": "testintegrity",
+   "file": "benchmarks/correctness/correctness-java/CorrectnessTest.java",
+   "line": 26,
+   "type": "tautological-assert",
+   "severity": "MED",
+   "description": "assert true always passes; test certifies nothing.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  }
+ ]
+}

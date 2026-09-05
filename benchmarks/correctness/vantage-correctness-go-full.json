@@ -1,0 +1,26 @@
+[
+  {
+    "file": "benchmarks/correctness/correctness-go/cost_go.go",
+    "line": 25,
+    "type": "ssrf",
+    "description": "[NEBULA] http.Get of user URL without host allowlist — ssrf (CWE-918)"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/cost_go.go",
+    "line": 25,
+    "type": "ssrf",
+    "description": "[NEBULA] http.Get of user URL — cloud_ssrf_metadata (CWE-918)"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/resourceleak_go.go",
+    "line": 22,
+    "type": "ssrf",
+    "description": "[NEBULA] http.Get of user URL without host allowlist — ssrf (CWE-918)"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/resourceleak_go.go",
+    "line": 22,
+    "type": "ssrf",
+    "description": "[NEBULA] http.Get of user URL — cloud_ssrf_metadata (CWE-918)"
+  }
+]

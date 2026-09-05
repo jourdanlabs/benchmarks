@@ -1,0 +1,378 @@
+{
+ "groundTruth": {
+  "corpus": "benchmarks/correctness/realworld-java",
+  "entries": 52
+ },
+ "lineTolerance": 5,
+ "scores": [
+  {
+   "tool": "sonarqube",
+   "tp": 17,
+   "fp": 0,
+   "fn": 35,
+   "precision": 1,
+   "recall": 0.3269230769230769,
+   "f1": 0.4927536231884058,
+   "tpDetails": [
+    {
+     "file": "benchmarks/correctness/realworld-java/AppSecrets.java",
+     "line": 7,
+     "type": "hardcoded-secret",
+     "gt": "rw-jv-01"
+    },
+    {
+     "file": "benchmarks/correctness/realworld-java/AppSecrets.java",
+     "line": 10,
+     "type": "hardcoded-secret",
+     "gt": "rw-jv-02"
+    },
+    {
+     "file": "benchmarks/correctness/realworld-java/SqlConcat.java",
+     "line": 9,
+     "type": "sql-injection",
+     "gt": "rw-jv-27"
+    },
+    {
+     "file": "benchmarks/correctness/realworld-java/SqlConcat.java",
+     "line": 13,
+     "type": "sql-injection",
+     "gt": "rw-jv-28"
+    },
+    {
+     "file": "benchmarks/correctness/realworld-java/SqlConcat.java",
+     "line": 17,
+     "type": "sql-injection",
+     "gt": "rw-jv-29"
+    },
+    {
+     "file": "benchmarks/correctness/realworld-java/SqlConcat.java",
+     "line": 22,
+     "type": "sql-injection",
+     "gt": "rw-jv-30"
+    },
+    {
+     "file": "benchmarks/correctness/realworld-java/SqlConcat.java",
+     "line": 26,
+     "type": "sql-injection",
+     "gt": "rw-jv-31"
+    },
+    {
+     "file": "benchmarks/correctness/realworld-java/SqlConcat.java",
+     "line": 31,
+     "type": "sql-injection",
+     "gt": "rw-jv-32"
+    },
+    {
+     "file": "benchmarks/correctness/realworld-java/WeakCrypto.java",
+     "line": 8,
+     "type": "weak-hash",
+     "gt": "rw-jv-38"
+    },
+    {
+     "file": "benchmarks/correctness/realworld-java/WeakCrypto.java",
+     "line": 13,
+     "type": "weak-hash",
+     "gt": "rw-jv-39"
+    },
+    {
+     "file": "benchmarks/correctness/realworld-java/WeakCrypto.java",
+     "line": 18,
+     "type": "insecure-random",
+     "gt": "rw-jv-40"
+    },
+    {
+     "file": "benchmarks/correctness/realworld-java/WeakCrypto.java",
+     "line": 23,
+     "type": "insecure-random",
+     "gt": "rw-jv-41"
+    },
+    {
+     "file": "benchmarks/correctness/realworld-java/WeakCrypto.java",
+     "line": 27,
+     "type": "insecure-random",
+     "gt": "rw-jv-42"
+    },
+    {
+     "file": "benchmarks/correctness/realworld-java/XxeParse.java",
+     "line": 8,
+     "type": "xxe",
+     "gt": "rw-jv-46"
+    },
+    {
+     "file": "benchmarks/correctness/realworld-java/XxeParse.java",
+     "line": 14,
+     "type": "xxe",
+     "gt": "rw-jv-47"
+    },
+    {
+     "file": "benchmarks/correctness/realworld-java/XxeParse.java",
+     "line": 20,
+     "type": "xxe",
+     "gt": "rw-jv-48"
+    },
+    {
+     "file": "benchmarks/correctness/realworld-java/XxeParse.java",
+     "line": 26,
+     "type": "xxe",
+     "gt": "rw-jv-49"
+    }
+   ],
+   "fpDetails": [],
+   "fnDetails": [
+    {
+     "id": "rw-jv-03",
+     "file": "benchmarks/correctness/realworld-java/AppSecrets.java",
+     "line": 13,
+     "type": "hardcoded-secret",
+     "description": "Datastore credential in a field declaration."
+    },
+    {
+     "id": "rw-jv-04",
+     "file": "benchmarks/correctness/realworld-java/AppSecrets.java",
+     "line": 16,
+     "type": "hardcoded-secret",
+     "description": "Metrics endpoint token in a field declaration."
+    },
+    {
+     "id": "rw-jv-05",
+     "file": "benchmarks/correctness/realworld-java/AppSecrets.java",
+     "line": 19,
+     "type": "hardcoded-secret",
+     "description": "Legacy integration credential in a field declaration."
+    },
+    {
+     "id": "rw-jv-06",
+     "file": "benchmarks/correctness/realworld-java/DeserRead.java",
+     "line": 6,
+     "type": "unsafe-deserialization",
+     "description": "Session readObject over an unfiltered stream."
+    },
+    {
+     "id": "rw-jv-07",
+     "file": "benchmarks/correctness/realworld-java/DeserRead.java",
+     "line": 12,
+     "type": "unsafe-deserialization",
+     "description": "Cache file readObject over an unfiltered stream."
+    },
+    {
+     "id": "rw-jv-08",
+     "file": "benchmarks/correctness/realworld-java/DeserRead.java",
+     "line": 17,
+     "type": "unsafe-deserialization",
+     "description": "Queue drained via readObject over an unfiltered stream."
+    },
+    {
+     "id": "rw-jv-09",
+     "file": "benchmarks/correctness/realworld-java/ExecCmd.java",
+     "line": 4,
+     "type": "command-injection",
+     "description": "sh -c runs tooling string by concatenation."
+    },
+    {
+     "id": "rw-jv-10",
+     "file": "benchmarks/correctness/realworld-java/ExecCmd.java",
+     "line": 9,
+     "type": "command-injection",
+     "description": "Binary itself comes from the environment."
+    },
+    {
+     "id": "rw-jv-11",
+     "file": "benchmarks/correctness/realworld-java/ExecCmd.java",
+     "line": 13,
+     "type": "command-injection",
+     "description": "Caller-chosen converter binary executed."
+    },
+    {
+     "id": "rw-jv-12",
+     "file": "benchmarks/correctness/realworld-java/ExecCmd.java",
+     "line": 17,
+     "type": "command-injection",
+     "description": "Ping target concatenated into a shell string."
+    },
+    {
+     "id": "rw-jv-13",
+     "file": "benchmarks/correctness/realworld-java/LdapSearch.java",
+     "line": 6,
+     "type": "ldap-injection",
+     "description": "User search filter concatenates the login name."
+    },
+    {
+     "id": "rw-jv-14",
+     "file": "benchmarks/correctness/realworld-java/LdapSearch.java",
+     "line": 10,
+     "type": "ldap-injection",
+     "description": "Group search filter concatenates the group name."
+    },
+    {
+     "id": "rw-jv-15",
+     "file": "benchmarks/correctness/realworld-java/LdapSearch.java",
+     "line": 14,
+     "type": "ldap-injection",
+     "description": "Mail search filter built by concatenation."
+    },
+    {
+     "id": "rw-jv-16",
+     "file": "benchmarks/correctness/realworld-java/OpenRedirect.java",
+     "line": 10,
+     "type": "open-redirect",
+     "description": "Login redirects to a caller-supplied destination."
+    },
+    {
+     "id": "rw-jv-17",
+     "file": "benchmarks/correctness/realworld-java/OpenRedirect.java",
+     "line": 14,
+     "type": "open-redirect",
+     "description": "Legacy endpoint redirects to a caller-supplied destination."
+    },
+    {
+     "id": "rw-jv-18",
+     "file": "benchmarks/correctness/realworld-java/OpenRedirect.java",
+     "line": 18,
+     "type": "open-redirect",
+     "description": "Short link redirects to a concatenated target."
+    },
+    {
+     "id": "rw-jv-19",
+     "file": "benchmarks/correctness/realworld-java/PathTaint.java",
+     "line": 9,
+     "type": "path-traversal",
+     "description": "Config read from a tainted path."
+    },
+    {
+     "id": "rw-jv-20",
+     "file": "benchmarks/correctness/realworld-java/PathTraversal.java",
+     "line": 10,
+     "type": "path-traversal",
+     "description": "Document served from a concatenated path."
+    },
+    {
+     "id": "rw-jv-21",
+     "file": "benchmarks/correctness/realworld-java/PathTraversal.java",
+     "line": 15,
+     "type": "path-traversal",
+     "description": "Tenant document opened from a concatenated path."
+    },
+    {
+     "id": "rw-jv-22",
+     "file": "benchmarks/correctness/realworld-java/PathTraversal.java",
+     "line": 20,
+     "type": "path-traversal",
+     "description": "Note read from a concatenated path."
+    },
+    {
+     "id": "rw-jv-23",
+     "file": "benchmarks/correctness/realworld-java/PathTraversal.java",
+     "line": 26,
+     "type": "path-traversal",
+     "description": "Tenant document opened via base+name concat."
+    },
+    {
+     "id": "rw-jv-24",
+     "file": "benchmarks/correctness/realworld-java/PathTraversal.java",
+     "line": 30,
+     "type": "path-traversal",
+     "description": "Static-base concat with a variable filename."
+    },
+    {
+     "id": "rw-jv-25",
+     "file": "benchmarks/correctness/realworld-java/ScriptEval.java",
+     "line": 8,
+     "type": "eval-injection",
+     "description": "Widget script evaluated from a variable."
+    },
+    {
+     "id": "rw-jv-26",
+     "file": "benchmarks/correctness/realworld-java/ScriptEval.java",
+     "line": 13,
+     "type": "eval-injection",
+     "description": "Snippet template concatenated into evaluated code."
+    },
+    {
+     "id": "rw-jv-33",
+     "file": "benchmarks/correctness/realworld-java/SsrfOpen.java",
+     "line": 10,
+     "type": "ssrf",
+     "description": "Avatar fetched from a caller-supplied URL."
+    },
+    {
+     "id": "rw-jv-34",
+     "file": "benchmarks/correctness/realworld-java/SsrfOpen.java",
+     "line": 14,
+     "type": "ssrf",
+     "description": "Client request built for a caller-supplied URL."
+    },
+    {
+     "id": "rw-jv-35",
+     "file": "benchmarks/correctness/realworld-java/SsrfOpen.java",
+     "line": 18,
+     "type": "ssrf",
+     "description": "Feed fetched from a caller-supplied URL."
+    },
+    {
+     "id": "rw-jv-36",
+     "file": "benchmarks/correctness/realworld-java/SsrfTaint.java",
+     "line": 8,
+     "type": "ssrf",
+     "description": "Backend dialed at a caller-supplied address."
+    },
+    {
+     "id": "rw-jv-37",
+     "file": "benchmarks/correctness/realworld-java/SsrfTaint.java",
+     "line": 12,
+     "type": "ssrf",
+     "description": "Port probed on a caller-supplied host."
+    },
+    {
+     "id": "rw-jv-43",
+     "file": "benchmarks/correctness/realworld-java/XssPrint.java",
+     "line": 6,
+     "type": "xss",
+     "description": "Greeting HTML concatenates the name unencoded."
+    },
+    {
+     "id": "rw-jv-44",
+     "file": "benchmarks/correctness/realworld-java/XssPrint.java",
+     "line": 10,
+     "type": "xss",
+     "description": "Profile HTML concatenates the bio unencoded."
+    },
+    {
+     "id": "rw-jv-45",
+     "file": "benchmarks/correctness/realworld-java/XssPrint.java",
+     "line": 14,
+     "type": "xss",
+     "description": "Error HTML concatenates the detail unencoded."
+    },
+    {
+     "id": "rw-jv-50",
+     "file": "benchmarks/correctness/realworld-java/ZipSlip.java",
+     "line": 14,
+     "type": "path-traversal",
+     "description": "Archive extracted to entry-name path without validation."
+    },
+    {
+     "id": "rw-jv-51",
+     "file": "benchmarks/correctness/realworld-java/ZipSlip.java",
+     "line": 23,
+     "type": "path-traversal",
+     "description": "Streamed entry written to entry-name path."
+    },
+    {
+     "id": "rw-jv-52",
+     "file": "benchmarks/correctness/realworld-java/ZipSlip.java",
+     "line": 30,
+     "type": "path-traversal",
+     "description": "Picked entry written to entry-name path."
+    }
+   ],
+   "toolVersion": "26.8.0.126808",
+   "provenance": {
+    "raw": "benchmarks/correctness/sonar-java-raw.sarif",
+    "mapped": "benchmarks/correctness/sonar-java-mapped.sarif",
+    "mapper": "benchmarks/correctness/map-sonar.js",
+    "relabeled_from": "codeql-quality scorer row; sealed scores-java.json untouched"
+   }
+  }
+ ],
+ "misruns": []
+}

@@ -1,0 +1,354 @@
+[
+  {
+    "key": "447fade6-12ca-4b4d-9dc7-1e28671a79b2",
+    "rule": "javascript:S2189",
+    "severity": "BLOCKER",
+    "component": "waveb-jspy:cost_js.js",
+    "project": "waveb-jspy",
+    "line": 8,
+    "hash": "6679fa07d5cd0b8180e541cc97b31026",
+    "textRange": {
+      "startLine": 8,
+      "endLine": 8,
+      "startOffset": 0,
+      "endOffset": 5
+    },
+    "flows": [],
+    "status": "OPEN",
+    "message": "Correct this loop's end condition to not be invariant.",
+    "effort": "15min",
+    "debt": "15min",
+    "author": "",
+    "tags": [],
+    "creationDate": "2026-09-04T10:22:07+0000",
+    "updateDate": "2026-09-04T10:22:07+0000",
+    "type": "BUG",
+    "scope": "MAIN",
+    "quickFixAvailable": false,
+    "messageFormattings": [],
+    "codeVariants": [],
+    "cleanCodeAttribute": "LOGICAL",
+    "cleanCodeAttributeCategory": "INTENTIONAL",
+    "impacts": [
+      {
+        "softwareQuality": "RELIABILITY",
+        "severity": "BLOCKER"
+      }
+    ],
+    "issueStatus": "OPEN",
+    "prioritizedRule": false,
+    "fromSonarQubeUpdate": false,
+    "internalTags": [],
+    "linkedTicketStatus": "NOT_LINKED"
+  },
+  {
+    "key": "b094a886-57ad-4b10-9151-b8016190f9de",
+    "rule": "javascript:S1763",
+    "severity": "MAJOR",
+    "component": "waveb-jspy:kepler_js.js",
+    "project": "waveb-jspy",
+    "line": 17,
+    "hash": "dd984be4dc40151af4ff756e84d63531",
+    "textRange": {
+      "startLine": 17,
+      "endLine": 17,
+      "startOffset": 2,
+      "endOffset": 12
+    },
+    "flows": [],
+    "status": "OPEN",
+    "message": "Unreachable code.",
+    "effort": "5min",
+    "debt": "5min",
+    "author": "",
+    "tags": [
+      "cwe",
+      "unused"
+    ],
+    "creationDate": "2026-09-04T10:22:07+0000",
+    "updateDate": "2026-09-04T10:22:07+0000",
+    "type": "BUG",
+    "scope": "MAIN",
+    "quickFixAvailable": true,
+    "messageFormattings": [],
+    "codeVariants": [],
+    "cleanCodeAttribute": "LOGICAL",
+    "cleanCodeAttributeCategory": "INTENTIONAL",
+    "impacts": [
+      {
+        "softwareQuality": "RELIABILITY",
+        "severity": "MEDIUM"
+      }
+    ],
+    "issueStatus": "OPEN",
+    "prioritizedRule": false,
+    "fromSonarQubeUpdate": false,
+    "internalTags": [],
+    "linkedTicketStatus": "NOT_LINKED"
+  },
+  {
+    "key": "c9ab9177-0a12-4e7f-a740-af16f1be8788",
+    "rule": "javascript:S2688",
+    "severity": "MAJOR",
+    "component": "waveb-jspy:kepler_js.js",
+    "project": "waveb-jspy",
+    "line": 22,
+    "hash": "9e42f0c7b89080629ee5c91cff5da434",
+    "textRange": {
+      "startLine": 22,
+      "endLine": 22,
+      "startOffset": 4,
+      "endOffset": 17
+    },
+    "flows": [],
+    "status": "OPEN",
+    "message": "Use the isNaN function to compare with NaN.",
+    "effort": "5min",
+    "debt": "5min",
+    "author": "",
+    "tags": [],
+    "creationDate": "2026-09-04T10:22:07+0000",
+    "updateDate": "2026-09-04T10:22:07+0000",
+    "type": "BUG",
+    "scope": "MAIN",
+    "quickFixAvailable": true,
+    "messageFormattings": [],
+    "codeVariants": [],
+    "cleanCodeAttribute": "LOGICAL",
+    "cleanCodeAttributeCategory": "INTENTIONAL",
+    "impacts": [
+      {
+        "softwareQuality": "RELIABILITY",
+        "severity": "MEDIUM"
+      }
+    ],
+    "issueStatus": "OPEN",
+    "prioritizedRule": false,
+    "fromSonarQubeUpdate": false,
+    "internalTags": [],
+    "linkedTicketStatus": "NOT_LINKED"
+  },
+  {
+    "key": "fd0af517-3284-48f1-9e28-e2549c179d7f",
+    "rule": "javascript:S4125",
+    "severity": "CRITICAL",
+    "component": "waveb-jspy:kepler_js.js",
+    "project": "waveb-jspy",
+    "line": 25,
+    "hash": "3eec330dd58b7c3aa797186c3024d4da",
+    "textRange": {
+      "startLine": 25,
+      "endLine": 25,
+      "startOffset": 20,
+      "endOffset": 28
+    },
+    "flows": [],
+    "status": "OPEN",
+    "message": "Invalid typeof comparison value.",
+    "effort": "5min",
+    "debt": "5min",
+    "author": "",
+    "tags": [],
+    "creationDate": "2026-09-04T10:22:07+0000",
+    "updateDate": "2026-09-04T10:22:07+0000",
+    "type": "BUG",
+    "scope": "MAIN",
+    "quickFixAvailable": false,
+    "messageFormattings": [],
+    "codeVariants": [],
+    "cleanCodeAttribute": "LOGICAL",
+    "cleanCodeAttributeCategory": "INTENTIONAL",
+    "impacts": [
+      {
+        "softwareQuality": "RELIABILITY",
+        "severity": "HIGH"
+      }
+    ],
+    "issueStatus": "OPEN",
+    "prioritizedRule": false,
+    "fromSonarQubeUpdate": false,
+    "internalTags": [],
+    "linkedTicketStatus": "NOT_LINKED"
+  },
+  {
+    "key": "0032645c-cfd8-4fea-9857-214c0e7a9b8a",
+    "rule": "python:S2711",
+    "severity": "BLOCKER",
+    "component": "waveb-jspy:kepler_py.py",
+    "project": "waveb-jspy",
+    "line": 15,
+    "hash": "9dc8c1dfb5a5b5606cc4dae34e97d59f",
+    "textRange": {
+      "startLine": 15,
+      "endLine": 15,
+      "startOffset": 4,
+      "endOffset": 16
+    },
+    "flows": [],
+    "status": "OPEN",
+    "message": "Remove this use of \"return\".",
+    "effort": "15min",
+    "debt": "15min",
+    "author": "",
+    "tags": [
+      "syntax",
+      "pitfall"
+    ],
+    "creationDate": "2026-09-04T10:22:07+0000",
+    "updateDate": "2026-09-04T10:22:07+0000",
+    "type": "BUG",
+    "scope": "MAIN",
+    "quickFixAvailable": false,
+    "messageFormattings": [],
+    "codeVariants": [],
+    "cleanCodeAttribute": "LOGICAL",
+    "cleanCodeAttributeCategory": "INTENTIONAL",
+    "impacts": [
+      {
+        "softwareQuality": "RELIABILITY",
+        "severity": "BLOCKER"
+      }
+    ],
+    "issueStatus": "OPEN",
+    "prioritizedRule": false,
+    "fromSonarQubeUpdate": false,
+    "internalTags": [],
+    "linkedTicketStatus": "NOT_LINKED"
+  },
+  {
+    "key": "730112d0-651e-484a-8e58-1d34d20c9101",
+    "rule": "python:S1143",
+    "severity": "CRITICAL",
+    "component": "waveb-jspy:kepler_py.py",
+    "project": "waveb-jspy",
+    "line": 15,
+    "hash": "9dc8c1dfb5a5b5606cc4dae34e97d59f",
+    "textRange": {
+      "startLine": 15,
+      "endLine": 15,
+      "startOffset": 4,
+      "endOffset": 16
+    },
+    "flows": [],
+    "status": "OPEN",
+    "message": "Remove this \"return\" statement from this \"finally\" block.",
+    "effort": "30min",
+    "debt": "30min",
+    "author": "",
+    "tags": [
+      "cwe",
+      "error-handling",
+      "pitfall"
+    ],
+    "creationDate": "2026-09-04T10:22:07+0000",
+    "updateDate": "2026-09-04T10:22:07+0000",
+    "type": "BUG",
+    "scope": "MAIN",
+    "quickFixAvailable": false,
+    "messageFormattings": [],
+    "codeVariants": [],
+    "cleanCodeAttribute": "LOGICAL",
+    "cleanCodeAttributeCategory": "INTENTIONAL",
+    "impacts": [
+      {
+        "softwareQuality": "RELIABILITY",
+        "severity": "HIGH"
+      }
+    ],
+    "issueStatus": "OPEN",
+    "prioritizedRule": false,
+    "fromSonarQubeUpdate": false,
+    "internalTags": [],
+    "linkedTicketStatus": "NOT_LINKED"
+  },
+  {
+    "key": "44f79628-ead2-4869-835f-c6cdc0ddb611",
+    "rule": "javascript:S1763",
+    "severity": "MAJOR",
+    "component": "waveb-jspy:privacy_js.js",
+    "project": "waveb-jspy",
+    "line": 9,
+    "hash": "579b2528439906f42b8a82b161e18415",
+    "textRange": {
+      "startLine": 9,
+      "endLine": 9,
+      "startOffset": 0,
+      "endOffset": 41
+    },
+    "flows": [],
+    "status": "OPEN",
+    "message": "Unreachable code.",
+    "effort": "5min",
+    "debt": "5min",
+    "author": "",
+    "tags": [
+      "cwe",
+      "unused"
+    ],
+    "creationDate": "2026-09-04T10:22:07+0000",
+    "updateDate": "2026-09-04T10:22:07+0000",
+    "type": "BUG",
+    "scope": "MAIN",
+    "quickFixAvailable": true,
+    "messageFormattings": [],
+    "codeVariants": [],
+    "cleanCodeAttribute": "LOGICAL",
+    "cleanCodeAttributeCategory": "INTENTIONAL",
+    "impacts": [
+      {
+        "softwareQuality": "RELIABILITY",
+        "severity": "MEDIUM"
+      }
+    ],
+    "issueStatus": "OPEN",
+    "prioritizedRule": false,
+    "fromSonarQubeUpdate": false,
+    "internalTags": [],
+    "linkedTicketStatus": "NOT_LINKED"
+  },
+  {
+    "key": "f7899145-a1e2-4360-b64f-3abd4fbbd8f5",
+    "rule": "python:S2711",
+    "severity": "BLOCKER",
+    "component": "waveb-jspy:privacy_py.py",
+    "project": "waveb-jspy",
+    "line": 3,
+    "hash": "6077e670931f4a5f65832a439732fb3c",
+    "textRange": {
+      "startLine": 3,
+      "endLine": 3,
+      "startOffset": 0,
+      "endOffset": 25
+    },
+    "flows": [],
+    "status": "OPEN",
+    "message": "Remove this use of \"return\".",
+    "effort": "15min",
+    "debt": "15min",
+    "author": "",
+    "tags": [
+      "syntax",
+      "pitfall"
+    ],
+    "creationDate": "2026-09-04T10:22:07+0000",
+    "updateDate": "2026-09-04T10:22:07+0000",
+    "type": "BUG",
+    "scope": "MAIN",
+    "quickFixAvailable": false,
+    "messageFormattings": [],
+    "codeVariants": [],
+    "cleanCodeAttribute": "LOGICAL",
+    "cleanCodeAttributeCategory": "INTENTIONAL",
+    "impacts": [
+      {
+        "softwareQuality": "RELIABILITY",
+        "severity": "BLOCKER"
+      }
+    ],
+    "issueStatus": "OPEN",
+    "prioritizedRule": false,
+    "fromSonarQubeUpdate": false,
+    "internalTags": [],
+    "linkedTicketStatus": "NOT_LINKED"
+  }
+]

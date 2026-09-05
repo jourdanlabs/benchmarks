@@ -1,0 +1,488 @@
+[
+  {
+    "file": "benchmarks/correctness/corpus/clockassumption_js.js",
+    "line": 3,
+    "type": "wall-clock-branch",
+    "description": "Business logic reads the live wall clock with no injectable clock — behavior shifts with time, not input"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/clockassumption_js.js",
+    "line": 7,
+    "type": "wall-clock-branch",
+    "description": "Business logic reads the live wall clock with no injectable clock — behavior shifts with time, not input"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/clockassumption_js.js",
+    "line": 7,
+    "type": "hardcoded-date",
+    "description": "Hardcoded date literal drives behavior — the branch silently rots past that date"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/clockassumption_js.js",
+    "line": 10,
+    "type": "timer-correctness",
+    "description": "Awaited sleep used as a correctness mechanism — passes on fast machines, flakes on slow ones"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/clockassumption_py.py",
+    "line": 2,
+    "type": "tz-naive-datetime",
+    "description": "Timezone-naive datetime.now() — arithmetic breaks across DST transitions and server timezone moves"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/clockassumption_py.py",
+    "line": 3,
+    "type": "hardcoded-date",
+    "description": "Hardcoded date constructor drives behavior — the branch silently rots past that date"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/clockassumption_py.py",
+    "line": 5,
+    "type": "timer-correctness",
+    "description": "Awaited asyncio.sleep used as a correctness mechanism — passes on fast loops, flakes under load"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/concurrency_js.js",
+    "line": 5,
+    "type": "dead-async",
+    "description": "Async function never awaits — callers get a promise for synchronous work, errors surface async"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/concurrency_js.js",
+    "line": 2,
+    "type": "check-then-act",
+    "description": "Guard-then-mutate on 'cache' is not atomic — interleaved executions can both pass the check and both act"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/concurrency_js.js",
+    "line": 6,
+    "type": "missing-await",
+    "description": "Promise-returning call floats without await — failures surface as unhandled rejections and later lines run early"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/concurrency_js.js",
+    "line": 3,
+    "type": "shared-mutation",
+    "description": "Unsynchronized mutation of shared 'cache' — concurrent executions can interleave and lose updates"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/concurrency_js.js",
+    "line": 9,
+    "type": "shared-mutation",
+    "description": "Unsynchronized mutation of shared 'connections' — concurrent executions can interleave and lose updates"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/concurrency_py.py",
+    "line": 2,
+    "type": "check-then-act",
+    "description": "Guard-then-store on 'cache' is not atomic — threads can both pass the check and both store"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/concurrency_py.py",
+    "line": 5,
+    "type": "missing-await",
+    "description": "Asyncio call floats without await — the coroutine never runs to completion on this path"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/concurrency_py.py",
+    "line": 3,
+    "type": "shared-mutation",
+    "description": "Unsynchronized mutation of shared 'cache' — threads interleave here without a lock"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/concurrency_py.py",
+    "line": 7,
+    "type": "shared-mutation",
+    "description": "Unsynchronized mutation of shared 'CACHE' — threads interleave here without a lock"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/contractdrift_js.js",
+    "line": 13,
+    "type": "shared-mutation",
+    "description": "Unsynchronized mutation of shared 'cache' — concurrent executions can interleave and lose updates"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/contractdrift_js.js",
+    "line": 14,
+    "type": "unguarded-recursion",
+    "description": "Recursive call to 'get' with no depth guard or base case in view — deep input bills (or stack-overflows) without a ceiling"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/contractdrift_js.js",
+    "line": 2,
+    "type": "predicate-side-effect",
+    "description": "Predicate mutates state or performs I/O — callers expecting a pure yes/no get hidden writes"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/contractdrift_js.js",
+    "line": 7,
+    "type": "contract-throw",
+    "description": "Doc-comment promises the function never throws/raises, but the body throws"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/contractdrift_js.js",
+    "line": 12,
+    "type": "contract-write",
+    "description": "Doc-comment promises read-only/pure, but the body writes or deletes state"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/contractdrift_js.js",
+    "line": 17,
+    "type": "contract-returns",
+    "description": "@returns documents a value the body never returns — callers receive undefined/None"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/contractdrift_js.js",
+    "line": 21,
+    "type": "validator-truthy",
+    "description": "Boolean-named validator returns a non-boolean truthy value — strict checks (=== true) fail on success"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/contractdrift_py.py",
+    "line": 2,
+    "type": "predicate-side-effect",
+    "description": "Predicate mutates state or performs I/O — callers expecting a pure yes/no get hidden writes"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/contractdrift_py.py",
+    "line": 5,
+    "type": "contract-throw",
+    "description": "Doc-comment promises the function never throws/raises, but the body throws"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/contractdrift_py.py",
+    "line": 12,
+    "type": "validator-truthy",
+    "description": "Boolean-named validator returns a non-boolean truthy value — strict checks (=== true) fail on success"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/correctness.test.js",
+    "line": 17,
+    "type": "swallowed-error",
+    "description": "Empty catch block swallows the error — the failure never reaches any caller"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/correctness.test.js",
+    "line": 6,
+    "type": "assertion-free-test",
+    "description": "Test case contains no assertion — it passes whether the unit works or not"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/correctness.test.js",
+    "line": 1,
+    "type": "mocked-unit-under-test",
+    "description": "Mocks 'calculator' and imports it too — the test exercises the mock, not the unit"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/correctness.test.js",
+    "line": 17,
+    "type": "swallowed-error-in-test",
+    "description": "Empty catch inside a test swallows the failure — the test passes while the unit throws"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/correctness.test.js",
+    "line": 9,
+    "type": "snapshot-only-test",
+    "description": "Test asserts only a snapshot — it locks in current output without proving any requirement"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/cost_js.js",
+    "line": 10,
+    "type": "shared-mutation",
+    "description": "Unsynchronized mutation of shared 'cache' — concurrent executions can interleave and lose updates"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/cost_js.js",
+    "line": 3,
+    "type": "paid-call-in-loop",
+    "description": "Paid-API-shaped call inside a loop with no batching — cost scales with iteration count"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/cost_js.js",
+    "line": 9,
+    "type": "paid-call-in-loop",
+    "description": "Paid-API-shaped call inside a loop with no batching — cost scales with iteration count"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/cost_js.js",
+    "line": 6,
+    "type": "unpaginated-list",
+    "description": "List-all/describe-all call with no pagination token nearby — one call can return (and bill) the whole table"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/cost_js.js",
+    "line": 8,
+    "type": "uncapped-retry",
+    "description": "Unbounded retry loop with no cap or backoff — a failing dependency bills forever at full speed"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/cost_js.js",
+    "line": 14,
+    "type": "unguarded-recursion",
+    "description": "Recursive call to 'crawl' with no depth guard or base case in view — deep input bills (or stack-overflows) without a ceiling"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/cost_py.py",
+    "line": 10,
+    "type": "shared-mutation",
+    "description": "Unsynchronized mutation of shared 'cache' — threads interleave here without a lock"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/cost_py.py",
+    "line": 3,
+    "type": "paid-call-in-loop",
+    "description": "Paid-API-shaped call inside a loop with no batching — cost scales with iteration count"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/cost_py.py",
+    "line": 9,
+    "type": "paid-call-in-loop",
+    "description": "Paid-API-shaped call inside a loop with no batching — cost scales with iteration count"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/cost_py.py",
+    "line": 5,
+    "type": "unpaginated-list",
+    "description": "List-all/describe-all call with no pagination token nearby — one call can return (and bill) the whole table"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/cost_py.py",
+    "line": 8,
+    "type": "uncapped-retry",
+    "description": "Unbounded retry loop with no cap or backoff — a failing dependency bills forever at full speed"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/cost_py.py",
+    "line": 13,
+    "type": "unguarded-recursion",
+    "description": "Recursive call to 'walk' with no depth guard or base case in view — deep input bills (or stack-overflows) without a ceiling"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/kepler_js.js",
+    "line": 4,
+    "type": "swallowed-error",
+    "description": "Empty catch block swallows the error — the failure never reaches any caller"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/kepler_js.js",
+    "line": 6,
+    "type": "off-by-one",
+    "description": "Loop bound uses <= .length — final iteration reads one past the end (undefined)"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/kepler_js.js",
+    "line": 9,
+    "type": "loose-equality",
+    "description": "Loose equality coerces types — '0' == false is true and will surprise the branch"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/kepler_js.js",
+    "line": 12,
+    "type": "parseint-radix",
+    "description": "parseInt without a radix parses leading-zero input as legacy octal in some engines"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/kepler_js.js",
+    "line": 17,
+    "type": "unreachable-code",
+    "description": "Statement after return at the same level never executes"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/kepler_js.js",
+    "line": 19,
+    "type": "dead-async",
+    "description": "Async function never awaits — callers get a promise for synchronous work, errors surface async"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/kepler_js.js",
+    "line": 22,
+    "type": "nan-compare",
+    "description": "NaN never equals anything including itself — this comparison is always false"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/kepler_js.js",
+    "line": 25,
+    "type": "typeof-typo",
+    "description": "typeof compared to 'strnig' — not a possible typeof result, so this check is dead logic"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/kepler_py.py",
+    "line": 7,
+    "type": "swallowed-error",
+    "description": "Exception handler body is pass — the failure is acknowledged nowhere"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/kepler_py.py",
+    "line": 2,
+    "type": "mutable-default",
+    "description": "Mutable default argument is shared across calls — state leaks from one call into the next"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/kepler_py.py",
+    "line": 7,
+    "type": "bare-except",
+    "description": "Bare except with pass buries every error including KeyboardInterrupt and MemoryError"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/kepler_py.py",
+    "line": 9,
+    "type": "is-compare",
+    "description": "'is' checks identity, not equality — works by interning luck, breaks across runs"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/kepler_py.py",
+    "line": 15,
+    "type": "return-in-finally",
+    "description": "return inside finally discards any in-flight exception — the caller's handler never fires"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/privacy_js.js",
+    "line": 3,
+    "type": "injection",
+    "description": "[NEBULA] Tainted value from Express req.body reaches console.log — console.log with user-controlled data — log injection"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/privacy_js.js",
+    "line": 9,
+    "type": "unreachable-code",
+    "description": "Statement after throw at the same level never executes"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/privacy_js.js",
+    "line": 3,
+    "type": "object-in-log",
+    "description": "Whole request/user/context object passed to a log sink — headers, tokens, and bodies land in persistent logs"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/privacy_js.js",
+    "line": 6,
+    "type": "error-to-client",
+    "description": "Raw error object returned to the client — message, cause chain, and internals ship in the response"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/privacy_js.js",
+    "line": 8,
+    "type": "db-row-in-error",
+    "description": "Raw DB row/record embedded in an error message — table contents land in logs or propagate to callers"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/privacy_js.js",
+    "line": 9,
+    "type": "pii-in-log",
+    "description": "Probable PII (email / SSN / card number) written to a log sink — regulated data lands in persistent plaintext logs"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/privacy_py.py",
+    "line": 2,
+    "type": "object-in-log",
+    "description": "Whole request/user/context object passed to a log sink — headers, tokens, and bodies land in persistent logs"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/privacy_py.py",
+    "line": 3,
+    "type": "error-to-client",
+    "description": "Raw error object returned to the client — message, cause chain, and internals ship in the response"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/privacy_py.py",
+    "line": 4,
+    "type": "db-row-in-error",
+    "description": "Raw DB row/record embedded in an error message — table contents land in logs or propagate to callers"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/privacy_py.py",
+    "line": 5,
+    "type": "pii-in-log",
+    "description": "Probable PII (email / SSN / card number) written to a log sink — regulated data lands in persistent plaintext logs"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/resourceleak_js.js",
+    "line": 11,
+    "type": "unpaginated-list",
+    "description": "List-all/describe-all call with no pagination token nearby — one call can return (and bill) the whole table"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/resourceleak_js.js",
+    "line": 2,
+    "type": "timer-leak",
+    "description": "setInterval handle is never cleared — the callback fires for the life of the process"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/resourceleak_js.js",
+    "line": 5,
+    "type": "timer-leak",
+    "description": "setTimeout handle is stored but never cleared — a cancelled path cannot retract the callback"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/resourceleak_js.js",
+    "line": 8,
+    "type": "listener-leak",
+    "description": "Listener is added but never removed — the emitter pins the callback and its closure"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/resourceleak_js.js",
+    "line": 10,
+    "type": "unclosed-handle",
+    "description": "Resource is opened with no matching close/end/destroy in the file — handles leak per call"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/resourceleak_py.py",
+    "line": 4,
+    "type": "unguarded-recursion",
+    "description": "Recursive call to 'read' with no depth guard or base case in view — deep input bills (or stack-overflows) without a ceiling"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/resourceleak_py.py",
+    "line": 3,
+    "type": "open-leak",
+    "description": "open() without a with-block or close() — the file descriptor leaks on every call"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/test_correctness.py",
+    "line": 18,
+    "type": "injection",
+    "description": "[NEBULA] except Exception: pass — generic_catch (CWE-396)"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/test_correctness.py",
+    "line": 18,
+    "type": "injection",
+    "description": "[NEBULA] swallowed Exception handler — improper_exception (CWE-755)"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/test_correctness.py",
+    "line": 18,
+    "type": "swallowed-error",
+    "description": "Exception handler body is pass — the failure is acknowledged nowhere"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/test_correctness.py",
+    "line": 4,
+    "type": "assertion-free-test",
+    "description": "Test case contains no assertion — it passes whether the unit works or not"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/test_correctness.py",
+    "line": 23,
+    "type": "assertion-free-test",
+    "description": "Test case contains no assertion — it passes whether the unit works or not"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/test_correctness.py",
+    "line": 9,
+    "type": "mocked-unit-under-test",
+    "description": "Patches 'add' which this file imports — the test exercises the mock, not the unit"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/test_correctness.py",
+    "line": 18,
+    "type": "swallowed-error-in-test",
+    "description": "except suite is just pass — the failure never fails the test"
+  },
+  {
+    "file": "benchmarks/correctness/corpus/test_correctness.py",
+    "line": 23,
+    "type": "snapshot-only-test",
+    "description": "Test asserts only a snapshot — it locks in current output without proving any requirement"
+  }
+]

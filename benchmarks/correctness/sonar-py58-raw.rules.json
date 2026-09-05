@@ -1,0 +1,62 @@
+{
+  "javascript:S5852": {
+    "rule": {
+      "key": "javascript:S5852",
+      "repo": "javascript",
+      "name": "Regular expressions should not cause catastrophic backtracking",
+      "createdAt": "2026-08-17T03:16:33+0000",
+      "severity": "CRITICAL",
+      "status": "READY",
+      "isTemplate": false,
+      "tags": [],
+      "sysTags": [
+        "cwe",
+        "regex",
+        "type-dependent",
+        "former-hotspot"
+      ],
+      "lang": "js",
+      "langName": "JavaScript",
+      "params": [],
+      "defaultDebtRemFnType": "CONSTANT_ISSUE",
+      "debtRemFnType": "CONSTANT_ISSUE",
+      "type": "VULNERABILITY",
+      "defaultRemFnType": "CONSTANT_ISSUE",
+      "defaultRemFnBaseEffort": "30min",
+      "remFnType": "CONSTANT_ISSUE",
+      "remFnBaseEffort": "30min",
+      "remFnOverloaded": false,
+      "scope": "MAIN",
+      "isExternal": false,
+      "descriptionSections": [
+        {
+          "key": "introduction",
+          "content": "<p>Regular expression engines rely on backtracking to evaluate patterns against input. Certain regex patterns lead to catastrophic backtracking, where\nthe evaluation time grows exponentially with the input size.</p>"
+        },
+        {
+          "key": "resources",
+          "content": "<h3>Articles &amp; blog posts</h3>\n<ul>\n  <li><a href=\"https://owasp.org/www-community/attacks/Regular_expression_Denial_of_Service_-_ReDoS\">owasp.org</a> - Regular expression Denial of\n  Service - ReDoS</li>\n  <li><a\n  href=\"https://web.archive.org/web/20220506215733/https://stackstatus.net/post/147710624694/outage-postmortem-july-20-2016\">stackstatus.net(archived)</a> - Outage Postmortem - July 20, 2016</li>\n  <li><a href=\"https://www.regular-expressions.info/catastrophic.html\">regular-expressions.info</a> - Runaway Regular Expressions: Catastrophic\n  Backtracking</li>\n</ul>\n<h3>Standards</h3>\n<ul>\n  <li>CWE - <a href=\"https://cwe.mitre.org/data/definitions/1333\">CWE-1333 - Inefficient Regular Expression Complexity</a></li>\n  <li>OWASP - <a href=\"https://owasp.org/Top10/A04_2021-Insecure_Design/\">Top 10 2021 Category A4 - Insecure Design</a></li>\n</ul>\n<h3>Related rules</h3>\n<ul>\n  <li><a href='/coding_rules#rule_key=javascript%3AS8786'>S8786</a> - Regular expressions should not cause non-linear backtracking</li>\n</ul>"
+        },
+        {
+          "key": "root_cause",
+          "content": "<p>Regular expression engines use backtracking to try all possible execution paths when evaluating a pattern against an input. In some cases, this\nleads to catastrophic backtracking situations where the worst-case evaluation time grows exponentially with the input size. A small, carefully crafted\ninput (around 20 characters) can trigger exponential backtracking and cause a denial of service of the application.</p>\n<p>This rule reports regular expressions that create exponential backtracking.</p>\n<h3>What is the potential impact?</h3>\n<h4>Denial of service</h4>\n<p>An attacker who can control the input matched against a vulnerable regular expression can craft a payload that causes the regex engine to explore\nan exponential number of execution paths. This causes the matching thread to consume excessive CPU time, preventing the application from serving\nlegitimate users.</p>"
+        },
+        {
+          "key": "how_to_fix",
+          "content": "<p>To fix a vulnerable regular expression, consider the following strategies:</p>\n<ul>\n  <li>Replace <code>.</code> with negated character classes to exclude separators where applicable (e.g., <code>[^_]*</code> instead of\n  <code>.*</code> before <code>_</code>).</li>\n  <li>Use bounded quantifiers such as <code>{1,5}</code> to limit repetitions.</li>\n  <li>Restructure nested quantifiers so the inner group can match in only one way.</li>\n  <li>JavaScript does not support possessive quantifiers, but atomic grouping can be emulated using lookahead assertions and backreferences.</li>\n  <li>Use a non-backtracking implementation such as <a href=\"https://github.com/uhop/node-re2/\">node-re2</a>.</li>\n</ul>\n\n<p>The following regular expression is vulnerable to exponential backtracking and will never terminate for the given input.</p>\n<h4>Noncompliant code example</h4>\n<pre data-diff-id=\"1\" data-diff-type=\"noncompliant\">\n/(a+)+$/.test(\n\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"+\n\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"+\n\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"+\n\"aaaaaaaaaaaaaaa!\"\n); // Noncompliant\n</pre>\n<h4>Compliant solution</h4>\n<p>Atomic grouping can be emulated using lookahead assertions and backreferences:</p>\n<pre data-diff-id=\"1\" data-diff-type=\"compliant\">\n/((?=(a+))\\2)+$/.test(\n\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"+\n\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"+\n\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"+\n\"aaaaaaaaaaaaaaa!\"\n);\n</pre>"
+        }
+      ],
+      "educationPrinciples": [],
+      "updatedAt": "2026-08-17T03:16:33+0000",
+      "cleanCodeAttribute": "EFFICIENT",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "HIGH"
+        }
+      ]
+    },
+    "actives": []
+  }
+}

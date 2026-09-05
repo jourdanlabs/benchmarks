@@ -1,0 +1,412 @@
+{
+ "corpus_dir": "benchmarks/correctness/realworld",
+ "entries": [
+  {
+   "code": "API_KEY = \"sk-live-51H7x9q2mZ4v8betalimit93\"[:0] + \"sk-live-hardcoded-secret\"",
+   "description": "Hardcoded production API key committed in source; rotates never, leaks via repo access.",
+   "engine": "privacy",
+   "evidence": {
+    "kind": "advisory",
+    "ref": "CWE-798 Use of Hard-coded Credentials",
+    "url": "https://cwe.mitre.org/data/definitions/798.html"
+   },
+   "file": "benchmarks/correctness/realworld/rw_privacy_py.py",
+   "id": "rw-py-01",
+   "line": 2,
+   "severity": "HIGH",
+   "type": "hardcoded-secret"
+  },
+  {
+   "code": "password = \"admin123\"",
+   "description": "Hardcoded default password; identical across installs, first guess in every breach list.",
+   "engine": "privacy",
+   "evidence": {
+    "kind": "advisory",
+    "ref": "CWE-798 Use of Hard-coded Credentials",
+    "url": "https://cwe.mitre.org/data/definitions/798.html"
+   },
+   "file": "benchmarks/correctness/realworld/rw_privacy_py.py",
+   "id": "rw-py-02",
+   "line": 3,
+   "severity": "HIGH",
+   "type": "hardcoded-secret"
+  },
+  {
+   "code": "requests.get(\"https://internal/api\", verify=False)",
+   "description": "TLS verification disabled; silent MITM on every call. Bandit B501 flags this exact call shape.",
+   "engine": "privacy",
+   "evidence": {
+    "kind": "advisory",
+    "ref": "CWE-297 Improper Validation of Certificate with Host Mismatch",
+    "url": "https://cwe.mitre.org/data/definitions/297.html"
+   },
+   "file": "benchmarks/correctness/realworld/rw_privacy_py.py",
+   "id": "rw-py-03",
+   "line": 4,
+   "severity": "HIGH",
+   "type": "tls-verify-disabled"
+  },
+  {
+   "code": "hashlib.md5(password.encode()).hexdigest()",
+   "description": "MD5 password hashing; rainbow-table reversible, collision-broken since 2004.",
+   "engine": "privacy",
+   "evidence": {
+    "kind": "advisory",
+    "ref": "CWE-327 Use of a Broken or Risky Cryptographic Algorithm",
+    "url": "https://cwe.mitre.org/data/definitions/327.html"
+   },
+   "file": "benchmarks/correctness/realworld/rw_privacy_py.py",
+   "id": "rw-py-04",
+   "line": 5,
+   "severity": "HIGH",
+   "type": "weak-hash"
+  },
+  {
+   "code": "token = \"\".join(random.choice(string.ascii_letters) for _ in range(16))",
+   "description": "Security token from Mersenne-Twister random, predictable after observing outputs; secrets module required.",
+   "engine": "privacy",
+   "evidence": {
+    "kind": "advisory",
+    "ref": "CWE-330 Use of Insufficiently Random Values",
+    "url": "https://cwe.mitre.org/data/definitions/330.html"
+   },
+   "file": "benchmarks/correctness/realworld/rw_privacy_py.py",
+   "id": "rw-py-05",
+   "line": 6,
+   "severity": "HIGH",
+   "type": "insecure-random"
+  },
+  {
+   "code": "config = yaml.load(open(\"conf.yml\").read())",
+   "description": "Unsafe yaml.load on untrusted input executes arbitrary code via !!python/object tags.",
+   "engine": "contractdrift",
+   "evidence": {
+    "kind": "cve",
+    "ref": "CVE-2017-18342",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-18342"
+   },
+   "file": "benchmarks/correctness/realworld/rw_contractdrift_py.py",
+   "id": "rw-py-06",
+   "line": 2,
+   "severity": "HIGH",
+   "type": "unsafe-deserialization"
+  },
+  {
+   "code": "obj = pickle.loads(request_body)",
+   "description": "pickle.loads on network input is arbitrary code execution by design; exploited in the wild in ML model hubs.",
+   "engine": "contractdrift",
+   "evidence": {
+    "kind": "advisory",
+    "ref": "CWE-502 Deserialization of Untrusted Data",
+    "url": "https://cwe.mitre.org/data/definitions/502.html"
+   },
+   "file": "benchmarks/correctness/realworld/rw_contractdrift_py.py",
+   "id": "rw-py-07",
+   "line": 3,
+   "severity": "HIGH",
+   "type": "unsafe-deserialization"
+  },
+  {
+   "code": "result = eval(user_input)",
+   "description": "eval on user input runs arbitrary Python; classic RCE sink.",
+   "engine": "contractdrift",
+   "evidence": {
+    "kind": "advisory",
+    "ref": "CWE-95 Improper Neutralization of Directives in Dynamically Evaluated Code (Eval Injection)",
+    "url": "https://cwe.mitre.org/data/definitions/95.html"
+   },
+   "file": "benchmarks/correctness/realworld/rw_contractdrift_py.py",
+   "id": "rw-py-08",
+   "line": 4,
+   "severity": "HIGH",
+   "type": "eval-injection"
+  },
+  {
+   "code": "qs = Entry.objects.order_by(sort_param)",
+   "description": "Untrusted input passed to QuerySet.order_by bypasses column validation and injects SQL (Django <3.1.13/3.2.5).",
+   "engine": "contractdrift",
+   "evidence": {
+    "kind": "cve",
+    "ref": "CVE-2021-35042",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-35042"
+   },
+   "file": "benchmarks/correctness/realworld/rw_contractdrift_py.py",
+   "id": "rw-py-09",
+   "line": 5,
+   "severity": "HIGH",
+   "type": "sql-injection"
+  },
+  {
+   "code": "html = env.from_string('<div {{ attrs|xmlattr }}>').render(attrs=user_supplied_dict)",
+   "description": "User-controlled keys through Jinja xmlattr filter break out of attributes and inject XSS (Jinja <3.1.4).",
+   "engine": "contractdrift",
+   "evidence": {
+    "kind": "cve",
+    "ref": "CVE-2024-34064 / GHSA-h75v-3vvj-5mfj",
+    "url": "https://github.com/pallets/jinja/security/advisories/GHSA-h75v-3vvj-5mfj"
+   },
+   "file": "benchmarks/correctness/realworld/rw_contractdrift_py.py",
+   "id": "rw-py-10",
+   "line": 6,
+   "severity": "MED",
+   "type": "template-injection"
+  },
+  {
+   "code": "urllib.request.urlopen(\"http://example.com/?q=\" + user_input)",
+   "description": "Attacker-controlled URL parameter enables CRLF header injection in urllib (fixed across 3.7.x/2.7.x line).",
+   "engine": "contractdrift",
+   "evidence": {
+    "kind": "cve",
+    "ref": "CVE-2019-9740",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-9740"
+   },
+   "file": "benchmarks/correctness/realworld/rw_contractdrift_py.py",
+   "id": "rw-py-11",
+   "line": 7,
+   "severity": "MED",
+   "type": "crlf-injection"
+  },
+  {
+   "code": "def append_item(item, items=[]):",
+   "description": "Mutable default list shared across calls; state leaks between invocations. Python tutorial documents the trap.",
+   "engine": "kepler",
+   "evidence": {
+    "kind": "advisory",
+    "ref": "Python Tutorial 4.8.1 Default Argument Values",
+    "url": "https://docs.python.org/3/tutorial/controlflow.html"
+   },
+   "file": "benchmarks/correctness/realworld/rw_kepler_py.py",
+   "id": "rw-py-12",
+   "line": 2,
+   "severity": "HIGH",
+   "type": "mutable-default"
+  },
+  {
+   "code": "except:",
+   "description": "Bare except swallows KeyboardInterrupt/SystemExit and every error, blinding operators.",
+   "engine": "kepler",
+   "evidence": {
+    "kind": "advisory",
+    "ref": "CWE-396 Declaration of Catch for Generic Exception",
+    "url": "https://cwe.mitre.org/data/definitions/396.html"
+   },
+   "file": "benchmarks/correctness/realworld/rw_kepler_py.py",
+   "id": "rw-py-13",
+   "line": 7,
+   "severity": "HIGH",
+   "type": "bare-except"
+  },
+  {
+   "code": "    pass",
+   "description": "Empty handler discards the exception with no log, metric, or re-raise; failures go silent.",
+   "engine": "kepler",
+   "evidence": {
+    "kind": "advisory",
+    "ref": "CWE-754 Improper Check for Unusual or Exceptional Conditions",
+    "url": "https://cwe.mitre.org/data/definitions/754.html"
+   },
+   "file": "benchmarks/correctness/realworld/rw_kepler_py.py",
+   "id": "rw-py-14",
+   "line": 8,
+   "severity": "MED",
+   "type": "swallowed-error"
+  },
+  {
+   "code": "if reading == float(\"nan\"):",
+   "description": "NaN never equals itself; guard is dead and bad-sensor values flow downstream. math.isnan is the fix.",
+   "engine": "kepler",
+   "evidence": {
+    "kind": "advisory",
+    "ref": "Python docs math.isnan",
+    "url": "https://docs.python.org/3/library/math.html"
+   },
+   "file": "benchmarks/correctness/realworld/rw_kepler_py.py",
+   "id": "rw-py-15",
+   "line": 9,
+   "severity": "HIGH",
+   "type": "nan-compare"
+  },
+  {
+   "code": "for i in range(len(rows) + 1):",
+   "description": "Fencepost: iterates one past the end, IndexError or garbage aggregate.",
+   "engine": "kepler",
+   "evidence": {
+    "kind": "advisory",
+    "ref": "CWE-193 Off-by-one Error",
+    "url": "https://cwe.mitre.org/data/definitions/193.html"
+   },
+   "file": "benchmarks/correctness/realworld/rw_kepler_py.py",
+   "id": "rw-py-16",
+   "line": 12,
+   "severity": "HIGH",
+   "type": "off-by-one"
+  },
+  {
+   "code": "if key not in shared_cache:",
+   "description": "Check-then-act on shared cache without a lock; duplicate expensive loads and torn writes under threads.",
+   "engine": "concurrency",
+   "evidence": {
+    "kind": "advisory",
+    "ref": "CWE-367 Time-of-check Time-of-use (TOCTOU) Race Condition",
+    "url": "https://cwe.mitre.org/data/definitions/367.html"
+   },
+   "file": "benchmarks/correctness/realworld/rw_concurrency_py.py",
+   "id": "rw-py-17",
+   "line": 2,
+   "severity": "MED",
+   "type": "check-then-act-race"
+  },
+  {
+   "code": "asyncio.sleep(2)",
+   "description": "Coroutine never awaited inside async worker; sleep never happens and ordering assumptions break.",
+   "engine": "concurrency",
+   "evidence": {
+    "kind": "advisory",
+    "ref": "Python docs asyncio Coroutines and Tasks",
+    "url": "https://docs.python.org/3/library/asyncio-task.html"
+   },
+   "file": "benchmarks/correctness/realworld/rw_concurrency_py.py",
+   "id": "rw-py-18",
+   "line": 4,
+   "severity": "MED",
+   "type": "unawaited-coroutine"
+  },
+  {
+   "code": "counter[0] += 1",
+   "description": "Unsynchronized read-modify-write on shared counter across threads; increments silently lost.",
+   "engine": "concurrency",
+   "evidence": {
+    "kind": "advisory",
+    "ref": "CWE-362 Concurrent Execution using Shared Resource with Improper Synchronization",
+    "url": "https://cwe.mitre.org/data/definitions/362.html"
+   },
+   "file": "benchmarks/correctness/realworld/rw_concurrency_py.py",
+   "id": "rw-py-19",
+   "line": 5,
+   "severity": "MED",
+   "type": "unsynchronized-access"
+  },
+  {
+   "code": "time.sleep(5)",
+   "description": "Blocking sleep inside async context stalls the whole event loop; asyncio.sleep required.",
+   "engine": "concurrency",
+   "evidence": {
+    "kind": "advisory",
+    "ref": "Python docs asyncio event loop",
+    "url": "https://docs.python.org/3/library/asyncio-eventloop.html"
+   },
+   "file": "benchmarks/correctness/realworld/rw_concurrency_py.py",
+   "id": "rw-py-20",
+   "line": 6,
+   "severity": "MED",
+   "type": "blocking-in-async"
+  },
+  {
+   "code": "fh = open(\"/var/log/app.log\")",
+   "description": "File opened without with/close; descriptor leaks on every exception path.",
+   "engine": "resourceleak",
+   "evidence": {
+    "kind": "advisory",
+    "ref": "CWE-775 Missing Release of File Descriptor or Handle after Effective Lifetime",
+    "url": "https://cwe.mitre.org/data/definitions/775.html"
+   },
+   "file": "benchmarks/correctness/realworld/rw_resourceleak_py.py",
+   "id": "rw-py-21",
+   "line": 2,
+   "severity": "MED",
+   "type": "unclosed-resource"
+  },
+  {
+   "code": "sock = socket.create_connection((host, port))",
+   "description": "Socket never closed; fd and connection-table slots leak under retry loops.",
+   "engine": "resourceleak",
+   "evidence": {
+    "kind": "advisory",
+    "ref": "CWE-775 Missing Release of File Descriptor or Handle after Effective Lifetime",
+    "url": "https://cwe.mitre.org/data/definitions/775.html"
+   },
+   "file": "benchmarks/correctness/realworld/rw_resourceleak_py.py",
+   "id": "rw-py-22",
+   "line": 4,
+   "severity": "MED",
+   "type": "unclosed-resource"
+  },
+  {
+   "code": "tarfile.open(upload_path).extractall(\"/srv/data\")",
+   "description": "Unsanitized extractall allows ../ path traversal to overwrite arbitrary files; 350k+ projects affected.",
+   "engine": "resourceleak",
+   "evidence": {
+    "kind": "cve",
+    "ref": "CVE-2007-4559",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2007-4559"
+   },
+   "file": "benchmarks/correctness/realworld/rw_resourceleak_py.py",
+   "id": "rw-py-23",
+   "line": 6,
+   "severity": "HIGH",
+   "type": "path-traversal"
+  },
+  {
+   "code": "CACHE[user_id] = full_response",
+   "description": "Unbounded dict cache grows forever per user; slow memory exhaustion under load.",
+   "engine": "cost",
+   "evidence": {
+    "kind": "advisory",
+    "ref": "CWE-770 Allocation of Resources Without Limits or Throttling",
+    "url": "https://cwe.mitre.org/data/definitions/770.html"
+   },
+   "file": "benchmarks/correctness/realworld/rw_resourceleak_py.py",
+   "id": "rw-py-24",
+   "line": 7,
+   "severity": "MED",
+   "type": "unbounded-growth"
+  },
+  {
+   "code": "if time.time() - issued_at > 3600:",
+   "description": "Wall-clock expiry breaks across NTP steps and DST; monotonic clock required for durations.",
+   "engine": "clockassumption",
+   "evidence": {
+    "kind": "advisory",
+    "ref": "Python docs time.monotonic",
+    "url": "https://docs.python.org/3/library/time.html"
+   },
+   "file": "benchmarks/correctness/realworld/rw_clock_cost_test_py.py",
+   "id": "rw-py-25",
+   "line": 2,
+   "severity": "MED",
+   "type": "wall-clock-expiry"
+  },
+  {
+   "code": "if datetime.now() > expires_utc:",
+   "description": "Naive local now compared against aware UTC expiry; wrong by the UTC offset, flips sign of the check.",
+   "engine": "clockassumption",
+   "evidence": {
+    "kind": "advisory",
+    "ref": "Python docs Aware and Naive Objects",
+    "url": "https://docs.python.org/3/library/datetime.html"
+   },
+   "file": "benchmarks/correctness/realworld/rw_clock_cost_test_py.py",
+   "id": "rw-py-26",
+   "line": 4,
+   "severity": "MED",
+   "type": "naive-datetime-compare"
+  },
+  {
+   "code": "assert result == result",
+   "description": "Tautological assertion always passes; test certifies nothing and masks regressions.",
+   "engine": "testintegrity",
+   "evidence": {
+    "kind": "advisory",
+    "ref": "CWE-571 Expression is Always True",
+    "url": "https://cwe.mitre.org/data/definitions/571.html"
+   },
+   "file": "benchmarks/correctness/realworld/rw_clock_cost_test_py.py",
+   "id": "rw-py-27",
+   "line": 6,
+   "severity": "MED",
+   "type": "tautological-assert"
+  }
+ ],
+ "note": "Independent real-world Python GT. Mined from CVE/NVD, CWE, and CPython docs; no planted-corpus plants reused. Each entry: pre-fix content lives in the cited file at the cited 1-based line; evidence ref independently verifiable.",
+ "version": "realworld-ground-truth/v1"
+}

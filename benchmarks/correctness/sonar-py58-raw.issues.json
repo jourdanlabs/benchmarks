@@ -1,0 +1,96 @@
+[
+  {
+    "key": "236da69a-699f-4e1c-9988-0d0380c751cc",
+    "rule": "javascript:S5852",
+    "severity": "CRITICAL",
+    "component": "wavea-py58:js/rw-cost.js",
+    "project": "wavea-py58",
+    "line": 21,
+    "hash": "daf3a9ac0db43a65363b2b34db03ea2c",
+    "textRange": {
+      "startLine": 21,
+      "endLine": 21,
+      "startOffset": 16,
+      "endOffset": 48
+    },
+    "flows": [],
+    "status": "OPEN",
+    "message": "Fix this regular expression that is vulnerable to exponential backtracking, as it can lead to denial of service.",
+    "effort": "30min",
+    "debt": "30min",
+    "author": "",
+    "tags": [
+      "cwe",
+      "regex",
+      "type-dependent",
+      "former-hotspot"
+    ],
+    "creationDate": "2026-09-04T09:35:54+0000",
+    "updateDate": "2026-09-04T09:35:54+0000",
+    "type": "VULNERABILITY",
+    "scope": "MAIN",
+    "quickFixAvailable": false,
+    "messageFormattings": [],
+    "codeVariants": [],
+    "cleanCodeAttribute": "EFFICIENT",
+    "cleanCodeAttributeCategory": "INTENTIONAL",
+    "impacts": [
+      {
+        "softwareQuality": "SECURITY",
+        "severity": "HIGH"
+      }
+    ],
+    "issueStatus": "OPEN",
+    "prioritizedRule": false,
+    "fromSonarQubeUpdate": false,
+    "internalTags": [],
+    "linkedTicketStatus": "NOT_LINKED"
+  },
+  {
+    "key": "7010af32-d886-4695-b4b2-2030424f77c4",
+    "rule": "javascript:S5852",
+    "severity": "CRITICAL",
+    "component": "wavea-py58:js/rw-cost.js",
+    "project": "wavea-py58",
+    "line": 27,
+    "hash": "b80c9b625d7911c3cdd018a09973f924",
+    "textRange": {
+      "startLine": 27,
+      "endLine": 27,
+      "startOffset": 27,
+      "endOffset": 83
+    },
+    "flows": [],
+    "status": "OPEN",
+    "message": "Fix this regular expression that is vulnerable to exponential backtracking, as it can lead to denial of service.",
+    "effort": "30min",
+    "debt": "30min",
+    "author": "",
+    "tags": [
+      "cwe",
+      "regex",
+      "type-dependent",
+      "former-hotspot"
+    ],
+    "creationDate": "2026-09-04T09:35:54+0000",
+    "updateDate": "2026-09-04T09:35:54+0000",
+    "type": "VULNERABILITY",
+    "scope": "MAIN",
+    "quickFixAvailable": false,
+    "messageFormattings": [],
+    "codeVariants": [],
+    "cleanCodeAttribute": "EFFICIENT",
+    "cleanCodeAttributeCategory": "INTENTIONAL",
+    "impacts": [
+      {
+        "softwareQuality": "SECURITY",
+        "severity": "HIGH"
+      }
+    ],
+    "issueStatus": "OPEN",
+    "prioritizedRule": false,
+    "fromSonarQubeUpdate": false,
+    "internalTags": [],
+    "linkedTicketStatus": "NOT_LINKED"
+  }
+]

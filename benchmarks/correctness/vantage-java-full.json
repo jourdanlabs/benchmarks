@@ -1,0 +1,314 @@
+[
+  {
+    "file": "benchmarks/correctness/realworld-java/AppSecrets.java",
+    "line": 7,
+    "type": "hardcoded-secret",
+    "description": "Hardcoded secret/key/token value — sensitive credential in source"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/AppSecrets.java",
+    "line": 10,
+    "type": "hardcoded-secret",
+    "description": "Hardcoded secret/key/token value — sensitive credential in source"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/AppSecrets.java",
+    "line": 13,
+    "type": "hardcoded-secret",
+    "description": "[NEBULA] Hardcoded credential in Java field declaration — hardcodedcreds (CWE-798)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/AppSecrets.java",
+    "line": 16,
+    "type": "hardcoded-secret",
+    "description": "[NEBULA] Hardcoded credential in Java field declaration — hardcodedcreds (CWE-798)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/AppSecrets.java",
+    "line": 19,
+    "type": "hardcoded-secret",
+    "description": "[NEBULA] Hardcoded credential in Java field declaration — hardcodedcreds (CWE-798)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/DeserRead.java",
+    "line": 6,
+    "type": "unsafe-deserialization",
+    "description": "[NEBULA] Unsafe YAML Constructor / ObjectInputStream / default typing — insecure deserialization (CWE-502)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/DeserRead.java",
+    "line": 12,
+    "type": "unsafe-deserialization",
+    "description": "[NEBULA] Unsafe YAML Constructor / ObjectInputStream / default typing — insecure deserialization (CWE-502)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/DeserRead.java",
+    "line": 17,
+    "type": "unsafe-deserialization",
+    "description": "[NEBULA] Unsafe YAML Constructor / ObjectInputStream / default typing — insecure deserialization (CWE-502)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/ExecCmd.java",
+    "line": 4,
+    "type": "command-injection",
+    "description": "[NEBULA] Tainted value from JAX-RS / servlet parameter tool reaches java.Runtime.exec — runtime.getruntime().exec — command injection"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/ExecCmd.java",
+    "line": 9,
+    "type": "command-injection",
+    "description": "[NEBULA] Tainted value from System.getenv reaches java.Runtime.exec — runtime.getruntime().exec — command injection"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/ExecCmd.java",
+    "line": 13,
+    "type": "command-injection",
+    "description": "[NEBULA] Tainted value from JAX-RS / servlet parameter converter reaches java.Runtime.exec — runtime.getruntime().exec — command injection"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/ExecCmd.java",
+    "line": 17,
+    "type": "command-injection",
+    "description": "[NEBULA] Tainted value from JAX-RS / servlet parameter host reaches java.Runtime.exec — runtime.getruntime().exec — command injection"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/LdapSearch.java",
+    "line": 6,
+    "type": "ldap-injection",
+    "description": "[NEBULA] DirContext.search filter attribute=\" + user data — ldap injection (CWE-90)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/LdapSearch.java",
+    "line": 10,
+    "type": "ldap-injection",
+    "description": "[NEBULA] DirContext.search filter attribute=\" + user data — ldap injection (CWE-90)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/LdapSearch.java",
+    "line": 14,
+    "type": "ldap-injection",
+    "description": "[NEBULA] DirContext.search filter attribute=\" + user data — ldap injection (CWE-90)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/OpenRedirect.java",
+    "line": 10,
+    "type": "open-redirect",
+    "description": "[NEBULA] Tainted value from JAX-RS / servlet parameter next reaches java.sendRedirect.any — sendredirect — open redirect"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/OpenRedirect.java",
+    "line": 14,
+    "type": "open-redirect",
+    "description": "[NEBULA] Tainted value from JAX-RS / servlet parameter dest reaches java.sendRedirect.any — sendredirect — open redirect"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/OpenRedirect.java",
+    "line": 18,
+    "type": "open-redirect",
+    "description": "[NEBULA] Tainted value from JAX-RS / servlet parameter target reaches java.sendRedirect.any — sendredirect — open redirect"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/PathTaint.java",
+    "line": 9,
+    "type": "path-traversal",
+    "description": "[NEBULA] Tainted value from JAX-RS / servlet parameter env reaches java.Files.readAllBytes — files.readallbytes with user path"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/PathTraversal.java",
+    "line": 10,
+    "type": "path-traversal",
+    "description": "[NEBULA] file open of dynamically built path without containment — pathtraver (CWE-22)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/PathTraversal.java",
+    "line": 15,
+    "type": "path-traversal",
+    "description": "[NEBULA] file open of dynamically built path without containment — pathtraver (CWE-22)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/PathTraversal.java",
+    "line": 20,
+    "type": "path-traversal",
+    "description": "[NEBULA] file open of dynamically built path without containment — pathtraver (CWE-22)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/PathTraversal.java",
+    "line": 26,
+    "type": "path-traversal",
+    "description": "[NEBULA] file open of dynamically built path without containment — pathtraver (CWE-22)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/PathTraversal.java",
+    "line": 30,
+    "type": "path-traversal",
+    "description": "[NEBULA] file open of dynamically built path without containment — pathtraver (CWE-22)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/ScriptEval.java",
+    "line": 8,
+    "type": "eval-injection",
+    "description": "[NEBULA] ScriptEngine.eval of non-literal script — code injection (CWE-95)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/ScriptEval.java",
+    "line": 13,
+    "type": "eval-injection",
+    "description": "[NEBULA] ScriptEngine.eval of non-literal script — code injection (CWE-95)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/SqlConcat.java",
+    "line": 9,
+    "type": "sql-injection",
+    "description": "[NEBULA] Tainted value from JAX-RS / servlet parameter id reaches java.executeQuery.any — executequery concatenated sql — sql injection"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/SqlConcat.java",
+    "line": 13,
+    "type": "sql-injection",
+    "description": "[NEBULA] Tainted value from JAX-RS / servlet parameter name reaches java.execute.any — statement.execute/executeupdate concatenated sql — sql injection"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/SqlConcat.java",
+    "line": 17,
+    "type": "sql-injection",
+    "description": "[NEBULA] Tainted value from JAX-RS / servlet parameter status reaches java.execute.any — statement.execute/executeupdate concatenated sql — sql injection"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/SqlConcat.java",
+    "line": 22,
+    "type": "sql-injection",
+    "description": "[NEBULA] Tainted value from JAX-RS / servlet parameter email reaches java.executeQuery.any — executequery concatenated sql — sql injection"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/SqlConcat.java",
+    "line": 26,
+    "type": "sql-injection",
+    "description": "[NEBULA] Tainted value from JAX-RS / servlet parameter term reaches java.executeQuery.any — executequery concatenated sql — sql injection"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/SqlConcat.java",
+    "line": 31,
+    "type": "sql-injection",
+    "description": "[NEBULA] Tainted value from JAX-RS / servlet parameter actor reaches java.execute.any — statement.execute/executeupdate concatenated sql — sql injection"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/SsrfOpen.java",
+    "line": 18,
+    "type": "ssrf",
+    "description": "[NEBULA] HttpRequest without host allowlist — untrusted cdn (CWE-830)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/SsrfOpen.java",
+    "line": 10,
+    "type": "ssrf",
+    "description": "[NEBULA] URL.openConnection on a non-literal URL without allowlist — ssrf (CWE-918)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/SsrfOpen.java",
+    "line": 14,
+    "type": "ssrf",
+    "description": "[NEBULA] URL.openConnection on a non-literal URL without allowlist — ssrf (CWE-918)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/SsrfTaint.java",
+    "line": 8,
+    "type": "ssrf",
+    "description": "[NEBULA] Tainted value from JAX-RS / servlet parameter addr reaches java.Socket — new socket(host) — ssrf"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/SsrfTaint.java",
+    "line": 12,
+    "type": "ssrf",
+    "description": "[NEBULA] Tainted value from JAX-RS / servlet parameter host reaches java.Socket — new socket(host) — ssrf"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/WeakCrypto.java",
+    "line": 8,
+    "type": "weak-hash",
+    "description": "[NEBULA] Weak hash algorithm (MD5/SHA-1) — weakhash (CWE-328)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/WeakCrypto.java",
+    "line": 13,
+    "type": "weak-hash",
+    "description": "[NEBULA] Weak hash algorithm (MD5/SHA-1) — weakhash (CWE-328)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/WeakCrypto.java",
+    "line": 18,
+    "type": "insecure-random",
+    "description": "[NEBULA] java.util.Random used for a token — weak PRNG / weakrand (CWE-330)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/WeakCrypto.java",
+    "line": 23,
+    "type": "insecure-random",
+    "description": "[NEBULA] java.util.Random used for a token — weak PRNG / weakrand (CWE-330)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/WeakCrypto.java",
+    "line": 27,
+    "type": "insecure-random",
+    "description": "[NEBULA] java.util.Random used for a token — weak PRNG / weakrand (CWE-330)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/XssPrint.java",
+    "line": 6,
+    "type": "xss",
+    "description": "[NEBULA] PrintWriter.print of concatenated HTML without encoding — xss (CWE-79)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/XssPrint.java",
+    "line": 10,
+    "type": "xss",
+    "description": "[NEBULA] PrintWriter.print of concatenated HTML without encoding — xss (CWE-79)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/XssPrint.java",
+    "line": 14,
+    "type": "xss",
+    "description": "[NEBULA] PrintWriter.print of concatenated HTML without encoding — xss (CWE-79)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/XxeParse.java",
+    "line": 9,
+    "type": "xxe",
+    "description": "[NEBULA] Tainted value from JAX-RS / servlet parameter xml reaches java.xml.parse — xml parse of user input — xxe"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/XxeParse.java",
+    "line": 15,
+    "type": "xxe",
+    "description": "[NEBULA] Tainted value from JAX-RS / servlet parameter xml reaches java.xml.parse — xml parse of user input — xxe"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/XxeParse.java",
+    "line": 21,
+    "type": "xxe",
+    "description": "[NEBULA] Tainted value from JAX-RS / servlet parameter xml reaches java.xml.parse — xml parse of user input — xxe"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/XxeParse.java",
+    "line": 27,
+    "type": "xxe",
+    "description": "[NEBULA] Tainted value from JAX-RS / servlet parameter xmlUri reaches java.xml.parse — xml parse of user input — xxe"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/ZipSlip.java",
+    "line": 14,
+    "type": "path-traversal",
+    "description": "[NEBULA] File write from ZipEntry.getName without canonical-path check — zipslip (CWE-22)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/ZipSlip.java",
+    "line": 23,
+    "type": "path-traversal",
+    "description": "[NEBULA] File write from ZipEntry.getName without canonical-path check — zipslip (CWE-22)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-java/ZipSlip.java",
+    "line": 30,
+    "type": "path-traversal",
+    "description": "[NEBULA] File write from ZipEntry.getName without canonical-path check — zipslip (CWE-22)"
+  }
+]

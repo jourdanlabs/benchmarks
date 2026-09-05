@@ -1,0 +1,302 @@
+[
+  {
+    "file": "benchmarks/correctness/realworld-go/go_crypto.go",
+    "line": 12,
+    "type": "weak-hash",
+    "description": "[NEBULA] md5/sha1 digest — weakhash (CWE-328)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_crypto.go",
+    "line": 17,
+    "type": "weak-hash",
+    "description": "[NEBULA] md5/sha1 digest — weakhash (CWE-328)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_crypto.go",
+    "line": 24,
+    "type": "insecure-random",
+    "description": "[NEBULA] math/rand used as a token — weakrand (CWE-330)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_crypto.go",
+    "line": 30,
+    "type": "insecure-random",
+    "description": "[NEBULA] math/rand used as a token — weakrand (CWE-330)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_crypto.go",
+    "line": 34,
+    "type": "insecure-random",
+    "description": "[NEBULA] math/rand used as a token — weakrand (CWE-330)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_crypto.go",
+    "line": 38,
+    "type": "insecure-random",
+    "description": "[NEBULA] math/rand used as a token — weakrand (CWE-330)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_exec.go",
+    "line": 14,
+    "type": "command-injection",
+    "description": "[NEBULA] exec.Command sh -c of concatenated user string — cmdi (CWE-78)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_exec.go",
+    "line": 33,
+    "type": "command-injection",
+    "description": "[NEBULA] exec.Command sh -c of concatenated user string — cmdi (CWE-78)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_exec.go",
+    "line": 14,
+    "type": "command-injection",
+    "description": "[NEBULA] exec.Command sh -c of concatenated user string — genericcmdi (CWE-77)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_exec.go",
+    "line": 33,
+    "type": "command-injection",
+    "description": "[NEBULA] exec.Command sh -c of concatenated user string — genericcmdi (CWE-77)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_exec.go",
+    "line": 14,
+    "type": "command-injection",
+    "description": "[NEBULA] exec.Command sh -c echo concat — argument_injection (CWE-88)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_exec.go",
+    "line": 33,
+    "type": "command-injection",
+    "description": "[NEBULA] exec.Command sh -c echo concat — argument_injection (CWE-88)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_exec.go",
+    "line": 21,
+    "type": "command-injection",
+    "description": "[NEBULA] exec.Command of variable binary — cmdi (CWE-78)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_exec.go",
+    "line": 27,
+    "type": "command-injection",
+    "description": "[NEBULA] exec.Command of variable binary — cmdi (CWE-78)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_exec.go",
+    "line": 40,
+    "type": "command-injection",
+    "description": "[NEBULA] exec.Command of variable binary — cmdi (CWE-78)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_path.go",
+    "line": 13,
+    "type": "path-traversal",
+    "description": "[NEBULA] open of dynamically built path without containment — pathtraver (CWE-22)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_path.go",
+    "line": 22,
+    "type": "path-traversal",
+    "description": "[NEBULA] open of dynamically built path without containment — pathtraver (CWE-22)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_path.go",
+    "line": 32,
+    "type": "path-traversal",
+    "description": "[NEBULA] open of dynamically built path without containment — pathtraver (CWE-22)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_path.go",
+    "line": 36,
+    "type": "path-traversal",
+    "description": "[NEBULA] open of dynamically built path without containment — pathtraver (CWE-22)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_path.go",
+    "line": 40,
+    "type": "path-traversal",
+    "description": "[NEBULA] open of dynamically built path without containment — pathtraver (CWE-22)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_path.go",
+    "line": 44,
+    "type": "path-traversal",
+    "description": "[NEBULA] open of dynamically built path without containment — pathtraver (CWE-22)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_redirect_tls.go",
+    "line": 24,
+    "type": "tls-verify-disabled",
+    "description": "[NEBULA] tls.Config InsecureSkipVerify true — tlsverify (CWE-295)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_redirect_tls.go",
+    "line": 24,
+    "type": "tls-verify-disabled",
+    "description": "[NEBULA] tls.Config InsecureSkipVerify true — unverified_signature (CWE-347)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_redirect_tls.go",
+    "line": 12,
+    "type": "open-redirect",
+    "description": "[NEBULA] Redirect of user URL without host allowlist — redirect (CWE-601)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_redirect_tls.go",
+    "line": 16,
+    "type": "open-redirect",
+    "description": "[NEBULA] Redirect of user URL without host allowlist — redirect (CWE-601)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_redirect_tls.go",
+    "line": 20,
+    "type": "open-redirect",
+    "description": "[NEBULA] Redirect of user URL without host allowlist — redirect (CWE-601)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_secret.go",
+    "line": 8,
+    "type": "hardcoded-secret",
+    "description": "Hardcoded secret/key/token value — sensitive credential in source"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_secret.go",
+    "line": 11,
+    "type": "hardcoded-secret",
+    "description": "Hardcoded secret/key/token value — sensitive credential in source"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_secret.go",
+    "line": 14,
+    "type": "hardcoded-secret",
+    "description": "Hardcoded secret/key/token value — sensitive credential in source"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_secret.go",
+    "line": 17,
+    "type": "hardcoded-secret",
+    "description": "Hardcoded secret/key/token value — sensitive credential in source"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_secret.go",
+    "line": 20,
+    "type": "hardcoded-secret",
+    "description": "Hardcoded secret/key/token value — sensitive credential in source"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_sql.go",
+    "line": 14,
+    "type": "sql-injection",
+    "description": "[NEBULA] DB Query/Exec of dynamically built SQL — sqli (CWE-89)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_sql.go",
+    "line": 23,
+    "type": "sql-injection",
+    "description": "[NEBULA] DB Query/Exec of dynamically built SQL — sqli (CWE-89)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_sql.go",
+    "line": 28,
+    "type": "sql-injection",
+    "description": "[NEBULA] DB Query/Exec of dynamically built SQL — sqli (CWE-89)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_sql.go",
+    "line": 34,
+    "type": "sql-injection",
+    "description": "[NEBULA] DB Query/Exec of dynamically built SQL — sqli (CWE-89)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_sql.go",
+    "line": 39,
+    "type": "sql-injection",
+    "description": "[NEBULA] DB Query/Exec of dynamically built SQL — sqli (CWE-89)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_sql_sprintf.go",
+    "line": 12,
+    "type": "sql-injection",
+    "description": "[NEBULA] DB.Query of concatenated SQL — sqli (CWE-89)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_ssrf.go",
+    "line": 14,
+    "type": "ssrf",
+    "description": "[NEBULA] http.Get of user URL without host allowlist — ssrf (CWE-918)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_ssrf.go",
+    "line": 23,
+    "type": "ssrf",
+    "description": "[NEBULA] http.Get of user URL without host allowlist — ssrf (CWE-918)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_ssrf.go",
+    "line": 45,
+    "type": "ssrf",
+    "description": "[NEBULA] http.Get of user URL without host allowlist — ssrf (CWE-918)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_ssrf.go",
+    "line": 14,
+    "type": "ssrf",
+    "description": "[NEBULA] http.Get of user URL — cloud_ssrf_metadata (CWE-918)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_ssrf.go",
+    "line": 23,
+    "type": "ssrf",
+    "description": "[NEBULA] http.Get of user URL — cloud_ssrf_metadata (CWE-918)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_ssrf.go",
+    "line": 45,
+    "type": "ssrf",
+    "description": "[NEBULA] http.Get of user URL — cloud_ssrf_metadata (CWE-918)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_ssrf.go",
+    "line": 32,
+    "type": "ssrf",
+    "description": "[NEBULA] http.Post of user URL without host allowlist — ssrf (CWE-918)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_ssrf.go",
+    "line": 54,
+    "type": "ssrf",
+    "description": "[NEBULA] http.Post of user URL without host allowlist — ssrf (CWE-918)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_ssrf.go",
+    "line": 37,
+    "type": "ssrf",
+    "description": "[NEBULA] net.Dial of user address without allowlist — ssrf (CWE-918)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_template.go",
+    "line": 19,
+    "type": "template-injection",
+    "description": "[NEBULA] template.Parse of user template — ssti (CWE-1336)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_template.go",
+    "line": 11,
+    "type": "template-injection",
+    "description": "[NEBULA] template.Parse of concatenated template string — ssti (CWE-1336)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_template_html.go",
+    "line": 11,
+    "type": "template-injection",
+    "description": "[NEBULA] template.Parse of user template — ssti (CWE-1336)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-go/go_template_html.go",
+    "line": 19,
+    "type": "template-injection",
+    "description": "[NEBULA] template.Parse of user template — ssti (CWE-1336)"
+  }
+]

@@ -1,0 +1,248 @@
+[
+  {
+    "file": "benchmarks/correctness/correctness-go/clockassumption_go.go",
+    "line": 7,
+    "type": "wall-clock-branch",
+    "description": "Business logic reads the live wall clock with no injectable clock — behavior shifts with time, not input"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/clockassumption_go.go",
+    "line": 13,
+    "type": "wall-clock-branch",
+    "description": "Business logic reads the live wall clock with no injectable clock — behavior shifts with time, not input"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/clockassumption_go.go",
+    "line": 13,
+    "type": "hardcoded-date",
+    "description": "Hardcoded date literal drives behavior — the branch silently rots past that date"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/clockassumption_go.go",
+    "line": 17,
+    "type": "timer-correctness",
+    "description": "Sleep used as a readiness signal — passes on fast machines, flakes on slow ones"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/concurrency_go.go",
+    "line": 8,
+    "type": "check-then-act",
+    "description": "Guard-then-mutate on 'cache' is not atomic — interleaved executions can both pass the check and both act"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/concurrency_go.go",
+    "line": 9,
+    "type": "shared-mutation",
+    "description": "Unsynchronized mutation of shared 'cache' — concurrent executions can interleave and lose updates"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/concurrency_go.go",
+    "line": 15,
+    "type": "shared-mutation",
+    "description": "Unsynchronized mutation of shared 'total' — concurrent executions can interleave and lose updates"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/contractdrift_go.go",
+    "line": 9,
+    "type": "predicate-side-effect",
+    "description": "Predicate mutates state or performs I/O — callers expecting a pure yes/no get hidden writes"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/contractdrift_go.go",
+    "line": 15,
+    "type": "contract-throw",
+    "description": "Doc-comment promises the function never throws/panics, but the body throws"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/contractdrift_go.go",
+    "line": 23,
+    "type": "contract-write",
+    "description": "Doc-comment promises read-only/pure, but the body writes state"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/contractdrift_go.go",
+    "line": 37,
+    "type": "contract-returns",
+    "description": "@returns documents a value the body never returns — callers receive the zero value"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/contractdrift_go.go",
+    "line": 31,
+    "type": "validator-truthy",
+    "description": "Boolean-named validator returns a non-boolean truthy value — strict checks fail on success"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/correctness_go_test.go",
+    "line": 27,
+    "type": "swallowed-error",
+    "description": "Empty if-err-nil block swallows the error — the failure never reaches any caller"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/correctness_go_test.go",
+    "line": 19,
+    "type": "snapshot-only-test",
+    "description": "Test asserts only a snapshot/golden — it locks in current output without proving any requirement"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/correctness_go_test.go",
+    "line": 15,
+    "type": "assertion-free-test",
+    "description": "Test case contains no assertion — it passes whether the unit works or not"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/correctness_go_test.go",
+    "line": 26,
+    "type": "assertion-free-test",
+    "description": "Test case contains no assertion — it passes whether the unit works or not"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/correctness_go_test.go",
+    "line": 8,
+    "type": "mocked-unit-under-test",
+    "description": "Test asserts a locally-defined stub ('sum') while package functions go uncalled — it exercises the mock, not the unit"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/correctness_go_test.go",
+    "line": 27,
+    "type": "swallowed-error-in-test",
+    "description": "Empty error block inside a test swallows the failure — the test passes while the unit errors"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/correctness_go_test.go",
+    "line": 29,
+    "type": "tautological-assert",
+    "description": "Vacuous assertion that always passes — the test certifies nothing"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/cost_go.go",
+    "line": 25,
+    "type": "ssrf",
+    "description": "[NEBULA] http.Get of user URL without host allowlist — ssrf (CWE-918)"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/cost_go.go",
+    "line": 25,
+    "type": "ssrf",
+    "description": "[NEBULA] http.Get of user URL — cloud_ssrf_metadata (CWE-918)"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/cost_go.go",
+    "line": 8,
+    "type": "paid-call-in-loop",
+    "description": "Paid-API-shaped call inside a loop with no batching — cost scales with iteration count"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/cost_go.go",
+    "line": 25,
+    "type": "paid-call-in-loop",
+    "description": "Paid-API-shaped call inside a loop with no batching — cost scales with iteration count"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/cost_go.go",
+    "line": 17,
+    "type": "unpaginated-list",
+    "description": "List-all/describe-all call with no pagination token nearby — one call can return (and bill) the whole table"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/cost_go.go",
+    "line": 24,
+    "type": "uncapped-retry",
+    "description": "Unbounded retry loop with no cap or backoff — a failing dependency bills forever at full speed"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/cost_go.go",
+    "line": 35,
+    "type": "unguarded-recursion",
+    "description": "Recursive call to 'walk' with no depth guard or base case in view — deep input bills (or stack-overflows) without a ceiling"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/cost_go.go",
+    "line": 8,
+    "type": "unclosed-handle",
+    "description": "Resource is acquired with no Close in the file — handles leak per call"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/cost_go.go",
+    "line": 25,
+    "type": "unclosed-handle",
+    "description": "Resource is acquired with no Close in the file — handles leak per call"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/kepler_go.go",
+    "line": 11,
+    "type": "swallowed-error",
+    "description": "Empty if-err-nil block swallows the error — the failure never reaches any caller"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/kepler_go.go",
+    "line": 13,
+    "type": "off-by-one",
+    "description": "Loop bound uses <= len() — final iteration reads one past the end and panics"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/kepler_go.go",
+    "line": 21,
+    "type": "unreachable-code",
+    "description": "Statement after return at the same level never executes"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/kepler_go.go",
+    "line": 16,
+    "type": "nan-compare",
+    "description": "NaN never equals anything including itself — this comparison is always false"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/privacy_go.go",
+    "line": 11,
+    "type": "object-in-log",
+    "description": "Labeled sensitive shape logged with a live identifier — headers, tokens, and bodies land in persistent logs"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/privacy_go.go",
+    "line": 14,
+    "type": "error-to-client",
+    "description": "Raw error value returned to the client — message and internals ship in the response"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/privacy_go.go",
+    "line": 16,
+    "type": "db-row-in-error",
+    "description": "Raw DB row/record embedded in an error message — table contents land in logs or propagate to callers"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/privacy_go.go",
+    "line": 20,
+    "type": "pii-in-log",
+    "description": "Probable PII (email / SSN / card number) written to a log sink — regulated data lands in persistent plaintext logs"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/resourceleak_go.go",
+    "line": 22,
+    "type": "ssrf",
+    "description": "[NEBULA] http.Get of user URL without host allowlist — ssrf (CWE-918)"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/resourceleak_go.go",
+    "line": 22,
+    "type": "ssrf",
+    "description": "[NEBULA] http.Get of user URL — cloud_ssrf_metadata (CWE-918)"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/resourceleak_go.go",
+    "line": 10,
+    "type": "timer-leak",
+    "description": "Ticker/timer is never Stopped — the runtime keeps it (and its channel) alive"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/resourceleak_go.go",
+    "line": 32,
+    "type": "timer-leak",
+    "description": "time.After inside a loop allocates a timer per iteration that outlives it — timers pile up"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-go/resourceleak_go.go",
+    "line": 22,
+    "type": "unclosed-handle",
+    "description": "Resource is acquired with no Close in the file — handles leak per call"
+  }
+]

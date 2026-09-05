@@ -1,0 +1,330 @@
+{
+ "groundTruth": {
+  "corpus": "benchmarks/correctness/realworld-go",
+  "entries": 42
+ },
+ "lineTolerance": 5,
+ "scores": [
+  {
+   "tool": "sonarqube",
+   "tp": 0,
+   "fp": 0,
+   "fn": 42,
+   "precision": null,
+   "recall": 0,
+   "f1": null,
+   "tpDetails": [],
+   "fpDetails": [],
+   "fnDetails": [
+    {
+     "id": "rw-go-28",
+     "file": "benchmarks/correctness/realworld-go/go_crypto.go",
+     "line": 12,
+     "type": "weak-hash",
+     "description": "Credential check hashed with MD5."
+    },
+    {
+     "id": "rw-go-29",
+     "file": "benchmarks/correctness/realworld-go/go_crypto.go",
+     "line": 17,
+     "type": "weak-hash",
+     "description": "File digest computed with SHA-1."
+    },
+    {
+     "id": "rw-go-30",
+     "file": "benchmarks/correctness/realworld-go/go_crypto.go",
+     "line": 24,
+     "type": "insecure-random",
+     "description": "Token drawn from math/rand."
+    },
+    {
+     "id": "rw-go-31",
+     "file": "benchmarks/correctness/realworld-go/go_crypto.go",
+     "line": 30,
+     "type": "insecure-random",
+     "description": "Dice roll from math/rand."
+    },
+    {
+     "id": "rw-go-32",
+     "file": "benchmarks/correctness/realworld-go/go_crypto.go",
+     "line": 34,
+     "type": "insecure-random",
+     "description": "Session sequence from math/rand."
+    },
+    {
+     "id": "rw-go-33",
+     "file": "benchmarks/correctness/realworld-go/go_crypto.go",
+     "line": 38,
+     "type": "insecure-random",
+     "description": "Order reference from math/rand."
+    },
+    {
+     "id": "rw-go-01",
+     "file": "benchmarks/correctness/realworld-go/go_exec.go",
+     "line": 14,
+     "type": "command-injection",
+     "description": "sh -c runs operator tooling string by concatenation."
+    },
+    {
+     "id": "rw-go-02",
+     "file": "benchmarks/correctness/realworld-go/go_exec.go",
+     "line": 21,
+     "type": "command-injection",
+     "description": "Binary itself comes from the environment (USER_TOOL)."
+    },
+    {
+     "id": "rw-go-03",
+     "file": "benchmarks/correctness/realworld-go/go_exec.go",
+     "line": 27,
+     "type": "command-injection",
+     "description": "Caller-chosen converter binary executed with document path."
+    },
+    {
+     "id": "rw-go-04",
+     "file": "benchmarks/correctness/realworld-go/go_exec.go",
+     "line": 33,
+     "type": "command-injection",
+     "description": "CommandContext sh -c restarts a service named by concatenation."
+    },
+    {
+     "id": "rw-go-05",
+     "file": "benchmarks/correctness/realworld-go/go_exec.go",
+     "line": 40,
+     "type": "command-injection",
+     "description": "Caller-chosen git binary clones a caller-chosen branch."
+    },
+    {
+     "id": "rw-go-12",
+     "file": "benchmarks/correctness/realworld-go/go_path.go",
+     "line": 13,
+     "type": "path-traversal",
+     "description": "Document served from a concatenated path."
+    },
+    {
+     "id": "rw-go-13",
+     "file": "benchmarks/correctness/realworld-go/go_path.go",
+     "line": 22,
+     "type": "path-traversal",
+     "description": "Upload created at a concatenated path."
+    },
+    {
+     "id": "rw-go-14",
+     "file": "benchmarks/correctness/realworld-go/go_path.go",
+     "line": 32,
+     "type": "path-traversal",
+     "description": "Config read from a concatenated path."
+    },
+    {
+     "id": "rw-go-15",
+     "file": "benchmarks/correctness/realworld-go/go_path.go",
+     "line": 36,
+     "type": "path-traversal",
+     "description": "Report written to a concatenated path."
+    },
+    {
+     "id": "rw-go-16",
+     "file": "benchmarks/correctness/realworld-go/go_path.go",
+     "line": 40,
+     "type": "path-traversal",
+     "description": "Tenant document opened via Join with a variable segment (Join does not stop ../)."
+    },
+    {
+     "id": "rw-go-17",
+     "file": "benchmarks/correctness/realworld-go/go_path.go",
+     "line": 44,
+     "type": "path-traversal",
+     "description": "Static-base Join with a variable filename still traverses on ../."
+    },
+    {
+     "id": "rw-go-24",
+     "file": "benchmarks/correctness/realworld-go/go_redirect_tls.go",
+     "line": 12,
+     "type": "open-redirect",
+     "description": "Login redirects to a request-supplied destination."
+    },
+    {
+     "id": "rw-go-25",
+     "file": "benchmarks/correctness/realworld-go/go_redirect_tls.go",
+     "line": 16,
+     "type": "open-redirect",
+     "description": "Legacy endpoint redirects to a caller-supplied destination."
+    },
+    {
+     "id": "rw-go-26",
+     "file": "benchmarks/correctness/realworld-go/go_redirect_tls.go",
+     "line": 20,
+     "type": "open-redirect",
+     "description": "Short link redirects to a query-supplied URL."
+    },
+    {
+     "id": "rw-go-27",
+     "file": "benchmarks/correctness/realworld-go/go_redirect_tls.go",
+     "line": 24,
+     "type": "tls-verify-disabled",
+     "description": "TLS client skips certificate verification."
+    },
+    {
+     "id": "rw-go-38",
+     "file": "benchmarks/correctness/realworld-go/go_secret.go",
+     "line": 8,
+     "type": "hardcoded-secret",
+     "description": "Database password committed in source."
+    },
+    {
+     "id": "rw-go-39",
+     "file": "benchmarks/correctness/realworld-go/go_secret.go",
+     "line": 11,
+     "type": "hardcoded-secret",
+     "description": "Billing provider key committed in source."
+    },
+    {
+     "id": "rw-go-40",
+     "file": "benchmarks/correctness/realworld-go/go_secret.go",
+     "line": 14,
+     "type": "hardcoded-secret",
+     "description": "Webhook signing secret committed in source."
+    },
+    {
+     "id": "rw-go-41",
+     "file": "benchmarks/correctness/realworld-go/go_secret.go",
+     "line": 17,
+     "type": "hardcoded-secret",
+     "description": "Metrics endpoint token committed in source."
+    },
+    {
+     "id": "rw-go-42",
+     "file": "benchmarks/correctness/realworld-go/go_secret.go",
+     "line": 20,
+     "type": "hardcoded-secret",
+     "description": "Legacy integration key committed in source."
+    },
+    {
+     "id": "rw-go-06",
+     "file": "benchmarks/correctness/realworld-go/go_sql.go",
+     "line": 14,
+     "type": "sql-injection",
+     "description": "Order lookup concatenates the request id into SQL."
+    },
+    {
+     "id": "rw-go-07",
+     "file": "benchmarks/correctness/realworld-go/go_sql.go",
+     "line": 23,
+     "type": "sql-injection",
+     "description": "User delete concatenates the account name into SQL."
+    },
+    {
+     "id": "rw-go-08",
+     "file": "benchmarks/correctness/realworld-go/go_sql.go",
+     "line": 28,
+     "type": "sql-injection",
+     "description": "Sprintf-built UPDATE over status and id."
+    },
+    {
+     "id": "rw-go-09",
+     "file": "benchmarks/correctness/realworld-go/go_sql.go",
+     "line": 34,
+     "type": "sql-injection",
+     "description": "Sprintf-built INSERT over actor and action."
+    },
+    {
+     "id": "rw-go-10",
+     "file": "benchmarks/correctness/realworld-go/go_sql.go",
+     "line": 39,
+     "type": "sql-injection",
+     "description": "QueryContext concatenates the search term into LIKE."
+    },
+    {
+     "id": "rw-go-11",
+     "file": "benchmarks/correctness/realworld-go/go_sql_sprintf.go",
+     "line": 12,
+     "type": "sql-injection",
+     "description": "Sprintf-built email lookup (legacy twin shape)."
+    },
+    {
+     "id": "rw-go-18",
+     "file": "benchmarks/correctness/realworld-go/go_ssrf.go",
+     "line": 14,
+     "type": "ssrf",
+     "description": "Avatar fetched from a caller-supplied URL."
+    },
+    {
+     "id": "rw-go-20",
+     "file": "benchmarks/correctness/realworld-go/go_ssrf.go",
+     "line": 23,
+     "type": "ssrf",
+     "description": "Client GET to a caller-supplied URL."
+    },
+    {
+     "id": "rw-go-19",
+     "file": "benchmarks/correctness/realworld-go/go_ssrf.go",
+     "line": 32,
+     "type": "ssrf",
+     "description": "Webhook posted to a caller-supplied URL."
+    },
+    {
+     "id": "rw-go-21",
+     "file": "benchmarks/correctness/realworld-go/go_ssrf.go",
+     "line": 37,
+     "type": "ssrf",
+     "description": "TCP dial to a caller-supplied address."
+    },
+    {
+     "id": "rw-go-22",
+     "file": "benchmarks/correctness/realworld-go/go_ssrf.go",
+     "line": 45,
+     "type": "ssrf",
+     "description": "GET request built for a caller-supplied URL."
+    },
+    {
+     "id": "rw-go-23",
+     "file": "benchmarks/correctness/realworld-go/go_ssrf.go",
+     "line": 54,
+     "type": "ssrf",
+     "description": "POST request built for a caller-supplied URL."
+    },
+    {
+     "id": "rw-go-34",
+     "file": "benchmarks/correctness/realworld-go/go_template.go",
+     "line": 11,
+     "type": "template-injection",
+     "description": "Greeting template concatenates the name into the template string."
+    },
+    {
+     "id": "rw-go-35",
+     "file": "benchmarks/correctness/realworld-go/go_template.go",
+     "line": 19,
+     "type": "template-injection",
+     "description": "Profile template parsed from a variable."
+    },
+    {
+     "id": "rw-go-36",
+     "file": "benchmarks/correctness/realworld-go/go_template_html.go",
+     "line": 11,
+     "type": "template-injection",
+     "description": "Admin template parsed from a variable (html/template)."
+    },
+    {
+     "id": "rw-go-37",
+     "file": "benchmarks/correctness/realworld-go/go_template_html.go",
+     "line": 19,
+     "type": "template-injection",
+     "description": "Layout parsed from a variable under template.Must."
+    }
+   ],
+   "toolVersion": "26.8.0.126808",
+   "provenance": {
+    "raw": "benchmarks/correctness/sonar-go-raw.sarif",
+    "mapped": "benchmarks/correctness/sonar-go-mapped.sarif",
+    "mapper": "benchmarks/correctness/map-sonar.js",
+    "note": "zero raw findings; no mapping rows added. Relabeled from codeql-quality scorer row; sealed scores-go.json untouched."
+   }
+  }
+ ],
+ "misruns": [
+  {
+   "input": "codeql-quality",
+   "path": "benchmarks/correctness/sonar-go-mapped.sarif",
+   "error": "mis-run suspected: zero findings parsed"
+  }
+ ]
+}

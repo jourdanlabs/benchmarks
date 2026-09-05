@@ -1,0 +1,47 @@
+[
+  {
+    "key": "7062310c-0d23-452e-a8db-e958177c85ff",
+    "rule": "go:S1763",
+    "severity": "MAJOR",
+    "component": "waveb-cgo:kepler_go.go",
+    "project": "waveb-cgo",
+    "line": 20,
+    "hash": "e70c4df10ef0983b9c8c31bd06b2a2c3",
+    "textRange": {
+      "startLine": 20,
+      "endLine": 20,
+      "startOffset": 1,
+      "endOffset": 7
+    },
+    "flows": [],
+    "status": "OPEN",
+    "message": "Refactor this piece of code to not have any dead code after this \"return\".",
+    "effort": "5min",
+    "debt": "5min",
+    "author": "",
+    "tags": [
+      "cwe",
+      "unused"
+    ],
+    "creationDate": "2026-09-04T11:12:50+0000",
+    "updateDate": "2026-09-04T11:12:50+0000",
+    "type": "BUG",
+    "scope": "MAIN",
+    "quickFixAvailable": false,
+    "messageFormattings": [],
+    "codeVariants": [],
+    "cleanCodeAttribute": "LOGICAL",
+    "cleanCodeAttributeCategory": "INTENTIONAL",
+    "impacts": [
+      {
+        "softwareQuality": "RELIABILITY",
+        "severity": "MEDIUM"
+      }
+    ],
+    "issueStatus": "OPEN",
+    "prioritizedRule": false,
+    "fromSonarQubeUpdate": false,
+    "internalTags": [],
+    "linkedTicketStatus": "NOT_LINKED"
+  }
+]

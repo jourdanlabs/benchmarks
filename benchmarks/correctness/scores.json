@@ -1,0 +1,492 @@
+{
+  "groundTruth": {
+    "corpus": "benchmarks/correctness/corpus",
+    "entries": 68
+  },
+  "lineTolerance": 5,
+  "scores": [
+    {
+      "tool": "vantage",
+      "tp": 68,
+      "fp": 10,
+      "fn": 0,
+      "precision": 0.8717948717948718,
+      "recall": 1,
+      "f1": 0.9315068493150686,
+      "tpDetails": [
+        {
+          "file": "benchmarks/correctness/corpus/clockassumption_js.js",
+          "line": 3,
+          "type": "wall-clock-branch",
+          "gt": "clockassumption-01"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/clockassumption_js.js",
+          "line": 7,
+          "type": "wall-clock-branch",
+          "gt": "clockassumption-03"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/clockassumption_js.js",
+          "line": 7,
+          "type": "hardcoded-date",
+          "gt": "clockassumption-02"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/clockassumption_js.js",
+          "line": 10,
+          "type": "timer-correctness",
+          "gt": "clockassumption-04"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/clockassumption_py.py",
+          "line": 2,
+          "type": "tz-naive-datetime",
+          "gt": "clockassumption-05"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/clockassumption_py.py",
+          "line": 3,
+          "type": "hardcoded-date",
+          "gt": "clockassumption-06"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/clockassumption_py.py",
+          "line": 5,
+          "type": "timer-correctness",
+          "gt": "clockassumption-07"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/concurrency_js.js",
+          "line": 2,
+          "type": "check-then-act",
+          "gt": "concurrency-01"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/concurrency_js.js",
+          "line": 3,
+          "type": "shared-mutation",
+          "gt": "concurrency-02"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/concurrency_js.js",
+          "line": 6,
+          "type": "missing-await",
+          "gt": "concurrency-03"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/concurrency_js.js",
+          "line": 9,
+          "type": "shared-mutation",
+          "gt": "concurrency-04"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/concurrency_py.py",
+          "line": 2,
+          "type": "check-then-act",
+          "gt": "concurrency-05"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/concurrency_py.py",
+          "line": 3,
+          "type": "shared-mutation",
+          "gt": "concurrency-06"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/concurrency_py.py",
+          "line": 5,
+          "type": "missing-await",
+          "gt": "concurrency-07"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/concurrency_py.py",
+          "line": 7,
+          "type": "shared-mutation",
+          "gt": "concurrency-08"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/contractdrift_js.js",
+          "line": 2,
+          "type": "predicate-side-effect",
+          "gt": "contractdrift-01"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/contractdrift_js.js",
+          "line": 7,
+          "type": "contract-throw",
+          "gt": "contractdrift-02"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/contractdrift_js.js",
+          "line": 12,
+          "type": "contract-write",
+          "gt": "contractdrift-03"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/contractdrift_js.js",
+          "line": 17,
+          "type": "contract-returns",
+          "gt": "contractdrift-04"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/contractdrift_js.js",
+          "line": 21,
+          "type": "validator-truthy",
+          "gt": "contractdrift-05"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/contractdrift_py.py",
+          "line": 2,
+          "type": "predicate-side-effect",
+          "gt": "contractdrift-06"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/contractdrift_py.py",
+          "line": 5,
+          "type": "contract-throw",
+          "gt": "contractdrift-07"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/contractdrift_py.py",
+          "line": 12,
+          "type": "validator-truthy",
+          "gt": "contractdrift-08"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/correctness.test.js",
+          "line": 1,
+          "type": "mocked-unit-under-test",
+          "gt": "testintegrity-01"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/correctness.test.js",
+          "line": 6,
+          "type": "assertion-free-test",
+          "gt": "testintegrity-02"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/correctness.test.js",
+          "line": 9,
+          "type": "snapshot-only-test",
+          "gt": "testintegrity-03"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/correctness.test.js",
+          "line": 17,
+          "type": "swallowed-error-in-test",
+          "gt": "testintegrity-04"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/cost_js.js",
+          "line": 3,
+          "type": "paid-call-in-loop",
+          "gt": "cost-01"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/cost_js.js",
+          "line": 6,
+          "type": "unpaginated-list",
+          "gt": "cost-02"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/cost_js.js",
+          "line": 8,
+          "type": "uncapped-retry",
+          "gt": "cost-03"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/cost_js.js",
+          "line": 9,
+          "type": "paid-call-in-loop",
+          "gt": "cost-04"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/cost_js.js",
+          "line": 14,
+          "type": "unguarded-recursion",
+          "gt": "cost-05"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/cost_py.py",
+          "line": 3,
+          "type": "paid-call-in-loop",
+          "gt": "cost-06"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/cost_py.py",
+          "line": 5,
+          "type": "unpaginated-list",
+          "gt": "cost-07"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/cost_py.py",
+          "line": 8,
+          "type": "uncapped-retry",
+          "gt": "cost-08"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/cost_py.py",
+          "line": 9,
+          "type": "paid-call-in-loop",
+          "gt": "cost-09"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/cost_py.py",
+          "line": 13,
+          "type": "unguarded-recursion",
+          "gt": "cost-10"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/kepler_js.js",
+          "line": 4,
+          "type": "swallowed-error",
+          "gt": "kepler-01"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/kepler_js.js",
+          "line": 6,
+          "type": "off-by-one",
+          "gt": "kepler-02"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/kepler_js.js",
+          "line": 9,
+          "type": "loose-equality",
+          "gt": "kepler-03"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/kepler_js.js",
+          "line": 12,
+          "type": "parseint-radix",
+          "gt": "kepler-04"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/kepler_js.js",
+          "line": 17,
+          "type": "unreachable-code",
+          "gt": "kepler-05"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/kepler_js.js",
+          "line": 19,
+          "type": "dead-async",
+          "gt": "kepler-06"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/kepler_js.js",
+          "line": 22,
+          "type": "nan-compare",
+          "gt": "kepler-07"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/kepler_js.js",
+          "line": 25,
+          "type": "typeof-typo",
+          "gt": "kepler-08"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/kepler_py.py",
+          "line": 2,
+          "type": "mutable-default",
+          "gt": "kepler-09"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/kepler_py.py",
+          "line": 7,
+          "type": "swallowed-error",
+          "gt": "kepler-11"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/kepler_py.py",
+          "line": 7,
+          "type": "bare-except",
+          "gt": "kepler-10"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/kepler_py.py",
+          "line": 9,
+          "type": "is-compare",
+          "gt": "kepler-12"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/kepler_py.py",
+          "line": 15,
+          "type": "return-in-finally",
+          "gt": "kepler-13"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/privacy_js.js",
+          "line": 3,
+          "type": "object-in-log",
+          "gt": "privacy-01"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/privacy_js.js",
+          "line": 6,
+          "type": "error-to-client",
+          "gt": "privacy-02"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/privacy_js.js",
+          "line": 8,
+          "type": "db-row-in-error",
+          "gt": "privacy-03"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/privacy_js.js",
+          "line": 9,
+          "type": "pii-in-log",
+          "gt": "privacy-04"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/privacy_py.py",
+          "line": 2,
+          "type": "object-in-log",
+          "gt": "privacy-05"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/privacy_py.py",
+          "line": 3,
+          "type": "error-to-client",
+          "gt": "privacy-06"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/privacy_py.py",
+          "line": 4,
+          "type": "db-row-in-error",
+          "gt": "privacy-07"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/privacy_py.py",
+          "line": 5,
+          "type": "pii-in-log",
+          "gt": "privacy-08"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/resourceleak_js.js",
+          "line": 2,
+          "type": "timer-leak",
+          "gt": "resourceleak-01"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/resourceleak_js.js",
+          "line": 5,
+          "type": "timer-leak",
+          "gt": "resourceleak-02"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/resourceleak_js.js",
+          "line": 8,
+          "type": "listener-leak",
+          "gt": "resourceleak-03"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/resourceleak_js.js",
+          "line": 10,
+          "type": "unclosed-handle",
+          "gt": "resourceleak-04"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/resourceleak_py.py",
+          "line": 3,
+          "type": "open-leak",
+          "gt": "resourceleak-05"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/test_correctness.py",
+          "line": 4,
+          "type": "assertion-free-test",
+          "gt": "testintegrity-05"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/test_correctness.py",
+          "line": 9,
+          "type": "mocked-unit-under-test",
+          "gt": "testintegrity-06"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/test_correctness.py",
+          "line": 18,
+          "type": "swallowed-error-in-test",
+          "gt": "testintegrity-07"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/test_correctness.py",
+          "line": 23,
+          "type": "assertion-free-test",
+          "gt": "testintegrity-08"
+        },
+        {
+          "file": "benchmarks/correctness/corpus/test_correctness.py",
+          "line": 23,
+          "type": "snapshot-only-test",
+          "gt": "testintegrity-09"
+        }
+      ],
+      "fpDetails": [
+        {
+          "file": "benchmarks/correctness/corpus/concurrency_js.js",
+          "line": 5,
+          "type": "dead-async",
+          "description": ""
+        },
+        {
+          "file": "benchmarks/correctness/corpus/contractdrift_js.js",
+          "line": 13,
+          "type": "shared-mutation",
+          "description": ""
+        },
+        {
+          "file": "benchmarks/correctness/corpus/contractdrift_js.js",
+          "line": 14,
+          "type": "unguarded-recursion",
+          "description": ""
+        },
+        {
+          "file": "benchmarks/correctness/corpus/correctness.test.js",
+          "line": 17,
+          "type": "swallowed-error",
+          "description": ""
+        },
+        {
+          "file": "benchmarks/correctness/corpus/cost_js.js",
+          "line": 10,
+          "type": "shared-mutation",
+          "description": ""
+        },
+        {
+          "file": "benchmarks/correctness/corpus/cost_py.py",
+          "line": 10,
+          "type": "shared-mutation",
+          "description": ""
+        },
+        {
+          "file": "benchmarks/correctness/corpus/privacy_js.js",
+          "line": 9,
+          "type": "unreachable-code",
+          "description": ""
+        },
+        {
+          "file": "benchmarks/correctness/corpus/resourceleak_js.js",
+          "line": 11,
+          "type": "unpaginated-list",
+          "description": ""
+        },
+        {
+          "file": "benchmarks/correctness/corpus/resourceleak_py.py",
+          "line": 4,
+          "type": "unguarded-recursion",
+          "description": ""
+        },
+        {
+          "file": "benchmarks/correctness/corpus/test_correctness.py",
+          "line": 18,
+          "type": "swallowed-error",
+          "description": ""
+        }
+      ],
+      "fnDetails": []
+    }
+  ],
+  "misruns": []
+}

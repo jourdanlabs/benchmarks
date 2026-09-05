@@ -1,0 +1,290 @@
+[
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_cmdi.ts",
+    "line": 8,
+    "type": "command-injection",
+    "description": "[NEBULA] Tainted value from Express URL query-string fields reaches child_process.exec \u2014 child_process.exec \u2014 spawns a shell and runs the command string"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_cmdi.ts",
+    "line": 12,
+    "type": "command-injection",
+    "description": "[NEBULA] Tainted value from Express URL query-string fields reaches child_process.exec \u2014 child_process.exec \u2014 spawns a shell and runs the command string"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_cmdi.ts",
+    "line": 16,
+    "type": "command-injection",
+    "description": "[NEBULA] Tainted value from Express URL query-string fields reaches child_process.exec \u2014 child_process.exec \u2014 spawns a shell and runs the command string"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_cmdi.ts",
+    "line": 20,
+    "type": "command-injection",
+    "description": "[NEBULA] Tainted value from Express URL query-string fields reaches child_process.exec \u2014 child_process.exec \u2014 spawns a shell and runs the command string"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_path.ts",
+    "line": 9,
+    "type": "ssrf",
+    "description": "[NEBULA] Tainted value from Express URL query-string fields reaches fs.readFileSync \u2014 fs.readfilesync with user-controlled path \u2014 path traversal"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_path.ts",
+    "line": 13,
+    "type": "ssrf",
+    "description": "[NEBULA] Tainted value from Express URL query-string fields reaches fs.readFileSync \u2014 fs.readfilesync with user-controlled path \u2014 path traversal"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_path.ts",
+    "line": 17,
+    "type": "ssrf",
+    "description": "[NEBULA] Tainted value from Express URL query-string fields reaches fs.writeFileSync \u2014 fs.writefilesync with user-controlled path/content"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_path.ts",
+    "line": 21,
+    "type": "ssrf",
+    "description": "[NEBULA] Tainted value from Express URL query-string fields reaches fs.readdirSync \u2014 fs.readdirsync with user-controlled path"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_pp.ts",
+    "line": 8,
+    "type": "prototype-pollution",
+    "description": "[NEBULA] Tainted object merged via _.merge \u2014 prototype pollution risk"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_pp.ts",
+    "line": 12,
+    "type": "prototype-pollution",
+    "description": "[NEBULA] Tainted object merged via _.defaultsDeep \u2014 prototype pollution risk"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_pp.ts",
+    "line": 16,
+    "type": "prototype-pollution",
+    "description": "[NEBULA] Tainted object merged via Object.assign \u2014 prototype pollution risk"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_pp.ts",
+    "line": 20,
+    "type": "prototype-pollution",
+    "description": "[NEBULA] Computed-key assignment with parameter-derived key 'key' and no full __proto__/constructor/prototype guard \u2014 prototype pollution"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_pp.ts",
+    "line": 24,
+    "type": "prototype-pollution",
+    "description": "[NEBULA] Computed-key assignment with parameter-derived key 'name' and no full __proto__/constructor/prototype guard \u2014 prototype pollution"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_random.ts",
+    "line": 7,
+    "type": "insecure-random",
+    "description": "[NEBULA] Math.random() used for security-sensitive token/id \u2014 weak PRNG / weakrand"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_random.ts",
+    "line": 12,
+    "type": "insecure-random",
+    "description": "[NEBULA] Math.random() used for security-sensitive token/id \u2014 weak PRNG / weakrand"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_random.ts",
+    "line": 17,
+    "type": "insecure-random",
+    "description": "[NEBULA] Math.random() used for security-sensitive token/id \u2014 weak PRNG / weakrand"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_redirect.ts",
+    "line": 7,
+    "type": "open-redirect",
+    "description": "[NEBULA] Tainted value from Express URL query-string fields reaches express.res.redirect \u2014 express res.redirect with user-controlled url \u2014 open-redirect vector"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_redirect.ts",
+    "line": 11,
+    "type": "open-redirect",
+    "description": "[NEBULA] Tainted value from Express URL query-string fields reaches express.res.redirect \u2014 express res.redirect with user-controlled url \u2014 open-redirect vector"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_redirect.ts",
+    "line": 15,
+    "type": "open-redirect",
+    "description": "[NEBULA] Tainted value from Express req.body reaches express.res.redirect \u2014 express res.redirect with user-controlled url \u2014 open-redirect vector"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_redos.ts",
+    "line": 7,
+    "type": "redos",
+    "description": "new RegExp() with non-literal argument \u2014 potential ReDoS if input is user-controlled"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_redos.ts",
+    "line": 11,
+    "type": "redos",
+    "description": "new RegExp() with non-literal argument \u2014 potential ReDoS if input is user-controlled"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_redos.ts",
+    "line": 15,
+    "type": "redos",
+    "description": "Regex with nested quantifiers \u2014 evil-pattern ReDoS on crafted input"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_redos.ts",
+    "line": 19,
+    "type": "redos",
+    "description": "Regex with nested quantifiers \u2014 evil-pattern ReDoS on crafted input"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_secret.ts",
+    "line": 6,
+    "type": "hardcoded-secret",
+    "description": "Hardcoded secret/key/token value \u2014 sensitive credential in source"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_secret.ts",
+    "line": 12,
+    "type": "hardcoded-secret",
+    "description": "AWS access key ID detected (AKIA prefix) \u2014 credential exposure"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_secret.ts",
+    "line": 18,
+    "type": "hardcoded-secret",
+    "description": "Hardcoded secret/key/token value \u2014 sensitive credential in source"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_secret.ts",
+    "line": 24,
+    "type": "hardcoded-secret",
+    "description": "PEM private key hardcoded in source \u2014 key material exposed in version control"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_sqli.ts",
+    "line": 9,
+    "type": "sql-injection",
+    "description": "[NEBULA] Tainted value from Express URL query-string fields reaches db.query \u2014 db.query \u2014 raw sql (shared fixture / app db wrapper)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_sqli.ts",
+    "line": 14,
+    "type": "sql-injection",
+    "description": "[NEBULA] Tainted value from Express URL query-string fields reaches db.query \u2014 db.query \u2014 raw sql (shared fixture / app db wrapper)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_sqli.ts",
+    "line": 19,
+    "type": "sql-injection",
+    "description": "[NEBULA] Tainted value from Express URL query-string fields reaches db.execute \u2014 db.execute \u2014 raw sql or untrusted bind params (data integrity)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_sqli.ts",
+    "line": 24,
+    "type": "sql-injection",
+    "description": "[NEBULA] Tainted value from Express URL query-string fields reaches db.execute \u2014 db.execute \u2014 raw sql or untrusted bind params (data integrity)"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_ssrf.ts",
+    "line": 10,
+    "type": "ssrf",
+    "description": "[NEBULA] Tainted value from Express URL query-string fields reaches fetch \u2014 fetch(url) with user-controlled url"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_ssrf.ts",
+    "line": 14,
+    "type": "ssrf",
+    "description": "[NEBULA] Tainted value from Express URL query-string fields reaches http.get \u2014 http.get with user-controlled url \u2014 ssrf vector"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_ssrf.ts",
+    "line": 18,
+    "type": "ssrf",
+    "description": "[NEBULA] Tainted value from Express URL query-string fields reaches axios.get \u2014 axios.get(url) with user-controlled url"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_ssrf.ts",
+    "line": 22,
+    "type": "ssrf",
+    "description": "[NEBULA] Tainted value from Express URL query-string fields reaches https.get \u2014 https.get with user-controlled url"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_ssrf.ts",
+    "line": 26,
+    "type": "ssrf",
+    "description": "[NEBULA] Tainted value from Express URL query-string fields reaches https.request \u2014 https.request with user-controlled url"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_template.ts",
+    "line": 8,
+    "type": "template-injection",
+    "description": "[NEBULA] Tainted value from Express req.body reaches nunjucks.renderString \u2014 nunjucks renderstring"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_template.ts",
+    "line": 12,
+    "type": "template-injection",
+    "description": "[NEBULA] Tainted value from Express req.body reaches nunjucks.renderString \u2014 nunjucks renderstring"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_template.ts",
+    "line": 16,
+    "type": "template-injection",
+    "description": "[NEBULA] Tainted value from Express URL query-string fields reaches nunjucks.renderString \u2014 nunjucks renderstring"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_tls.ts",
+    "line": 8,
+    "type": "tls-verify-disabled",
+    "description": "[NEBULA] TLS certificate verification disabled (rejectUnauthorized: false) \u2014 man-in-the-middle risk"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_tls.ts",
+    "line": 12,
+    "type": "tls-verify-disabled",
+    "description": "[NEBULA] TLS certificate verification disabled (rejectUnauthorized: false) \u2014 man-in-the-middle risk"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_weakhash.ts",
+    "line": 8,
+    "type": "injection",
+    "description": "[NEBULA] Tainted value hashed with weak algorithm md5 via crypto.createHash \u2014 weak hash"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_weakhash.ts",
+    "line": 12,
+    "type": "injection",
+    "description": "[NEBULA] Tainted value hashed with weak algorithm sha1 via crypto.createHash \u2014 weak hash"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_weakhash.ts",
+    "line": 16,
+    "type": "injection",
+    "description": "[NEBULA] Tainted value hashed with weak algorithm md5 via crypto.createHash \u2014 weak hash"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_xss.ts",
+    "line": 8,
+    "type": "xss",
+    "description": "Non-literal value assigned to innerHTML \u2014 DOM XSS sink"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_xss.ts",
+    "line": 13,
+    "type": "xss",
+    "description": "Non-literal value assigned to innerHTML \u2014 DOM XSS sink"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_xss.ts",
+    "line": 18,
+    "type": "xss",
+    "description": "Non-literal value assigned to outerHTML \u2014 DOM XSS sink"
+  },
+  {
+    "file": "benchmarks/correctness/realworld-ts/ts_xss.ts",
+    "line": 23,
+    "type": "xss",
+    "description": "Non-literal value assigned to innerHTML \u2014 DOM XSS sink"
+  }
+]

@@ -1,0 +1,15 @@
+Initializing database at /tmp/waveB-cgo-db.
+Running build command: [/tmp/waveB-cgo-build.sh]
+Running command in /private/tmp/waveB-cgo-mod: [/tmp/waveB-cgo-build.sh]
+Finalizing database at /tmp/waveB-cgo-db.
+Running pre-finalize script /Users/sokpyeon/tools/codeql/go/tools/pre-finalize.sh in /private/tmp/waveB-cgo-mod.
+Running command in /private/tmp/waveB-cgo-mod: [/Users/sokpyeon/tools/codeql/go/tools/pre-finalize.sh]
+[2026-09-04 12:34:08] [build-stderr] Scanning for files in /private/tmp/waveB-cgo-mod...
+Pre-finalize script /Users/sokpyeon/tools/codeql/go/tools/pre-finalize.sh completed in 505 ms.
+Running TRAP import for CodeQL database at /tmp/waveB-cgo-db...
+Importing TRAP files
+Merging relations
+Finished writing database (relations: 429.89 KiB; string pool: 2.41 MiB).
+TRAP import complete (1s).
+Finished zipping source archive (4.44 KiB).
+Successfully created database at /tmp/waveB-cgo-db.

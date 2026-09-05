@@ -1,0 +1,224 @@
+[
+  {
+    "file": "benchmarks/correctness/correctness-java/ClockCorr.java",
+    "line": 7,
+    "type": "wall-clock-branch",
+    "description": "Business logic reads the live wall clock with no injectable clock — behavior shifts with time, not input"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-java/ClockCorr.java",
+    "line": 13,
+    "type": "wall-clock-branch",
+    "description": "Business logic reads the live wall clock with no injectable clock — behavior shifts with time, not input"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-java/ClockCorr.java",
+    "line": 13,
+    "type": "hardcoded-date",
+    "description": "Hardcoded date literal drives behavior — the branch silently rots past that date"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-java/ClockCorr.java",
+    "line": 17,
+    "type": "timer-correctness",
+    "description": "Sleep used as a readiness signal — passes on fast machines, flakes on slow ones"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-java/ConcurrencyCorr.java",
+    "line": 10,
+    "type": "check-then-act",
+    "description": "Guard-then-mutate on 'cache' is not atomic — interleaved executions can both pass the check and both act"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-java/ConcurrencyCorr.java",
+    "line": 11,
+    "type": "shared-mutation",
+    "description": "Unsynchronized mutation of shared 'cache' — concurrent executions can interleave and lose updates"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-java/ConcurrencyCorr.java",
+    "line": 17,
+    "type": "shared-mutation",
+    "description": "Unsynchronized mutation of shared 'total' — concurrent executions can interleave and lose updates"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-java/ContractDriftCorr.java",
+    "line": 9,
+    "type": "predicate-side-effect",
+    "description": "Predicate mutates state or performs I/O — callers expecting a pure yes/no get hidden writes"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-java/ContractDriftCorr.java",
+    "line": 15,
+    "type": "contract-throw",
+    "description": "Doc-comment promises the function never throws/panics, but the body throws"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-java/ContractDriftCorr.java",
+    "line": 23,
+    "type": "contract-write",
+    "description": "Doc-comment promises read-only/pure, but the body writes state"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-java/ContractDriftCorr.java",
+    "line": 37,
+    "type": "contract-returns",
+    "description": "@returns documents a value the body never returns — callers receive the zero value"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-java/ContractDriftCorr.java",
+    "line": 31,
+    "type": "validator-truthy",
+    "description": "Boolean-named validator returns a non-boolean truthy value — strict checks fail on success"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-java/CorrectnessTest.java",
+    "line": 24,
+    "type": "swallowed-error",
+    "description": "Empty catch block swallows the error — the failure never reaches any caller"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-java/CorrectnessTest.java",
+    "line": 14,
+    "type": "snapshot-only-test",
+    "description": "Test asserts only a snapshot/golden — it locks in current output without proving any requirement"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-java/CorrectnessTest.java",
+    "line": 10,
+    "type": "assertion-free-test",
+    "description": "Test case contains no assertion — it passes whether the unit works or not"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-java/CorrectnessTest.java",
+    "line": 5,
+    "type": "mocked-unit-under-test",
+    "description": "Test asserts a locally-defined stub ('sum') while package functions go uncalled — it exercises the mock, not the unit"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-java/CorrectnessTest.java",
+    "line": 24,
+    "type": "swallowed-error-in-test",
+    "description": "Empty catch inside a test swallows the failure — the test passes while the unit throws"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-java/CorrectnessTest.java",
+    "line": 26,
+    "type": "tautological-assert",
+    "description": "Vacuous assertion that always passes — the test certifies nothing"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-java/CostCorr.java",
+    "line": 13,
+    "type": "ssrf",
+    "description": "[NEBULA] HttpRequest without host allowlist — untrusted cdn (CWE-830)"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-java/CostCorr.java",
+    "line": 29,
+    "type": "ssrf",
+    "description": "[NEBULA] HttpRequest without host allowlist — untrusted cdn (CWE-830)"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-java/CostCorr.java",
+    "line": 13,
+    "type": "paid-call-in-loop",
+    "description": "Paid-API-shaped call inside a loop with no batching — cost scales with iteration count"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-java/CostCorr.java",
+    "line": 29,
+    "type": "paid-call-in-loop",
+    "description": "Paid-API-shaped call inside a loop with no batching — cost scales with iteration count"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-java/CostCorr.java",
+    "line": 21,
+    "type": "unpaginated-list",
+    "description": "List-all/describe-all call with no pagination token nearby — one call can return (and bill) the whole table"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-java/CostCorr.java",
+    "line": 28,
+    "type": "uncapped-retry",
+    "description": "Unbounded retry loop with no cap or backoff — a failing dependency bills forever at full speed"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-java/CostCorr.java",
+    "line": 37,
+    "type": "unguarded-recursion",
+    "description": "Recursive call to 'walk' with no depth guard or base case in view — deep input bills (or stack-overflows) without a ceiling"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-java/KeplerCorr.java",
+    "line": 10,
+    "type": "swallowed-error",
+    "description": "Empty catch block swallows the error — the failure never reaches any caller"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-java/KeplerCorr.java",
+    "line": 12,
+    "type": "off-by-one",
+    "description": "Loop bound uses <= .length — final iteration reads one past the end and throws"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-java/KeplerCorr.java",
+    "line": 20,
+    "type": "unreachable-code",
+    "description": "Statement after return at the same level never executes"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-java/KeplerCorr.java",
+    "line": 15,
+    "type": "nan-compare",
+    "description": "NaN never equals anything including itself — this comparison is always false"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-java/PrivacyCorr.java",
+    "line": 13,
+    "type": "xss",
+    "description": "[NEBULA] PrintWriter.print of concatenated HTML without encoding — xss (CWE-79)"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-java/PrivacyCorr.java",
+    "line": 9,
+    "type": "object-in-log",
+    "description": "Whole request/user/context object passed to a log sink — headers, tokens, and bodies land in persistent logs"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-java/PrivacyCorr.java",
+    "line": 13,
+    "type": "error-to-client",
+    "description": "Raw error value returned to the client — message and internals ship in the response"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-java/PrivacyCorr.java",
+    "line": 15,
+    "type": "db-row-in-error",
+    "description": "Raw DB row/record embedded in an error message — table contents land in logs or propagate to callers"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-java/PrivacyCorr.java",
+    "line": 19,
+    "type": "pii-in-log",
+    "description": "Probable PII (email / SSN / card number) written to a log sink — regulated data lands in persistent plaintext logs"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-java/ResourceLeakCorr.java",
+    "line": 13,
+    "type": "timer-leak",
+    "description": "Scheduled pool/timer is never shut down or cancelled — its threads outlive the owner"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-java/ResourceLeakCorr.java",
+    "line": 25,
+    "type": "listener-leak",
+    "description": "Listener is added but never removed — the source pins the callback and its closure"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-java/ResourceLeakCorr.java",
+    "line": 20,
+    "type": "unclosed-handle",
+    "description": "Resource is opened with no close or try-with-resources in the file — handles leak per call"
+  }
+]

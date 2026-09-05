@@ -1,0 +1,337 @@
+{
+ "version": "correctness-go-ground-truth/v1",
+ "note": "Wave B leg 2 GT-first corpus (2026-09-04): corpus and GT designed together from the bug-class spec \u2014 canonical textbook instances transliterated to Go-idiomatic stdlib-only shapes (package correctness). No engine, scanner, or analyzer ran on this corpus before freeze; the corpus is NOT iterated against tool output afterward. Residual circularity (planted shapes match family-engine shapes) is flagged; Pan rules on interpretation.",
+ "corpus_dir": "benchmarks/correctness/correctness-go/",
+ "vulnerabilities": [
+  {
+   "id": "go-corr-01",
+   "engine": "kepler",
+   "file": "benchmarks/correctness/correctness-go/kepler_go.go",
+   "line": 11,
+   "type": "swallowed-error",
+   "severity": "MED",
+   "description": "Empty if-err block discards the save error.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "go-corr-02",
+   "engine": "kepler",
+   "file": "benchmarks/correctness/correctness-go/kepler_go.go",
+   "line": 13,
+   "type": "off-by-one",
+   "severity": "MED",
+   "description": "Loop runs one past the slice end.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "go-corr-03",
+   "engine": "kepler",
+   "file": "benchmarks/correctness/correctness-go/kepler_go.go",
+   "line": 16,
+   "type": "nan-compare",
+   "severity": "MED",
+   "description": "== against NaN is always false.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "go-corr-04",
+   "engine": "kepler",
+   "file": "benchmarks/correctness/correctness-go/kepler_go.go",
+   "line": 21,
+   "type": "unreachable-code",
+   "severity": "MED",
+   "description": "Statement after return never executes.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "go-corr-05",
+   "engine": "concurrency",
+   "file": "benchmarks/correctness/correctness-go/concurrency_go.go",
+   "line": 8,
+   "type": "check-then-act",
+   "severity": "MED",
+   "description": "Map presence check and set are not atomic.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "go-corr-06",
+   "engine": "concurrency",
+   "file": "benchmarks/correctness/correctness-go/concurrency_go.go",
+   "line": 9,
+   "type": "shared-mutation",
+   "severity": "MED",
+   "description": "Unlocked write to shared map.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "go-corr-07",
+   "engine": "concurrency",
+   "file": "benchmarks/correctness/correctness-go/concurrency_go.go",
+   "line": 15,
+   "type": "shared-mutation",
+   "severity": "MED",
+   "description": "Unlocked read-modify-write on shared total.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "go-corr-08",
+   "engine": "privacy",
+   "file": "benchmarks/correctness/correctness-go/privacy_go.go",
+   "line": 11,
+   "type": "object-in-log",
+   "severity": "MED",
+   "description": "Whole request object passed to a log sink.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "go-corr-09",
+   "engine": "privacy",
+   "file": "benchmarks/correctness/correctness-go/privacy_go.go",
+   "line": 14,
+   "type": "error-to-client",
+   "severity": "MED",
+   "description": "Raw error object returned to the client.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "go-corr-10",
+   "engine": "privacy",
+   "file": "benchmarks/correctness/correctness-go/privacy_go.go",
+   "line": 16,
+   "type": "db-row-in-error",
+   "severity": "MED",
+   "description": "Raw DB rows embedded in an error message.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "go-corr-11",
+   "engine": "privacy",
+   "file": "benchmarks/correctness/correctness-go/privacy_go.go",
+   "line": 20,
+   "type": "pii-in-log",
+   "severity": "MED",
+   "description": "Email literal written to a log sink.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "go-corr-12",
+   "engine": "cost",
+   "file": "benchmarks/correctness/correctness-go/cost_go.go",
+   "line": 8,
+   "type": "paid-call-in-loop",
+   "severity": "MED",
+   "description": "Billable GET issued per loop iteration.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "go-corr-13",
+   "engine": "cost",
+   "file": "benchmarks/correctness/correctness-go/cost_go.go",
+   "line": 17,
+   "type": "unpaginated-list",
+   "severity": "MED",
+   "description": "List call with no pagination token.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "go-corr-14",
+   "engine": "cost",
+   "file": "benchmarks/correctness/correctness-go/cost_go.go",
+   "line": 24,
+   "type": "uncapped-retry",
+   "severity": "MED",
+   "description": "Unbounded retry loop with no attempt cap.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "go-corr-15",
+   "engine": "cost",
+   "file": "benchmarks/correctness/correctness-go/cost_go.go",
+   "line": 25,
+   "type": "paid-call-in-loop",
+   "severity": "MED",
+   "description": "Billable GET issued per retry iteration.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "go-corr-16",
+   "engine": "cost",
+   "file": "benchmarks/correctness/correctness-go/cost_go.go",
+   "line": 35,
+   "type": "unguarded-recursion",
+   "severity": "MED",
+   "description": "Recursive walk with no depth guard.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "go-corr-17",
+   "engine": "contractdrift",
+   "file": "benchmarks/correctness/correctness-go/contractdrift_go.go",
+   "line": 10,
+   "type": "predicate-side-effect",
+   "severity": "MED",
+   "description": "IsReady predicate mutates state.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "go-corr-18",
+   "engine": "contractdrift",
+   "file": "benchmarks/correctness/correctness-go/contractdrift_go.go",
+   "line": 17,
+   "type": "contract-throw",
+   "severity": "MED",
+   "description": "Parse documented never-panics contains a panic.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "go-corr-19",
+   "engine": "contractdrift",
+   "file": "benchmarks/correctness/correctness-go/contractdrift_go.go",
+   "line": 24,
+   "type": "contract-write",
+   "severity": "MED",
+   "description": "Get documented read-only performs a write.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "go-corr-20",
+   "engine": "contractdrift",
+   "file": "benchmarks/correctness/correctness-go/contractdrift_go.go",
+   "line": 31,
+   "type": "validator-truthy",
+   "severity": "MED",
+   "description": "IsValid returns 1 instead of a boolean.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "go-corr-21",
+   "engine": "contractdrift",
+   "file": "benchmarks/correctness/correctness-go/contractdrift_go.go",
+   "line": 37,
+   "type": "contract-returns",
+   "severity": "MED",
+   "description": "Done documented to report has no value-returning path.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "go-corr-22",
+   "engine": "resourceleak",
+   "file": "benchmarks/correctness/correctness-go/resourceleak_go.go",
+   "line": 10,
+   "type": "timer-leak",
+   "severity": "MED",
+   "description": "Ticker handle is never Stopped.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "go-corr-23",
+   "engine": "resourceleak",
+   "file": "benchmarks/correctness/correctness-go/resourceleak_go.go",
+   "line": 22,
+   "type": "unclosed-handle",
+   "severity": "MED",
+   "description": "Response body never closed.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "go-corr-24",
+   "engine": "resourceleak",
+   "file": "benchmarks/correctness/correctness-go/resourceleak_go.go",
+   "line": 32,
+   "type": "timer-leak",
+   "severity": "MED",
+   "description": "time.After allocated per loop iteration.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "go-corr-25",
+   "engine": "clockassumption",
+   "file": "benchmarks/correctness/correctness-go/clockassumption_go.go",
+   "line": 7,
+   "type": "wall-clock-branch",
+   "severity": "MED",
+   "description": "Access branch driven directly by wall clock.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "go-corr-26",
+   "engine": "clockassumption",
+   "file": "benchmarks/correctness/correctness-go/clockassumption_go.go",
+   "line": 13,
+   "type": "hardcoded-date",
+   "severity": "MED",
+   "description": "Hardcoded date literal drives behavior.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "go-corr-27",
+   "engine": "clockassumption",
+   "file": "benchmarks/correctness/correctness-go/clockassumption_go.go",
+   "line": 13,
+   "type": "wall-clock-branch",
+   "severity": "MED",
+   "description": "Promo branch driven directly by wall clock.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "go-corr-28",
+   "engine": "clockassumption",
+   "file": "benchmarks/correctness/correctness-go/clockassumption_go.go",
+   "line": 17,
+   "type": "timer-correctness",
+   "severity": "MED",
+   "description": "Sleep used as a readiness signal.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "go-corr-29",
+   "engine": "testintegrity",
+   "file": "benchmarks/correctness/correctness-go/correctness_go_test.go",
+   "line": 8,
+   "type": "mocked-unit-under-test",
+   "severity": "MED",
+   "description": "Test exercises a local stub, not add.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "go-corr-30",
+   "engine": "testintegrity",
+   "file": "benchmarks/correctness/correctness-go/correctness_go_test.go",
+   "line": 15,
+   "type": "assertion-free-test",
+   "severity": "MED",
+   "description": "Test block contains no assertion.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "go-corr-31",
+   "engine": "testintegrity",
+   "file": "benchmarks/correctness/correctness-go/correctness_go_test.go",
+   "line": 19,
+   "type": "snapshot-only-test",
+   "severity": "MED",
+   "description": "Test only golden-compares, logging mismatch instead of failing.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "go-corr-32",
+   "engine": "testintegrity",
+   "file": "benchmarks/correctness/correctness-go/correctness_go_test.go",
+   "line": 27,
+   "type": "swallowed-error-in-test",
+   "severity": "MED",
+   "description": "Test swallows risky() errors via an empty block.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  },
+  {
+   "id": "go-corr-33",
+   "engine": "testintegrity",
+   "file": "benchmarks/correctness/correctness-go/correctness_go_test.go",
+   "line": 29,
+   "type": "tautological-assert",
+   "severity": "MED",
+   "description": "if-true branch can never fail the test.",
+   "audited": "authored+code-read 2026-09-04, no tool output consulted"
+  }
+ ]
+}

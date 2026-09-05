@@ -1,0 +1,257 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "SonarQube Community",
+          "semanticVersion": "26.8.0.126808",
+          "informationUri": "https://www.sonarsource.com/products/sonarqube/community-edition/",
+          "rules": [
+            {
+              "id": "javascript:S2189",
+              "name": "Loops should not be infinite",
+              "shortDescription": {
+                "text": "Loops should not be infinite"
+              },
+              "properties": {
+                "tags": [
+                  "security"
+                ],
+                "security-severity": "CRITICAL"
+              }
+            },
+            {
+              "id": "javascript:S1763",
+              "name": "All code should be reachable",
+              "shortDescription": {
+                "text": "All code should be reachable"
+              },
+              "properties": {
+                "tags": [
+                  "security"
+                ],
+                "security-severity": "HIGH"
+              }
+            },
+            {
+              "id": "javascript:S2688",
+              "name": "\"NaN\" should not be used in comparisons",
+              "shortDescription": {
+                "text": "\"NaN\" should not be used in comparisons"
+              },
+              "properties": {
+                "tags": [
+                  "security"
+                ],
+                "security-severity": "HIGH"
+              }
+            },
+            {
+              "id": "javascript:S4125",
+              "name": "\"typeof\" expressions should only be compared to valid values",
+              "shortDescription": {
+                "text": "\"typeof\" expressions should only be compared to valid values"
+              },
+              "properties": {
+                "tags": [
+                  "security"
+                ],
+                "security-severity": "CRITICAL"
+              }
+            },
+            {
+              "id": "python:S2711",
+              "name": "\"yield\" and \"return\" should not be used outside functions",
+              "shortDescription": {
+                "text": "\"yield\" and \"return\" should not be used outside functions"
+              },
+              "properties": {
+                "tags": [
+                  "security"
+                ],
+                "security-severity": "CRITICAL"
+              }
+            },
+            {
+              "id": "python:S1143",
+              "name": "Break, continue and return statements should not occur in \"finally\" blocks",
+              "shortDescription": {
+                "text": "Break, continue and return statements should not occur in \"finally\" blocks"
+              },
+              "properties": {
+                "tags": [
+                  "security"
+                ],
+                "security-severity": "CRITICAL"
+              }
+            }
+          ]
+        }
+      },
+      "results": [
+        {
+          "ruleId": "uncapped-retry",
+          "level": "error",
+          "message": {
+            "text": "Correct this loop's end condition to not be invariant."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/correctness/corpus/cost_js.js"
+                },
+                "region": {
+                  "startLine": 8
+                }
+              }
+            }
+          ],
+          "properties": {}
+        },
+        {
+          "ruleId": "unreachable-code",
+          "level": "error",
+          "message": {
+            "text": "Unreachable code."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/correctness/corpus/kepler_js.js"
+                },
+                "region": {
+                  "startLine": 17
+                }
+              }
+            }
+          ],
+          "properties": {}
+        },
+        {
+          "ruleId": "nan-compare",
+          "level": "error",
+          "message": {
+            "text": "Use the isNaN function to compare with NaN."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/correctness/corpus/kepler_js.js"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ],
+          "properties": {}
+        },
+        {
+          "ruleId": "typeof-typo",
+          "level": "error",
+          "message": {
+            "text": "Invalid typeof comparison value."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/correctness/corpus/kepler_js.js"
+                },
+                "region": {
+                  "startLine": 25
+                }
+              }
+            }
+          ],
+          "properties": {}
+        },
+        {
+          "ruleId": "python:S2711",
+          "level": "error",
+          "message": {
+            "text": "Remove this use of \"return\"."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/correctness/corpus/kepler_py.py"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ],
+          "properties": {}
+        },
+        {
+          "ruleId": "return-in-finally",
+          "level": "error",
+          "message": {
+            "text": "Remove this \"return\" statement from this \"finally\" block."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/correctness/corpus/kepler_py.py"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ],
+          "properties": {}
+        },
+        {
+          "ruleId": "unreachable-code",
+          "level": "error",
+          "message": {
+            "text": "Unreachable code."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/correctness/corpus/privacy_js.js"
+                },
+                "region": {
+                  "startLine": 9
+                }
+              }
+            }
+          ],
+          "properties": {}
+        },
+        {
+          "ruleId": "python:S2711",
+          "level": "error",
+          "message": {
+            "text": "Remove this use of \"return\"."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/correctness/corpus/privacy_py.py"
+                },
+                "region": {
+                  "startLine": 3
+                }
+              }
+            }
+          ],
+          "properties": {}
+        }
+      ]
+    }
+  ]
+}

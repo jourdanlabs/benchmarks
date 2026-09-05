@@ -1,0 +1,778 @@
+{
+ "groundTruth": {
+  "corpus": "benchmarks/correctness/correctness-go",
+  "entries": 33
+ },
+ "lineTolerance": 5,
+ "scores": [
+  {
+   "tool": "vantage",
+   "tp": 33,
+   "fp": 8,
+   "fn": 0,
+   "precision": 0.8048780487804879,
+   "recall": 1,
+   "f1": 0.8918918918918919,
+   "tpDetails": [
+    {
+     "file": "benchmarks/correctness/correctness-go/clockassumption_go.go",
+     "line": 7,
+     "type": "wall-clock-branch",
+     "gt": "go-corr-25"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-go/clockassumption_go.go",
+     "line": 13,
+     "type": "wall-clock-branch",
+     "gt": "go-corr-27"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-go/clockassumption_go.go",
+     "line": 13,
+     "type": "hardcoded-date",
+     "gt": "go-corr-26"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-go/clockassumption_go.go",
+     "line": 17,
+     "type": "timer-correctness",
+     "gt": "go-corr-28"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-go/concurrency_go.go",
+     "line": 8,
+     "type": "check-then-act",
+     "gt": "go-corr-05"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-go/concurrency_go.go",
+     "line": 9,
+     "type": "shared-mutation",
+     "gt": "go-corr-06"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-go/concurrency_go.go",
+     "line": 15,
+     "type": "shared-mutation",
+     "gt": "go-corr-07"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-go/contractdrift_go.go",
+     "line": 9,
+     "type": "predicate-side-effect",
+     "gt": "go-corr-17"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-go/contractdrift_go.go",
+     "line": 15,
+     "type": "contract-throw",
+     "gt": "go-corr-18"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-go/contractdrift_go.go",
+     "line": 23,
+     "type": "contract-write",
+     "gt": "go-corr-19"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-go/contractdrift_go.go",
+     "line": 37,
+     "type": "contract-returns",
+     "gt": "go-corr-21"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-go/contractdrift_go.go",
+     "line": 31,
+     "type": "validator-truthy",
+     "gt": "go-corr-20"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-go/correctness_go_test.go",
+     "line": 19,
+     "type": "snapshot-only-test",
+     "gt": "go-corr-31"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-go/correctness_go_test.go",
+     "line": 15,
+     "type": "assertion-free-test",
+     "gt": "go-corr-30"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-go/correctness_go_test.go",
+     "line": 8,
+     "type": "mocked-unit-under-test",
+     "gt": "go-corr-29"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-go/correctness_go_test.go",
+     "line": 27,
+     "type": "swallowed-error-in-test",
+     "gt": "go-corr-32"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-go/correctness_go_test.go",
+     "line": 29,
+     "type": "tautological-assert",
+     "gt": "go-corr-33"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-go/cost_go.go",
+     "line": 8,
+     "type": "paid-call-in-loop",
+     "gt": "go-corr-12"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-go/cost_go.go",
+     "line": 25,
+     "type": "paid-call-in-loop",
+     "gt": "go-corr-15"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-go/cost_go.go",
+     "line": 17,
+     "type": "unpaginated-list",
+     "gt": "go-corr-13"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-go/cost_go.go",
+     "line": 24,
+     "type": "uncapped-retry",
+     "gt": "go-corr-14"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-go/cost_go.go",
+     "line": 35,
+     "type": "unguarded-recursion",
+     "gt": "go-corr-16"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-go/kepler_go.go",
+     "line": 11,
+     "type": "swallowed-error",
+     "gt": "go-corr-01"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-go/kepler_go.go",
+     "line": 13,
+     "type": "off-by-one",
+     "gt": "go-corr-02"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-go/kepler_go.go",
+     "line": 21,
+     "type": "unreachable-code",
+     "gt": "go-corr-04"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-go/kepler_go.go",
+     "line": 16,
+     "type": "nan-compare",
+     "gt": "go-corr-03"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-go/privacy_go.go",
+     "line": 11,
+     "type": "object-in-log",
+     "gt": "go-corr-08"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-go/privacy_go.go",
+     "line": 14,
+     "type": "error-to-client",
+     "gt": "go-corr-09"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-go/privacy_go.go",
+     "line": 16,
+     "type": "db-row-in-error",
+     "gt": "go-corr-10"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-go/privacy_go.go",
+     "line": 20,
+     "type": "pii-in-log",
+     "gt": "go-corr-11"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-go/resourceleak_go.go",
+     "line": 10,
+     "type": "timer-leak",
+     "gt": "go-corr-22"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-go/resourceleak_go.go",
+     "line": 32,
+     "type": "timer-leak",
+     "gt": "go-corr-24"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-go/resourceleak_go.go",
+     "line": 22,
+     "type": "unclosed-handle",
+     "gt": "go-corr-23"
+    }
+   ],
+   "fpDetails": [
+    {
+     "file": "benchmarks/correctness/correctness-go/correctness_go_test.go",
+     "line": 27,
+     "type": "swallowed-error",
+     "description": "Empty if-err-nil block swallows the error \u2014 the failure never reaches any caller"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-go/correctness_go_test.go",
+     "line": 26,
+     "type": "assertion-free-test",
+     "description": "Test case contains no assertion \u2014 it passes whether the unit works or not"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-go/cost_go.go",
+     "line": 25,
+     "type": "ssrf",
+     "description": "[NEBULA] http.Get of user URL without host allowlist \u2014 ssrf (CWE-918)"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-go/cost_go.go",
+     "line": 25,
+     "type": "ssrf",
+     "description": "[NEBULA] http.Get of user URL \u2014 cloud_ssrf_metadata (CWE-918)"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-go/cost_go.go",
+     "line": 8,
+     "type": "unclosed-handle",
+     "description": "Resource is acquired with no Close in the file \u2014 handles leak per call"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-go/cost_go.go",
+     "line": 25,
+     "type": "unclosed-handle",
+     "description": "Resource is acquired with no Close in the file \u2014 handles leak per call"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-go/resourceleak_go.go",
+     "line": 22,
+     "type": "ssrf",
+     "description": "[NEBULA] http.Get of user URL without host allowlist \u2014 ssrf (CWE-918)"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-go/resourceleak_go.go",
+     "line": 22,
+     "type": "ssrf",
+     "description": "[NEBULA] http.Get of user URL \u2014 cloud_ssrf_metadata (CWE-918)"
+    }
+   ],
+   "fnDetails": [],
+   "provenance": {
+    "findings": "benchmarks/correctness/vantage-correctness-go-waveC.json",
+    "dual_run": "byte-identical c2/c3",
+    "engines": "Wave C Go detectors (8 family engines extended, cost precision fixes)"
+   }
+  },
+  {
+   "tool": "sonarqube",
+   "tp": 1,
+   "fp": 0,
+   "fn": 32,
+   "precision": 1,
+   "recall": 0.030303030303030304,
+   "f1": 0.05882352941176471,
+   "tpDetails": [
+    {
+     "file": "benchmarks/correctness/correctness-go/kepler_go.go",
+     "line": 20,
+     "type": "unreachable-code",
+     "gt": "go-corr-04"
+    }
+   ],
+   "fpDetails": [],
+   "fnDetails": [
+    {
+     "id": "go-corr-01",
+     "file": "benchmarks/correctness/correctness-go/kepler_go.go",
+     "line": 11,
+     "type": "swallowed-error",
+     "description": "Empty if-err block discards the save error."
+    },
+    {
+     "id": "go-corr-02",
+     "file": "benchmarks/correctness/correctness-go/kepler_go.go",
+     "line": 13,
+     "type": "off-by-one",
+     "description": "Loop runs one past the slice end."
+    },
+    {
+     "id": "go-corr-03",
+     "file": "benchmarks/correctness/correctness-go/kepler_go.go",
+     "line": 16,
+     "type": "nan-compare",
+     "description": "== against NaN is always false."
+    },
+    {
+     "id": "go-corr-05",
+     "file": "benchmarks/correctness/correctness-go/concurrency_go.go",
+     "line": 8,
+     "type": "check-then-act",
+     "description": "Map presence check and set are not atomic."
+    },
+    {
+     "id": "go-corr-06",
+     "file": "benchmarks/correctness/correctness-go/concurrency_go.go",
+     "line": 9,
+     "type": "shared-mutation",
+     "description": "Unlocked write to shared map."
+    },
+    {
+     "id": "go-corr-07",
+     "file": "benchmarks/correctness/correctness-go/concurrency_go.go",
+     "line": 15,
+     "type": "shared-mutation",
+     "description": "Unlocked read-modify-write on shared total."
+    },
+    {
+     "id": "go-corr-08",
+     "file": "benchmarks/correctness/correctness-go/privacy_go.go",
+     "line": 11,
+     "type": "object-in-log",
+     "description": "Whole request object passed to a log sink."
+    },
+    {
+     "id": "go-corr-09",
+     "file": "benchmarks/correctness/correctness-go/privacy_go.go",
+     "line": 14,
+     "type": "error-to-client",
+     "description": "Raw error object returned to the client."
+    },
+    {
+     "id": "go-corr-10",
+     "file": "benchmarks/correctness/correctness-go/privacy_go.go",
+     "line": 16,
+     "type": "db-row-in-error",
+     "description": "Raw DB rows embedded in an error message."
+    },
+    {
+     "id": "go-corr-11",
+     "file": "benchmarks/correctness/correctness-go/privacy_go.go",
+     "line": 20,
+     "type": "pii-in-log",
+     "description": "Email literal written to a log sink."
+    },
+    {
+     "id": "go-corr-12",
+     "file": "benchmarks/correctness/correctness-go/cost_go.go",
+     "line": 8,
+     "type": "paid-call-in-loop",
+     "description": "Billable GET issued per loop iteration."
+    },
+    {
+     "id": "go-corr-13",
+     "file": "benchmarks/correctness/correctness-go/cost_go.go",
+     "line": 17,
+     "type": "unpaginated-list",
+     "description": "List call with no pagination token."
+    },
+    {
+     "id": "go-corr-14",
+     "file": "benchmarks/correctness/correctness-go/cost_go.go",
+     "line": 24,
+     "type": "uncapped-retry",
+     "description": "Unbounded retry loop with no attempt cap."
+    },
+    {
+     "id": "go-corr-15",
+     "file": "benchmarks/correctness/correctness-go/cost_go.go",
+     "line": 25,
+     "type": "paid-call-in-loop",
+     "description": "Billable GET issued per retry iteration."
+    },
+    {
+     "id": "go-corr-16",
+     "file": "benchmarks/correctness/correctness-go/cost_go.go",
+     "line": 35,
+     "type": "unguarded-recursion",
+     "description": "Recursive walk with no depth guard."
+    },
+    {
+     "id": "go-corr-17",
+     "file": "benchmarks/correctness/correctness-go/contractdrift_go.go",
+     "line": 10,
+     "type": "predicate-side-effect",
+     "description": "IsReady predicate mutates state."
+    },
+    {
+     "id": "go-corr-18",
+     "file": "benchmarks/correctness/correctness-go/contractdrift_go.go",
+     "line": 17,
+     "type": "contract-throw",
+     "description": "Parse documented never-panics contains a panic."
+    },
+    {
+     "id": "go-corr-19",
+     "file": "benchmarks/correctness/correctness-go/contractdrift_go.go",
+     "line": 24,
+     "type": "contract-write",
+     "description": "Get documented read-only performs a write."
+    },
+    {
+     "id": "go-corr-20",
+     "file": "benchmarks/correctness/correctness-go/contractdrift_go.go",
+     "line": 31,
+     "type": "validator-truthy",
+     "description": "IsValid returns 1 instead of a boolean."
+    },
+    {
+     "id": "go-corr-21",
+     "file": "benchmarks/correctness/correctness-go/contractdrift_go.go",
+     "line": 37,
+     "type": "contract-returns",
+     "description": "Done documented to report has no value-returning path."
+    },
+    {
+     "id": "go-corr-22",
+     "file": "benchmarks/correctness/correctness-go/resourceleak_go.go",
+     "line": 10,
+     "type": "timer-leak",
+     "description": "Ticker handle is never Stopped."
+    },
+    {
+     "id": "go-corr-23",
+     "file": "benchmarks/correctness/correctness-go/resourceleak_go.go",
+     "line": 22,
+     "type": "unclosed-handle",
+     "description": "Response body never closed."
+    },
+    {
+     "id": "go-corr-24",
+     "file": "benchmarks/correctness/correctness-go/resourceleak_go.go",
+     "line": 32,
+     "type": "timer-leak",
+     "description": "time.After allocated per loop iteration."
+    },
+    {
+     "id": "go-corr-25",
+     "file": "benchmarks/correctness/correctness-go/clockassumption_go.go",
+     "line": 7,
+     "type": "wall-clock-branch",
+     "description": "Access branch driven directly by wall clock."
+    },
+    {
+     "id": "go-corr-26",
+     "file": "benchmarks/correctness/correctness-go/clockassumption_go.go",
+     "line": 13,
+     "type": "hardcoded-date",
+     "description": "Hardcoded date literal drives behavior."
+    },
+    {
+     "id": "go-corr-27",
+     "file": "benchmarks/correctness/correctness-go/clockassumption_go.go",
+     "line": 13,
+     "type": "wall-clock-branch",
+     "description": "Promo branch driven directly by wall clock."
+    },
+    {
+     "id": "go-corr-28",
+     "file": "benchmarks/correctness/correctness-go/clockassumption_go.go",
+     "line": 17,
+     "type": "timer-correctness",
+     "description": "Sleep used as a readiness signal."
+    },
+    {
+     "id": "go-corr-29",
+     "file": "benchmarks/correctness/correctness-go/correctness_go_test.go",
+     "line": 8,
+     "type": "mocked-unit-under-test",
+     "description": "Test exercises a local stub, not add."
+    },
+    {
+     "id": "go-corr-30",
+     "file": "benchmarks/correctness/correctness-go/correctness_go_test.go",
+     "line": 15,
+     "type": "assertion-free-test",
+     "description": "Test block contains no assertion."
+    },
+    {
+     "id": "go-corr-31",
+     "file": "benchmarks/correctness/correctness-go/correctness_go_test.go",
+     "line": 19,
+     "type": "snapshot-only-test",
+     "description": "Test only golden-compares, logging mismatch instead of failing."
+    },
+    {
+     "id": "go-corr-32",
+     "file": "benchmarks/correctness/correctness-go/correctness_go_test.go",
+     "line": 27,
+     "type": "swallowed-error-in-test",
+     "description": "Test swallows risky() errors via an empty block."
+    },
+    {
+     "id": "go-corr-33",
+     "file": "benchmarks/correctness/correctness-go/correctness_go_test.go",
+     "line": 29,
+     "type": "tautological-assert",
+     "description": "if-true branch can never fail the test."
+    }
+   ],
+   "toolVersion": "26.8.0.126808",
+   "provenance": {
+    "raw": "benchmarks/correctness/sonar-correctness-go-raw.sarif",
+    "mapped": "benchmarks/correctness/sonar-correctness-go-mapped.sarif",
+    "mapper": "benchmarks/correctness/map-sonar-correctness.js",
+    "scored_set": "BUG only (pre-committed for Wave B)",
+    "carried": "unchanged from scores-correctness-go.json (Sonar unaffected by engine wave)"
+   }
+  },
+  {
+   "tool": "codeql-quality",
+   "tp": 2,
+   "fp": 0,
+   "fn": 31,
+   "precision": 1,
+   "recall": 0.06060606060606061,
+   "f1": 0.1142857142857143,
+   "tpDetails": [
+    {
+     "file": "benchmarks/correctness/correctness-go/kepler_go.go",
+     "line": 21,
+     "type": "unreachable-code",
+     "gt": "go-corr-04"
+    },
+    {
+     "file": "benchmarks/correctness/correctness-go/kepler_go.go",
+     "line": 13,
+     "type": "off-by-one",
+     "gt": "go-corr-02"
+    }
+   ],
+   "fpDetails": [],
+   "fnDetails": [
+    {
+     "id": "go-corr-01",
+     "file": "benchmarks/correctness/correctness-go/kepler_go.go",
+     "line": 11,
+     "type": "swallowed-error",
+     "description": "Empty if-err block discards the save error."
+    },
+    {
+     "id": "go-corr-03",
+     "file": "benchmarks/correctness/correctness-go/kepler_go.go",
+     "line": 16,
+     "type": "nan-compare",
+     "description": "== against NaN is always false."
+    },
+    {
+     "id": "go-corr-05",
+     "file": "benchmarks/correctness/correctness-go/concurrency_go.go",
+     "line": 8,
+     "type": "check-then-act",
+     "description": "Map presence check and set are not atomic."
+    },
+    {
+     "id": "go-corr-06",
+     "file": "benchmarks/correctness/correctness-go/concurrency_go.go",
+     "line": 9,
+     "type": "shared-mutation",
+     "description": "Unlocked write to shared map."
+    },
+    {
+     "id": "go-corr-07",
+     "file": "benchmarks/correctness/correctness-go/concurrency_go.go",
+     "line": 15,
+     "type": "shared-mutation",
+     "description": "Unlocked read-modify-write on shared total."
+    },
+    {
+     "id": "go-corr-08",
+     "file": "benchmarks/correctness/correctness-go/privacy_go.go",
+     "line": 11,
+     "type": "object-in-log",
+     "description": "Whole request object passed to a log sink."
+    },
+    {
+     "id": "go-corr-09",
+     "file": "benchmarks/correctness/correctness-go/privacy_go.go",
+     "line": 14,
+     "type": "error-to-client",
+     "description": "Raw error object returned to the client."
+    },
+    {
+     "id": "go-corr-10",
+     "file": "benchmarks/correctness/correctness-go/privacy_go.go",
+     "line": 16,
+     "type": "db-row-in-error",
+     "description": "Raw DB rows embedded in an error message."
+    },
+    {
+     "id": "go-corr-11",
+     "file": "benchmarks/correctness/correctness-go/privacy_go.go",
+     "line": 20,
+     "type": "pii-in-log",
+     "description": "Email literal written to a log sink."
+    },
+    {
+     "id": "go-corr-12",
+     "file": "benchmarks/correctness/correctness-go/cost_go.go",
+     "line": 8,
+     "type": "paid-call-in-loop",
+     "description": "Billable GET issued per loop iteration."
+    },
+    {
+     "id": "go-corr-13",
+     "file": "benchmarks/correctness/correctness-go/cost_go.go",
+     "line": 17,
+     "type": "unpaginated-list",
+     "description": "List call with no pagination token."
+    },
+    {
+     "id": "go-corr-14",
+     "file": "benchmarks/correctness/correctness-go/cost_go.go",
+     "line": 24,
+     "type": "uncapped-retry",
+     "description": "Unbounded retry loop with no attempt cap."
+    },
+    {
+     "id": "go-corr-15",
+     "file": "benchmarks/correctness/correctness-go/cost_go.go",
+     "line": 25,
+     "type": "paid-call-in-loop",
+     "description": "Billable GET issued per retry iteration."
+    },
+    {
+     "id": "go-corr-16",
+     "file": "benchmarks/correctness/correctness-go/cost_go.go",
+     "line": 35,
+     "type": "unguarded-recursion",
+     "description": "Recursive walk with no depth guard."
+    },
+    {
+     "id": "go-corr-17",
+     "file": "benchmarks/correctness/correctness-go/contractdrift_go.go",
+     "line": 10,
+     "type": "predicate-side-effect",
+     "description": "IsReady predicate mutates state."
+    },
+    {
+     "id": "go-corr-18",
+     "file": "benchmarks/correctness/correctness-go/contractdrift_go.go",
+     "line": 17,
+     "type": "contract-throw",
+     "description": "Parse documented never-panics contains a panic."
+    },
+    {
+     "id": "go-corr-19",
+     "file": "benchmarks/correctness/correctness-go/contractdrift_go.go",
+     "line": 24,
+     "type": "contract-write",
+     "description": "Get documented read-only performs a write."
+    },
+    {
+     "id": "go-corr-20",
+     "file": "benchmarks/correctness/correctness-go/contractdrift_go.go",
+     "line": 31,
+     "type": "validator-truthy",
+     "description": "IsValid returns 1 instead of a boolean."
+    },
+    {
+     "id": "go-corr-21",
+     "file": "benchmarks/correctness/correctness-go/contractdrift_go.go",
+     "line": 37,
+     "type": "contract-returns",
+     "description": "Done documented to report has no value-returning path."
+    },
+    {
+     "id": "go-corr-22",
+     "file": "benchmarks/correctness/correctness-go/resourceleak_go.go",
+     "line": 10,
+     "type": "timer-leak",
+     "description": "Ticker handle is never Stopped."
+    },
+    {
+     "id": "go-corr-23",
+     "file": "benchmarks/correctness/correctness-go/resourceleak_go.go",
+     "line": 22,
+     "type": "unclosed-handle",
+     "description": "Response body never closed."
+    },
+    {
+     "id": "go-corr-24",
+     "file": "benchmarks/correctness/correctness-go/resourceleak_go.go",
+     "line": 32,
+     "type": "timer-leak",
+     "description": "time.After allocated per loop iteration."
+    },
+    {
+     "id": "go-corr-25",
+     "file": "benchmarks/correctness/correctness-go/clockassumption_go.go",
+     "line": 7,
+     "type": "wall-clock-branch",
+     "description": "Access branch driven directly by wall clock."
+    },
+    {
+     "id": "go-corr-26",
+     "file": "benchmarks/correctness/correctness-go/clockassumption_go.go",
+     "line": 13,
+     "type": "hardcoded-date",
+     "description": "Hardcoded date literal drives behavior."
+    },
+    {
+     "id": "go-corr-27",
+     "file": "benchmarks/correctness/correctness-go/clockassumption_go.go",
+     "line": 13,
+     "type": "wall-clock-branch",
+     "description": "Promo branch driven directly by wall clock."
+    },
+    {
+     "id": "go-corr-28",
+     "file": "benchmarks/correctness/correctness-go/clockassumption_go.go",
+     "line": 17,
+     "type": "timer-correctness",
+     "description": "Sleep used as a readiness signal."
+    },
+    {
+     "id": "go-corr-29",
+     "file": "benchmarks/correctness/correctness-go/correctness_go_test.go",
+     "line": 8,
+     "type": "mocked-unit-under-test",
+     "description": "Test exercises a local stub, not add."
+    },
+    {
+     "id": "go-corr-30",
+     "file": "benchmarks/correctness/correctness-go/correctness_go_test.go",
+     "line": 15,
+     "type": "assertion-free-test",
+     "description": "Test block contains no assertion."
+    },
+    {
+     "id": "go-corr-31",
+     "file": "benchmarks/correctness/correctness-go/correctness_go_test.go",
+     "line": 19,
+     "type": "snapshot-only-test",
+     "description": "Test only golden-compares, logging mismatch instead of failing."
+    },
+    {
+     "id": "go-corr-32",
+     "file": "benchmarks/correctness/correctness-go/correctness_go_test.go",
+     "line": 27,
+     "type": "swallowed-error-in-test",
+     "description": "Test swallows risky() errors via an empty block."
+    },
+    {
+     "id": "go-corr-33",
+     "file": "benchmarks/correctness/correctness-go/correctness_go_test.go",
+     "line": 29,
+     "type": "tautological-assert",
+     "description": "if-true branch can never fail the test."
+    }
+   ],
+   "toolVersion": "2.26.3 / go-queries 1.6.9",
+   "provenance": {
+    "raw": "benchmarks/correctness/codeql-correctness-go-raw.sarif",
+    "mapped": "benchmarks/correctness/codeql-correctness-go-mapped.sarif",
+    "mapper": "benchmarks/correctness/map-codeql-correctness.js",
+    "suite": "go-security-and-quality.qls",
+    "db_log": "benchmarks/correctness/codeql-correctness-go-db.log"
+   }
+  }
+ ],
+ "misruns": []
+}

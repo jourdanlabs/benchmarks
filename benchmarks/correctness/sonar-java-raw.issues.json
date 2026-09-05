@@ -1,0 +1,841 @@
+[
+  {
+    "key": "ce8ee682-f0b2-42f0-87ba-39d1fd6d13fe",
+    "rule": "java:S6418",
+    "severity": "BLOCKER",
+    "component": "wavea-java:AppSecrets.java",
+    "project": "wavea-java",
+    "line": 7,
+    "hash": "97f4faef6ae8a0d313f07fb4fe653d4e",
+    "textRange": {
+      "startLine": 7,
+      "endLine": 7,
+      "startOffset": 32,
+      "endOffset": 38
+    },
+    "flows": [],
+    "status": "OPEN",
+    "message": "'apiKey' detected in this expression, review this potentially hard-coded secret.",
+    "effort": "30min",
+    "debt": "30min",
+    "author": "",
+    "tags": [
+      "cwe",
+      "cert",
+      "secret",
+      "former-hotspot"
+    ],
+    "creationDate": "2026-09-04T09:38:08+0000",
+    "updateDate": "2026-09-04T09:38:08+0000",
+    "type": "VULNERABILITY",
+    "scope": "MAIN",
+    "quickFixAvailable": false,
+    "messageFormattings": [],
+    "codeVariants": [],
+    "cleanCodeAttribute": "TRUSTWORTHY",
+    "cleanCodeAttributeCategory": "RESPONSIBLE",
+    "impacts": [
+      {
+        "softwareQuality": "SECURITY",
+        "severity": "BLOCKER"
+      }
+    ],
+    "issueStatus": "OPEN",
+    "prioritizedRule": false,
+    "fromSonarQubeUpdate": false,
+    "internalTags": [],
+    "linkedTicketStatus": "NOT_LINKED"
+  },
+  {
+    "key": "33317af1-e794-4b13-bd1d-83241732437a",
+    "rule": "java:S6418",
+    "severity": "BLOCKER",
+    "component": "wavea-java:AppSecrets.java",
+    "project": "wavea-java",
+    "line": 10,
+    "hash": "97bdf5b6295e2f1f0f0b8045f37a1889",
+    "textRange": {
+      "startLine": 10,
+      "endLine": 10,
+      "startOffset": 32,
+      "endOffset": 45
+    },
+    "flows": [],
+    "status": "OPEN",
+    "message": "'Secret' detected in this expression, review this potentially hard-coded secret.",
+    "effort": "30min",
+    "debt": "30min",
+    "author": "",
+    "tags": [
+      "cwe",
+      "cert",
+      "secret",
+      "former-hotspot"
+    ],
+    "creationDate": "2026-09-04T09:38:08+0000",
+    "updateDate": "2026-09-04T09:38:08+0000",
+    "type": "VULNERABILITY",
+    "scope": "MAIN",
+    "quickFixAvailable": false,
+    "messageFormattings": [],
+    "codeVariants": [],
+    "cleanCodeAttribute": "TRUSTWORTHY",
+    "cleanCodeAttributeCategory": "RESPONSIBLE",
+    "impacts": [
+      {
+        "softwareQuality": "SECURITY",
+        "severity": "BLOCKER"
+      }
+    ],
+    "issueStatus": "OPEN",
+    "prioritizedRule": false,
+    "fromSonarQubeUpdate": false,
+    "internalTags": [],
+    "linkedTicketStatus": "NOT_LINKED"
+  },
+  {
+    "key": "30d48d0d-f9db-4eff-bcb0-edbd748ab7e7",
+    "rule": "java:S2077",
+    "severity": "MAJOR",
+    "component": "wavea-java:SqlConcat.java",
+    "project": "wavea-java",
+    "line": 9,
+    "hash": "a08b19b7b724a5bd07ee2aff116daecf",
+    "textRange": {
+      "startLine": 9,
+      "endLine": 9,
+      "startOffset": 33,
+      "endOffset": 79
+    },
+    "flows": [],
+    "status": "OPEN",
+    "message": "Make sure using a dynamically formatted SQL query is safe here.",
+    "effort": "20min",
+    "debt": "20min",
+    "author": "",
+    "tags": [
+      "cwe",
+      "spring",
+      "bad-practice",
+      "cert",
+      "hibernate",
+      "former-hotspot",
+      "sql"
+    ],
+    "creationDate": "2026-09-04T09:38:08+0000",
+    "updateDate": "2026-09-04T09:38:08+0000",
+    "type": "VULNERABILITY",
+    "scope": "MAIN",
+    "quickFixAvailable": false,
+    "messageFormattings": [],
+    "codeVariants": [],
+    "cleanCodeAttribute": "COMPLETE",
+    "cleanCodeAttributeCategory": "INTENTIONAL",
+    "impacts": [
+      {
+        "softwareQuality": "MAINTAINABILITY",
+        "severity": "LOW"
+      },
+      {
+        "softwareQuality": "SECURITY",
+        "severity": "MEDIUM"
+      }
+    ],
+    "issueStatus": "OPEN",
+    "prioritizedRule": false,
+    "fromSonarQubeUpdate": false,
+    "internalTags": [],
+    "linkedTicketStatus": "NOT_LINKED"
+  },
+  {
+    "key": "0550cdff-dddf-468c-801f-967b15648880",
+    "rule": "java:S2077",
+    "severity": "MAJOR",
+    "component": "wavea-java:SqlConcat.java",
+    "project": "wavea-java",
+    "line": 13,
+    "hash": "6ede9e231b38753499bcdb1b790e639f",
+    "textRange": {
+      "startLine": 13,
+      "endLine": 13,
+      "startOffset": 34,
+      "endOffset": 81
+    },
+    "flows": [],
+    "status": "OPEN",
+    "message": "Make sure using a dynamically formatted SQL query is safe here.",
+    "effort": "20min",
+    "debt": "20min",
+    "author": "",
+    "tags": [
+      "cwe",
+      "spring",
+      "bad-practice",
+      "cert",
+      "hibernate",
+      "former-hotspot",
+      "sql"
+    ],
+    "creationDate": "2026-09-04T09:38:08+0000",
+    "updateDate": "2026-09-04T09:38:08+0000",
+    "type": "VULNERABILITY",
+    "scope": "MAIN",
+    "quickFixAvailable": false,
+    "messageFormattings": [],
+    "codeVariants": [],
+    "cleanCodeAttribute": "COMPLETE",
+    "cleanCodeAttributeCategory": "INTENTIONAL",
+    "impacts": [
+      {
+        "softwareQuality": "MAINTAINABILITY",
+        "severity": "LOW"
+      },
+      {
+        "softwareQuality": "SECURITY",
+        "severity": "MEDIUM"
+      }
+    ],
+    "issueStatus": "OPEN",
+    "prioritizedRule": false,
+    "fromSonarQubeUpdate": false,
+    "internalTags": [],
+    "linkedTicketStatus": "NOT_LINKED"
+  },
+  {
+    "key": "36615f9c-d9c5-4402-b3a8-fdf808e67084",
+    "rule": "java:S2077",
+    "severity": "MAJOR",
+    "component": "wavea-java:SqlConcat.java",
+    "project": "wavea-java",
+    "line": 17,
+    "hash": "205fa237005178ebdaea06f0714b46fd",
+    "textRange": {
+      "startLine": 17,
+      "endLine": 17,
+      "startOffset": 34,
+      "endOffset": 96
+    },
+    "flows": [],
+    "status": "OPEN",
+    "message": "Make sure using a dynamically formatted SQL query is safe here.",
+    "effort": "20min",
+    "debt": "20min",
+    "author": "",
+    "tags": [
+      "cwe",
+      "spring",
+      "bad-practice",
+      "cert",
+      "hibernate",
+      "former-hotspot",
+      "sql"
+    ],
+    "creationDate": "2026-09-04T09:38:08+0000",
+    "updateDate": "2026-09-04T09:38:08+0000",
+    "type": "VULNERABILITY",
+    "scope": "MAIN",
+    "quickFixAvailable": false,
+    "messageFormattings": [],
+    "codeVariants": [],
+    "cleanCodeAttribute": "COMPLETE",
+    "cleanCodeAttributeCategory": "INTENTIONAL",
+    "impacts": [
+      {
+        "softwareQuality": "MAINTAINABILITY",
+        "severity": "LOW"
+      },
+      {
+        "softwareQuality": "SECURITY",
+        "severity": "MEDIUM"
+      }
+    ],
+    "issueStatus": "OPEN",
+    "prioritizedRule": false,
+    "fromSonarQubeUpdate": false,
+    "internalTags": [],
+    "linkedTicketStatus": "NOT_LINKED"
+  },
+  {
+    "key": "dcb8fb9f-8b50-4dab-8a03-2f189ec6cfd0",
+    "rule": "java:S2077",
+    "severity": "MAJOR",
+    "component": "wavea-java:SqlConcat.java",
+    "project": "wavea-java",
+    "line": 22,
+    "hash": "151f985b0fd3dce7671842f9c41f989c",
+    "textRange": {
+      "startLine": 22,
+      "endLine": 22,
+      "startOffset": 33,
+      "endOffset": 34
+    },
+    "flows": [
+      {
+        "locations": [
+          {
+            "component": "wavea-java:SqlConcat.java",
+            "textRange": {
+              "startLine": 21,
+              "endLine": 21,
+              "startOffset": 19,
+              "endOffset": 84
+            },
+            "msg": "SQL Query is dynamically formatted and assigned to 'q'",
+            "msgFormattings": []
+          }
+        ]
+      }
+    ],
+    "status": "OPEN",
+    "message": "Make sure using a dynamically formatted SQL query is safe here.",
+    "effort": "20min",
+    "debt": "20min",
+    "author": "",
+    "tags": [
+      "cwe",
+      "spring",
+      "bad-practice",
+      "cert",
+      "hibernate",
+      "former-hotspot",
+      "sql"
+    ],
+    "creationDate": "2026-09-04T09:38:08+0000",
+    "updateDate": "2026-09-04T09:38:08+0000",
+    "type": "VULNERABILITY",
+    "scope": "MAIN",
+    "quickFixAvailable": false,
+    "messageFormattings": [],
+    "codeVariants": [],
+    "cleanCodeAttribute": "COMPLETE",
+    "cleanCodeAttributeCategory": "INTENTIONAL",
+    "impacts": [
+      {
+        "softwareQuality": "MAINTAINABILITY",
+        "severity": "LOW"
+      },
+      {
+        "softwareQuality": "SECURITY",
+        "severity": "MEDIUM"
+      }
+    ],
+    "issueStatus": "OPEN",
+    "prioritizedRule": false,
+    "fromSonarQubeUpdate": false,
+    "internalTags": [],
+    "linkedTicketStatus": "NOT_LINKED"
+  },
+  {
+    "key": "048faf01-1362-4e72-869c-7cda46715b25",
+    "rule": "java:S2077",
+    "severity": "MAJOR",
+    "component": "wavea-java:SqlConcat.java",
+    "project": "wavea-java",
+    "line": 26,
+    "hash": "e1afab79023730fe186e6ab24cd2d07e",
+    "textRange": {
+      "startLine": 26,
+      "endLine": 26,
+      "startOffset": 33,
+      "endOffset": 87
+    },
+    "flows": [],
+    "status": "OPEN",
+    "message": "Make sure using a dynamically formatted SQL query is safe here.",
+    "effort": "20min",
+    "debt": "20min",
+    "author": "",
+    "tags": [
+      "cwe",
+      "spring",
+      "bad-practice",
+      "cert",
+      "hibernate",
+      "former-hotspot",
+      "sql"
+    ],
+    "creationDate": "2026-09-04T09:38:08+0000",
+    "updateDate": "2026-09-04T09:38:08+0000",
+    "type": "VULNERABILITY",
+    "scope": "MAIN",
+    "quickFixAvailable": false,
+    "messageFormattings": [],
+    "codeVariants": [],
+    "cleanCodeAttribute": "COMPLETE",
+    "cleanCodeAttributeCategory": "INTENTIONAL",
+    "impacts": [
+      {
+        "softwareQuality": "MAINTAINABILITY",
+        "severity": "LOW"
+      },
+      {
+        "softwareQuality": "SECURITY",
+        "severity": "MEDIUM"
+      }
+    ],
+    "issueStatus": "OPEN",
+    "prioritizedRule": false,
+    "fromSonarQubeUpdate": false,
+    "internalTags": [],
+    "linkedTicketStatus": "NOT_LINKED"
+  },
+  {
+    "key": "34f9ad10-5da7-46d8-a13f-f4e53ad31de5",
+    "rule": "java:S2077",
+    "severity": "MAJOR",
+    "component": "wavea-java:SqlConcat.java",
+    "project": "wavea-java",
+    "line": 31,
+    "hash": "f310068b95af20fc21595fc1694d9e8d",
+    "textRange": {
+      "startLine": 31,
+      "endLine": 31,
+      "startOffset": 34,
+      "endOffset": 111
+    },
+    "flows": [],
+    "status": "OPEN",
+    "message": "Make sure using a dynamically formatted SQL query is safe here.",
+    "effort": "20min",
+    "debt": "20min",
+    "author": "",
+    "tags": [
+      "cwe",
+      "spring",
+      "bad-practice",
+      "cert",
+      "hibernate",
+      "former-hotspot",
+      "sql"
+    ],
+    "creationDate": "2026-09-04T09:38:08+0000",
+    "updateDate": "2026-09-04T09:38:08+0000",
+    "type": "VULNERABILITY",
+    "scope": "MAIN",
+    "quickFixAvailable": false,
+    "messageFormattings": [],
+    "codeVariants": [],
+    "cleanCodeAttribute": "COMPLETE",
+    "cleanCodeAttributeCategory": "INTENTIONAL",
+    "impacts": [
+      {
+        "softwareQuality": "MAINTAINABILITY",
+        "severity": "LOW"
+      },
+      {
+        "softwareQuality": "SECURITY",
+        "severity": "MEDIUM"
+      }
+    ],
+    "issueStatus": "OPEN",
+    "prioritizedRule": false,
+    "fromSonarQubeUpdate": false,
+    "internalTags": [],
+    "linkedTicketStatus": "NOT_LINKED"
+  },
+  {
+    "key": "002a272c-7e80-4c24-a0f9-16f7f085481d",
+    "rule": "java:S4790",
+    "severity": "CRITICAL",
+    "component": "wavea-java:WeakCrypto.java",
+    "project": "wavea-java",
+    "line": 8,
+    "hash": "ba46c38c50609cfcf7a05bd761baf90b",
+    "textRange": {
+      "startLine": 8,
+      "endLine": 8,
+      "startOffset": 41,
+      "endOffset": 52
+    },
+    "flows": [],
+    "status": "OPEN",
+    "message": "Make sure this weak hash algorithm is not used in a sensitive context here.",
+    "effort": "30min",
+    "debt": "30min",
+    "author": "",
+    "tags": [
+      "cwe",
+      "former-hotspot"
+    ],
+    "creationDate": "2026-09-04T09:38:08+0000",
+    "updateDate": "2026-09-04T09:38:08+0000",
+    "type": "VULNERABILITY",
+    "scope": "MAIN",
+    "quickFixAvailable": false,
+    "messageFormattings": [],
+    "codeVariants": [],
+    "cleanCodeAttribute": "TRUSTWORTHY",
+    "cleanCodeAttributeCategory": "RESPONSIBLE",
+    "impacts": [
+      {
+        "softwareQuality": "SECURITY",
+        "severity": "HIGH"
+      }
+    ],
+    "issueStatus": "OPEN",
+    "prioritizedRule": false,
+    "fromSonarQubeUpdate": false,
+    "internalTags": [],
+    "linkedTicketStatus": "NOT_LINKED"
+  },
+  {
+    "key": "b37e46c2-12da-4889-9c52-159757c9cc2e",
+    "rule": "java:S4790",
+    "severity": "CRITICAL",
+    "component": "wavea-java:WeakCrypto.java",
+    "project": "wavea-java",
+    "line": 13,
+    "hash": "9a481ba42672cf35a6d39a7bceed08c6",
+    "textRange": {
+      "startLine": 13,
+      "endLine": 13,
+      "startOffset": 43,
+      "endOffset": 54
+    },
+    "flows": [],
+    "status": "OPEN",
+    "message": "Make sure this weak hash algorithm is not used in a sensitive context here.",
+    "effort": "30min",
+    "debt": "30min",
+    "author": "",
+    "tags": [
+      "cwe",
+      "former-hotspot"
+    ],
+    "creationDate": "2026-09-04T09:38:08+0000",
+    "updateDate": "2026-09-04T09:38:08+0000",
+    "type": "VULNERABILITY",
+    "scope": "MAIN",
+    "quickFixAvailable": false,
+    "messageFormattings": [],
+    "codeVariants": [],
+    "cleanCodeAttribute": "TRUSTWORTHY",
+    "cleanCodeAttributeCategory": "RESPONSIBLE",
+    "impacts": [
+      {
+        "softwareQuality": "SECURITY",
+        "severity": "HIGH"
+      }
+    ],
+    "issueStatus": "OPEN",
+    "prioritizedRule": false,
+    "fromSonarQubeUpdate": false,
+    "internalTags": [],
+    "linkedTicketStatus": "NOT_LINKED"
+  },
+  {
+    "key": "df0494c9-0328-4d8c-a38d-5e202b52cf4c",
+    "rule": "java:S2245",
+    "severity": "MAJOR",
+    "component": "wavea-java:WeakCrypto.java",
+    "project": "wavea-java",
+    "line": 18,
+    "hash": "f146c75bb145f8c894be2c25e224884d",
+    "textRange": {
+      "startLine": 18,
+      "endLine": 18,
+      "startOffset": 25,
+      "endOffset": 31
+    },
+    "flows": [],
+    "status": "OPEN",
+    "message": "Make sure that using this pseudorandom number generator is safe here.",
+    "effort": "10min",
+    "debt": "10min",
+    "author": "",
+    "tags": [
+      "cwe",
+      "former-hotspot"
+    ],
+    "creationDate": "2026-09-04T09:38:08+0000",
+    "updateDate": "2026-09-04T09:38:08+0000",
+    "type": "VULNERABILITY",
+    "scope": "MAIN",
+    "quickFixAvailable": false,
+    "messageFormattings": [],
+    "codeVariants": [],
+    "cleanCodeAttribute": "TRUSTWORTHY",
+    "cleanCodeAttributeCategory": "RESPONSIBLE",
+    "impacts": [
+      {
+        "softwareQuality": "SECURITY",
+        "severity": "MEDIUM"
+      }
+    ],
+    "issueStatus": "OPEN",
+    "prioritizedRule": false,
+    "fromSonarQubeUpdate": false,
+    "internalTags": [],
+    "linkedTicketStatus": "NOT_LINKED"
+  },
+  {
+    "key": "8b7d0872-5c2c-4fdd-8346-46d480b643e5",
+    "rule": "java:S2245",
+    "severity": "MAJOR",
+    "component": "wavea-java:WeakCrypto.java",
+    "project": "wavea-java",
+    "line": 23,
+    "hash": "ab4a98e6137afc96c1ee062bb5af4579",
+    "textRange": {
+      "startLine": 23,
+      "endLine": 23,
+      "startOffset": 19,
+      "endOffset": 25
+    },
+    "flows": [],
+    "status": "OPEN",
+    "message": "Make sure that using this pseudorandom number generator is safe here.",
+    "effort": "10min",
+    "debt": "10min",
+    "author": "",
+    "tags": [
+      "cwe",
+      "former-hotspot"
+    ],
+    "creationDate": "2026-09-04T09:38:08+0000",
+    "updateDate": "2026-09-04T09:38:08+0000",
+    "type": "VULNERABILITY",
+    "scope": "MAIN",
+    "quickFixAvailable": false,
+    "messageFormattings": [],
+    "codeVariants": [],
+    "cleanCodeAttribute": "TRUSTWORTHY",
+    "cleanCodeAttributeCategory": "RESPONSIBLE",
+    "impacts": [
+      {
+        "softwareQuality": "SECURITY",
+        "severity": "MEDIUM"
+      }
+    ],
+    "issueStatus": "OPEN",
+    "prioritizedRule": false,
+    "fromSonarQubeUpdate": false,
+    "internalTags": [],
+    "linkedTicketStatus": "NOT_LINKED"
+  },
+  {
+    "key": "f7c997c9-bee6-4351-96d7-b349cc9673d8",
+    "rule": "java:S2245",
+    "severity": "MAJOR",
+    "component": "wavea-java:WeakCrypto.java",
+    "project": "wavea-java",
+    "line": 27,
+    "hash": "fdf5a5397d05811ed8128bfaa7cc2488",
+    "textRange": {
+      "startLine": 27,
+      "endLine": 27,
+      "startOffset": 19,
+      "endOffset": 25
+    },
+    "flows": [],
+    "status": "OPEN",
+    "message": "Make sure that using this pseudorandom number generator is safe here.",
+    "effort": "10min",
+    "debt": "10min",
+    "author": "",
+    "tags": [
+      "cwe",
+      "former-hotspot"
+    ],
+    "creationDate": "2026-09-04T09:38:08+0000",
+    "updateDate": "2026-09-04T09:38:08+0000",
+    "type": "VULNERABILITY",
+    "scope": "MAIN",
+    "quickFixAvailable": false,
+    "messageFormattings": [],
+    "codeVariants": [],
+    "cleanCodeAttribute": "TRUSTWORTHY",
+    "cleanCodeAttributeCategory": "RESPONSIBLE",
+    "impacts": [
+      {
+        "softwareQuality": "SECURITY",
+        "severity": "MEDIUM"
+      }
+    ],
+    "issueStatus": "OPEN",
+    "prioritizedRule": false,
+    "fromSonarQubeUpdate": false,
+    "internalTags": [],
+    "linkedTicketStatus": "NOT_LINKED"
+  },
+  {
+    "key": "7576290f-d407-4b5c-857e-95f22d826a90",
+    "rule": "java:S2755",
+    "severity": "BLOCKER",
+    "component": "wavea-java:XxeParse.java",
+    "project": "wavea-java",
+    "line": 8,
+    "hash": "bca74f470a192baef9933c0a00443593",
+    "textRange": {
+      "startLine": 8,
+      "endLine": 8,
+      "startOffset": 60,
+      "endOffset": 71
+    },
+    "flows": [],
+    "status": "OPEN",
+    "message": "Disable access to external entities in XML parsing.",
+    "effort": "15min",
+    "debt": "15min",
+    "author": "",
+    "tags": [
+      "cwe",
+      "symbolic-execution"
+    ],
+    "creationDate": "2026-09-04T09:38:08+0000",
+    "updateDate": "2026-09-04T09:38:08+0000",
+    "type": "VULNERABILITY",
+    "scope": "MAIN",
+    "quickFixAvailable": false,
+    "messageFormattings": [],
+    "codeVariants": [],
+    "cleanCodeAttribute": "COMPLETE",
+    "cleanCodeAttributeCategory": "INTENTIONAL",
+    "impacts": [
+      {
+        "softwareQuality": "SECURITY",
+        "severity": "BLOCKER"
+      }
+    ],
+    "issueStatus": "OPEN",
+    "prioritizedRule": false,
+    "fromSonarQubeUpdate": false,
+    "internalTags": [],
+    "linkedTicketStatus": "NOT_LINKED"
+  },
+  {
+    "key": "92be8edb-75bc-49eb-8e9b-8499f4cb0784",
+    "rule": "java:S2755",
+    "severity": "BLOCKER",
+    "component": "wavea-java:XxeParse.java",
+    "project": "wavea-java",
+    "line": 14,
+    "hash": "bca74f470a192baef9933c0a00443593",
+    "textRange": {
+      "startLine": 14,
+      "endLine": 14,
+      "startOffset": 60,
+      "endOffset": 71
+    },
+    "flows": [],
+    "status": "OPEN",
+    "message": "Disable access to external entities in XML parsing.",
+    "effort": "15min",
+    "debt": "15min",
+    "author": "",
+    "tags": [
+      "cwe",
+      "symbolic-execution"
+    ],
+    "creationDate": "2026-09-04T09:38:08+0000",
+    "updateDate": "2026-09-04T09:38:08+0000",
+    "type": "VULNERABILITY",
+    "scope": "MAIN",
+    "quickFixAvailable": false,
+    "messageFormattings": [],
+    "codeVariants": [],
+    "cleanCodeAttribute": "COMPLETE",
+    "cleanCodeAttributeCategory": "INTENTIONAL",
+    "impacts": [
+      {
+        "softwareQuality": "SECURITY",
+        "severity": "BLOCKER"
+      }
+    ],
+    "issueStatus": "OPEN",
+    "prioritizedRule": false,
+    "fromSonarQubeUpdate": false,
+    "internalTags": [],
+    "linkedTicketStatus": "NOT_LINKED"
+  },
+  {
+    "key": "a6ea2319-0569-428f-9266-2c5814a5139e",
+    "rule": "java:S2755",
+    "severity": "BLOCKER",
+    "component": "wavea-java:XxeParse.java",
+    "project": "wavea-java",
+    "line": 20,
+    "hash": "d79f6dee4e8bcc762ce7d6840b7733ee",
+    "textRange": {
+      "startLine": 20,
+      "endLine": 20,
+      "startOffset": 48,
+      "endOffset": 59
+    },
+    "flows": [],
+    "status": "OPEN",
+    "message": "Disable access to external entities in XML parsing.",
+    "effort": "15min",
+    "debt": "15min",
+    "author": "",
+    "tags": [
+      "cwe",
+      "symbolic-execution"
+    ],
+    "creationDate": "2026-09-04T09:38:08+0000",
+    "updateDate": "2026-09-04T09:38:08+0000",
+    "type": "VULNERABILITY",
+    "scope": "MAIN",
+    "quickFixAvailable": false,
+    "messageFormattings": [],
+    "codeVariants": [],
+    "cleanCodeAttribute": "COMPLETE",
+    "cleanCodeAttributeCategory": "INTENTIONAL",
+    "impacts": [
+      {
+        "softwareQuality": "SECURITY",
+        "severity": "BLOCKER"
+      }
+    ],
+    "issueStatus": "OPEN",
+    "prioritizedRule": false,
+    "fromSonarQubeUpdate": false,
+    "internalTags": [],
+    "linkedTicketStatus": "NOT_LINKED"
+  },
+  {
+    "key": "c3836c4d-73d9-4e55-949d-acaf7e7cdf56",
+    "rule": "java:S2755",
+    "severity": "BLOCKER",
+    "component": "wavea-java:XxeParse.java",
+    "project": "wavea-java",
+    "line": 26,
+    "hash": "bca74f470a192baef9933c0a00443593",
+    "textRange": {
+      "startLine": 26,
+      "endLine": 26,
+      "startOffset": 60,
+      "endOffset": 71
+    },
+    "flows": [],
+    "status": "OPEN",
+    "message": "Disable access to external entities in XML parsing.",
+    "effort": "15min",
+    "debt": "15min",
+    "author": "",
+    "tags": [
+      "cwe",
+      "symbolic-execution"
+    ],
+    "creationDate": "2026-09-04T09:38:08+0000",
+    "updateDate": "2026-09-04T09:38:08+0000",
+    "type": "VULNERABILITY",
+    "scope": "MAIN",
+    "quickFixAvailable": false,
+    "messageFormattings": [],
+    "codeVariants": [],
+    "cleanCodeAttribute": "COMPLETE",
+    "cleanCodeAttributeCategory": "INTENTIONAL",
+    "impacts": [
+      {
+        "softwareQuality": "SECURITY",
+        "severity": "BLOCKER"
+      }
+    ],
+    "issueStatus": "OPEN",
+    "prioritizedRule": false,
+    "fromSonarQubeUpdate": false,
+    "internalTags": [],
+    "linkedTicketStatus": "NOT_LINKED"
+  }
+]

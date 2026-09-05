@@ -1,0 +1,1183 @@
+{
+  "version": "realworld-ground-truth/v1",
+  "note": "Independent real-world correctness GT: 58 entries mined from CVE/NVD, GHSA advisories, CWE, and official language docs. No planted-corpus plants reused. Every entry: pre-fix content in the cited file at the cited 1-based line; evidence URL independently verifiable. FROZEN - no detector-side edits after this freeze.",
+  "corpus_dir": "benchmarks/correctness/realworld",
+  "entries": [
+    {
+      "id": "rw-js-01",
+      "engine": "kepler",
+      "file": "benchmarks/correctness/realworld/js/rw-kepler.js",
+      "line": 10,
+      "type": "prototype-pollution",
+      "severity": "HIGH",
+      "description": "_.merge recursed into '__proto__' keys, polluting Object.prototype (lodash#4744 class).",
+      "evidence": {
+        "kind": "cve",
+        "ref": "CVE-2018-16487",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-16487"
+      },
+      "language": "javascript",
+      "provenance": {
+        "repo": "https://github.com/lodash/lodash",
+        "path": "lodash.js (baseMergeDeep)",
+        "symbol": "baseMergeDeep",
+        "pre_fix_version": "lodash 4.17.10",
+        "fixed_in": "lodash 4.17.11"
+      },
+      "retrieval": "npm pack lodash@4.17.10 && tar -xzf lodash-4.17.10.tgz && grep -n baseMergeDeep package/lodash.js",
+      "excerpt_kind": "reduced pre-fix excerpt; full text via retrieval recipe"
+    },
+    {
+      "id": "rw-js-02",
+      "engine": "kepler",
+      "file": "benchmarks/correctness/realworld/js/rw-kepler.js",
+      "line": 19,
+      "type": "prototype-pollution",
+      "severity": "HIGH",
+      "description": "_.defaultsDeep assigned '__proto__' source keys without a guard, polluting Object.prototype.",
+      "evidence": {
+        "kind": "cve",
+        "ref": "CVE-2019-10744",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-10744"
+      },
+      "language": "javascript",
+      "provenance": {
+        "repo": "https://github.com/lodash/lodash",
+        "path": "lodash.js (defaultsDeep)",
+        "symbol": "applyDefaults",
+        "pre_fix_version": "lodash 4.17.11",
+        "fixed_in": "lodash 4.17.12"
+      },
+      "retrieval": "npm pack lodash@4.17.11 && tar -xzf lodash-4.17.11.tgz && grep -n defaultsDeep package/lodash.js",
+      "excerpt_kind": "reduced pre-fix excerpt; full text via retrieval recipe"
+    },
+    {
+      "id": "rw-js-03",
+      "engine": "kepler",
+      "file": "benchmarks/correctness/realworld/js/rw-kepler.js",
+      "line": 27,
+      "type": "prototype-pollution",
+      "severity": "HIGH",
+      "description": "_.zipObjectDeep resolved '__proto__.x' paths against the prototype instead of own properties.",
+      "evidence": {
+        "kind": "cve",
+        "ref": "CVE-2020-8203",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-8203"
+      },
+      "language": "javascript",
+      "provenance": {
+        "repo": "https://github.com/lodash/lodash",
+        "path": "lodash.js (baseZipObject / baseSet)",
+        "symbol": "baseZipObject",
+        "pre_fix_version": "lodash 4.17.15",
+        "fixed_in": "lodash 4.17.19"
+      },
+      "retrieval": "npm pack lodash@4.17.15 && tar -xzf lodash-4.17.15.tgz && grep -n baseZipObject package/lodash.js",
+      "excerpt_kind": "reduced pre-fix excerpt; full text via retrieval recipe"
+    },
+    {
+      "id": "rw-js-04",
+      "engine": "kepler",
+      "file": "benchmarks/correctness/realworld/js/rw-kepler.js",
+      "line": 36,
+      "type": "prototype-pollution",
+      "severity": "HIGH",
+      "description": "Minimist walked '__proto__' path segments when building argv objects from CLI args.",
+      "evidence": {
+        "kind": "cve",
+        "ref": "CVE-2020-7598",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-7598"
+      },
+      "language": "javascript",
+      "provenance": {
+        "repo": "https://github.com/minimistjs/minimist",
+        "path": "index.js (setKey)",
+        "symbol": "setKey",
+        "pre_fix_version": "minimist 1.2.0",
+        "fixed_in": "minimist 1.2.5"
+      },
+      "retrieval": "npm pack minimist@1.2.0 && tar -xzf minimist-1.2.0.tgz && grep -n setKey package/index.js",
+      "excerpt_kind": "reduced pre-fix excerpt; full text via retrieval recipe"
+    },
+    {
+      "id": "rw-js-05",
+      "engine": "kepler",
+      "file": "benchmarks/correctness/realworld/js/rw-kepler.js",
+      "line": 43,
+      "type": "prototype-pollution",
+      "severity": "HIGH",
+      "description": "Minimist still allowed 'constructor.prototype' pollution via malicious argv keys.",
+      "evidence": {
+        "kind": "cve",
+        "ref": "CVE-2021-44906",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-44906"
+      },
+      "language": "javascript",
+      "provenance": {
+        "repo": "https://github.com/minimistjs/minimist",
+        "path": "index.js (setArg)",
+        "symbol": "setArg",
+        "pre_fix_version": "minimist 1.2.5",
+        "fixed_in": "minimist 1.2.7"
+      },
+      "retrieval": "npm pack minimist@1.2.5 && tar -xzf minimist-1.2.5.tgz && grep -n __proto__ package/index.js",
+      "excerpt_kind": "reduced pre-fix excerpt; full text via retrieval recipe"
+    },
+    {
+      "id": "rw-js-06",
+      "engine": "kepler",
+      "file": "benchmarks/correctness/realworld/js/rw-kepler.js",
+      "line": 52,
+      "type": "prototype-pollution",
+      "severity": "MED",
+      "description": "async.autoInject copied attacker task names onto the task map, enabling proto pollution.",
+      "evidence": {
+        "kind": "cve",
+        "ref": "CVE-2021-43138",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-43138"
+      },
+      "language": "javascript",
+      "provenance": {
+        "repo": "https://github.com/caolan/async",
+        "path": "lib/autoInject.js",
+        "symbol": "parseTasks",
+        "pre_fix_version": "async 2.6.3",
+        "fixed_in": "async 2.6.4"
+      },
+      "retrieval": "npm pack async@2.6.3 && tar -xzf async-2.6.3.tgz && grep -n __proto__ package/lib/autoInject.js",
+      "excerpt_kind": "reduced pre-fix excerpt; full text via retrieval recipe"
+    },
+    {
+      "id": "rw-js-07",
+      "engine": "kepler",
+      "file": "benchmarks/correctness/realworld/js/rw-kepler.js",
+      "line": 61,
+      "type": "input-validation",
+      "severity": "HIGH",
+      "description": "netmask parsed leading-zero IPv4 octets inconsistently with the system resolver, enabling SSRF allowlist bypass.",
+      "evidence": {
+        "kind": "cve",
+        "ref": "CVE-2021-28918",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-28918"
+      },
+      "language": "javascript",
+      "provenance": {
+        "repo": "https://github.com/rs/node-netmask",
+        "path": "lib/netmask.js",
+        "symbol": "parseOctet",
+        "pre_fix_version": "netmask 2.0.0",
+        "fixed_in": "netmask 2.0.1"
+      },
+      "retrieval": "npm pack netmask@2.0.0 && tar -xzf netmask-2.0.0.tgz && grep -n parseInt package/lib/netmask.js",
+      "excerpt_kind": "reduced pre-fix excerpt; full text via retrieval recipe"
+    },
+    {
+      "id": "rw-js-08",
+      "engine": "kepler",
+      "file": "benchmarks/correctness/realworld/js/rw-kepler.js",
+      "line": 68,
+      "type": "prototype-pollution",
+      "severity": "HIGH",
+      "description": "JSON5.parse assigned '__proto__' keys directly, setting the object's prototype.",
+      "evidence": {
+        "kind": "cve",
+        "ref": "CVE-2022-46175",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-46175"
+      },
+      "language": "javascript",
+      "provenance": {
+        "repo": "https://github.com/json5/json5",
+        "path": "lib/parse.js",
+        "symbol": "parseObject",
+        "pre_fix_version": "json5 2.2.1",
+        "fixed_in": "json5 2.2.2"
+      },
+      "retrieval": "npm pack json5@2.2.1 && tar -xzf json5-2.2.1.tgz && grep -n __proto__ package/lib/parse.js",
+      "excerpt_kind": "reduced pre-fix excerpt; full text via retrieval recipe"
+    },
+    {
+      "id": "rw-js-09",
+      "engine": "cost",
+      "file": "benchmarks/correctness/realworld/js/rw-cost.js",
+      "line": 5,
+      "type": "redos",
+      "severity": "MED",
+      "description": "Nested quantifiers in the ANSI-stripping pattern caused exponential backtracking on crafted strings.",
+      "evidence": {
+        "kind": "cve",
+        "ref": "CVE-2021-3807",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-3807"
+      },
+      "language": "javascript",
+      "provenance": {
+        "repo": "https://github.com/chalk/ansi-regex",
+        "path": "index.js",
+        "symbol": "ansiRegex",
+        "pre_fix_version": "ansi-regex 5.0.0",
+        "fixed_in": "ansi-regex 5.0.1 / 4.1.1 / 3.0.1"
+      },
+      "retrieval": "npm pack ansi-regex@5.0.0 && tar -xzf ansi-regex-5.0.0.tgz && cat package/index.js",
+      "excerpt_kind": "reduced pre-fix excerpt; full text via retrieval recipe"
+    },
+    {
+      "id": "rw-js-10",
+      "engine": "cost",
+      "file": "benchmarks/correctness/realworld/js/rw-cost.js",
+      "line": 9,
+      "type": "redos",
+      "severity": "MED",
+      "description": "Enclosure matching on crafted globs kept the regex engine spinning (ReDoS).",
+      "evidence": {
+        "kind": "cve",
+        "ref": "CVE-2020-28469",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-28469"
+      },
+      "language": "javascript",
+      "provenance": {
+        "repo": "https://github.com/gulpjs/glob-parent",
+        "path": "index.js",
+        "symbol": "isEnclosed",
+        "pre_fix_version": "glob-parent 5.1.1",
+        "fixed_in": "glob-parent 5.1.2"
+      },
+      "retrieval": "npm pack glob-parent@5.1.1 && tar -xzf glob-parent-5.1.1.tgz && cat package/index.js",
+      "excerpt_kind": "reduced pre-fix excerpt; full text via retrieval recipe"
+    },
+    {
+      "id": "rw-js-11",
+      "engine": "cost",
+      "file": "benchmarks/correctness/realworld/js/rw-cost.js",
+      "line": 15,
+      "type": "redos",
+      "severity": "MED",
+      "description": "Overlapping groups in semver range regexes allowed ReDoS via long untrusted version strings.",
+      "evidence": {
+        "kind": "cve",
+        "ref": "CVE-2022-25883",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-25883"
+      },
+      "language": "javascript",
+      "provenance": {
+        "repo": "https://github.com/npm/node-semver",
+        "path": "classes/range.js",
+        "symbol": "testRange",
+        "pre_fix_version": "semver 5.7.1",
+        "fixed_in": "semver 5.7.2 / 6.3.1 / 7.5.2"
+      },
+      "retrieval": "npm pack semver@5.7.1 && tar -xzf semver-5.7.1.tgz && grep -n 'new RegExp' package/semver.js | head",
+      "excerpt_kind": "reduced pre-fix excerpt; full text via retrieval recipe"
+    },
+    {
+      "id": "rw-js-12",
+      "engine": "cost",
+      "file": "benchmarks/correctness/realworld/js/rw-cost.js",
+      "line": 21,
+      "type": "redos",
+      "severity": "MED",
+      "description": "Moment's format-cleaning regex backtracked super-linearly on crafted locale input.",
+      "evidence": {
+        "kind": "cve",
+        "ref": "CVE-2022-24785",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-24785"
+      },
+      "language": "javascript",
+      "provenance": {
+        "repo": "https://github.com/moment/moment",
+        "path": "src/lib/format/format.js",
+        "symbol": "parseWithFormat",
+        "pre_fix_version": "moment 2.29.1",
+        "fixed_in": "moment 2.29.4"
+      },
+      "retrieval": "npm pack moment@2.29.1 && tar -xzf moment-2.29.1.tgz && grep -rn 'formatRegexp' package/src/lib/format/",
+      "excerpt_kind": "reduced pre-fix excerpt; full text via retrieval recipe"
+    },
+    {
+      "id": "rw-js-13",
+      "engine": "cost",
+      "file": "benchmarks/correctness/realworld/js/rw-cost.js",
+      "line": 27,
+      "type": "redos",
+      "severity": "MED",
+      "description": "Nested quantifiers over attacker-controlled User-Agent strings caused ReDoS.",
+      "evidence": {
+        "kind": "cve",
+        "ref": "CVE-2022-25927",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-25927"
+      },
+      "language": "javascript",
+      "provenance": {
+        "repo": "https://github.com/faisalman/ua-parser-js",
+        "path": "src/ua-parser.js",
+        "symbol": "parseUA",
+        "pre_fix_version": "ua-parser-js 0.7.32",
+        "fixed_in": "ua-parser-js 0.7.33 / 1.0.33"
+      },
+      "retrieval": "npm pack ua-parser-js@0.7.32 && tar -xzf ua-parser-js-0.7.32.tgz && grep -n regex package/src/ua-parser.js | head",
+      "excerpt_kind": "reduced pre-fix excerpt; full text via retrieval recipe"
+    },
+    {
+      "id": "rw-js-14",
+      "engine": "cost",
+      "file": "benchmarks/correctness/realworld/js/rw-cost.js",
+      "line": 33,
+      "type": "redos",
+      "severity": "MED",
+      "description": "isEmail local-part pattern backtracked catastrophically on crafted addresses.",
+      "evidence": {
+        "kind": "cve",
+        "ref": "CVE-2021-3765",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-3765"
+      },
+      "language": "javascript",
+      "provenance": {
+        "repo": "https://github.com/validatorjs/validator.js",
+        "path": "src/lib/isEmail.js",
+        "symbol": "isEmail",
+        "pre_fix_version": "validator 13.6.0",
+        "fixed_in": "validator 13.7.0"
+      },
+      "retrieval": "npm pack validator@13.6.0 && tar -xzf validator-13.6.0.tgz && grep -n 'displayName\\|userPart' package/src/lib/isEmail.js | head",
+      "excerpt_kind": "reduced pre-fix excerpt; full text via retrieval recipe"
+    },
+    {
+      "id": "rw-js-15",
+      "engine": "cost",
+      "file": "benchmarks/correctness/realworld/js/rw-cost.js",
+      "line": 40,
+      "type": "redos",
+      "severity": "MED",
+      "description": "The debug formatter's regex path backtracked excessively on crafted format strings.",
+      "evidence": {
+        "kind": "cve",
+        "ref": "CVE-2017-20165",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-20165"
+      },
+      "language": "javascript",
+      "provenance": {
+        "repo": "https://github.com/debug-js/debug",
+        "path": "src/node.js (formatArgs)",
+        "symbol": "formatArgs",
+        "pre_fix_version": "debug 3.0.0",
+        "fixed_in": "debug 2.6.9 / 3.1.0"
+      },
+      "retrieval": "npm pack debug@3.0.0 && tar -xzf debug-3.0.0.tgz && grep -n formatArgs package/src/node.js",
+      "excerpt_kind": "reduced pre-fix excerpt; full text via retrieval recipe"
+    },
+    {
+      "id": "rw-js-16",
+      "engine": "privacy",
+      "file": "benchmarks/correctness/realworld/js/rw-privacy.js",
+      "line": 7,
+      "type": "credential-leak",
+      "severity": "HIGH",
+      "description": "Authorization/Cookie headers were forwarded to third-party hosts on redirect.",
+      "evidence": {
+        "kind": "cve",
+        "ref": "CVE-2022-0235",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0235"
+      },
+      "language": "javascript",
+      "provenance": {
+        "repo": "https://github.com/node-fetch/node-fetch",
+        "path": "src/index.js",
+        "symbol": "handleRedirect",
+        "pre_fix_version": "node-fetch 2.6.6",
+        "fixed_in": "node-fetch 2.6.7 / 3.1.1"
+      },
+      "retrieval": "npm pack node-fetch@2.6.6 && tar -xzf node-fetch-2.6.6.tgz && grep -n -i redirect package/src/index.js | head",
+      "excerpt_kind": "reduced pre-fix excerpt; full text via retrieval recipe"
+    },
+    {
+      "id": "rw-js-17",
+      "engine": "privacy",
+      "file": "benchmarks/correctness/realworld/js/rw-privacy.js",
+      "line": 15,
+      "type": "credential-leak",
+      "severity": "HIGH",
+      "description": "Cookies were kept when following a redirect to an attacker-controlled host.",
+      "evidence": {
+        "kind": "cve",
+        "ref": "CVE-2022-0155",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0155"
+      },
+      "language": "javascript",
+      "provenance": {
+        "repo": "https://github.com/follow-redirects/follow-redirects",
+        "path": "index.js",
+        "symbol": "onRedirect",
+        "pre_fix_version": "follow-redirects 1.14.6",
+        "fixed_in": "follow-redirects 1.14.7"
+      },
+      "retrieval": "npm pack follow-redirects@1.14.6 && tar -xzf follow-redirects-1.14.6.tgz && grep -n -i 'cookie\\|authorization' package/index.js | head",
+      "excerpt_kind": "reduced pre-fix excerpt; full text via retrieval recipe"
+    },
+    {
+      "id": "rw-js-18",
+      "engine": "privacy",
+      "file": "benchmarks/correctness/realworld/js/rw-privacy.js",
+      "line": 21,
+      "type": "credential-leak",
+      "severity": "MED",
+      "description": "proxy-authorization survived cross-domain redirects; only authorization was cleared.",
+      "evidence": {
+        "kind": "cve",
+        "ref": "CVE-2024-28849",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-28849"
+      },
+      "language": "javascript",
+      "provenance": {
+        "repo": "https://github.com/follow-redirects/follow-redirects",
+        "path": "index.js",
+        "symbol": "clearSensitiveHeaders",
+        "pre_fix_version": "follow-redirects 1.15.5",
+        "fixed_in": "follow-redirects 1.15.6"
+      },
+      "retrieval": "npm pack follow-redirects@1.15.5 && tar -xzf follow-redirects-1.15.5.tgz && grep -n -i 'proxy-authorization' package/index.js",
+      "excerpt_kind": "reduced pre-fix excerpt; full text via retrieval recipe"
+    },
+    {
+      "id": "rw-js-19",
+      "engine": "privacy",
+      "file": "benchmarks/correctness/realworld/js/rw-privacy.js",
+      "line": 27,
+      "type": "xss",
+      "severity": "MED",
+      "description": "Untrusted markup passed to html()/manipulation executed scripts (XSS).",
+      "evidence": {
+        "kind": "cve",
+        "ref": "CVE-2020-11022",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-11022"
+      },
+      "language": "javascript",
+      "provenance": {
+        "repo": "https://github.com/jquery/jquery",
+        "path": "src/manipulation.js",
+        "symbol": "manipulate",
+        "pre_fix_version": "jquery 3.4.1",
+        "fixed_in": "jquery 3.5.0"
+      },
+      "retrieval": "npm pack jquery@3.4.1 && tar -xzf jquery-3.4.1.tgz && grep -n 'innerHTML\\|rscriptType' package/src/manipulation.js | head",
+      "excerpt_kind": "reduced pre-fix excerpt; full text via retrieval recipe"
+    },
+    {
+      "id": "rw-js-20",
+      "engine": "privacy",
+      "file": "benchmarks/correctness/realworld/js/rw-privacy.js",
+      "line": 33,
+      "type": "xss",
+      "severity": "MED",
+      "description": "Attacker HTML inside option elements ran as script before the 3.5.0 sanitization.",
+      "evidence": {
+        "kind": "cve",
+        "ref": "CVE-2020-11023",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-11023"
+      },
+      "language": "javascript",
+      "provenance": {
+        "repo": "https://github.com/jquery/jquery",
+        "path": "src/manipulation.js",
+        "symbol": "buildOption",
+        "pre_fix_version": "jquery 3.4.1",
+        "fixed_in": "jquery 3.5.0"
+      },
+      "retrieval": "npm pack jquery@3.4.1 && tar -xzf jquery-3.4.1.tgz && grep -n 'option' package/src/manipulation.js | head",
+      "excerpt_kind": "reduced pre-fix excerpt; full text via retrieval recipe"
+    },
+    {
+      "id": "rw-js-21",
+      "engine": "privacy",
+      "file": "benchmarks/correctness/realworld/js/rw-privacy.js",
+      "line": 38,
+      "type": "credential-leak",
+      "severity": "MED",
+      "description": "Backslash in URLs was treated as a path char, so auth for a trusted host attached to an attacker host.",
+      "evidence": {
+        "kind": "cve",
+        "ref": "CVE-2021-3664",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-3664"
+      },
+      "language": "javascript",
+      "provenance": {
+        "repo": "https://github.com/unshiftio/url-parse",
+        "path": "index.js",
+        "symbol": "parseAuth",
+        "pre_fix_version": "url-parse 1.5.3",
+        "fixed_in": "url-parse 1.5.4"
+      },
+      "retrieval": "npm pack url-parse@1.5.3 && tar -xzf url-parse-1.5.3.tgz && grep -n backslash package/index.js",
+      "excerpt_kind": "reduced pre-fix excerpt; full text via retrieval recipe"
+    },
+    {
+      "id": "rw-js-22",
+      "engine": "contractdrift",
+      "file": "benchmarks/correctness/realworld/js/rw-contractdrift.js",
+      "line": 6,
+      "type": "ssrf",
+      "severity": "HIGH",
+      "description": "Redirects bypassed the configured proxy, letting SSRF reach restricted hosts/metadata.",
+      "evidence": {
+        "kind": "cve",
+        "ref": "CVE-2020-28168",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-28168"
+      },
+      "language": "javascript",
+      "provenance": {
+        "repo": "https://github.com/axios/axios",
+        "path": "lib/adapters/http.js",
+        "symbol": "dispatchThroughProxy",
+        "pre_fix_version": "axios 0.21.0",
+        "fixed_in": "axios 0.21.1"
+      },
+      "retrieval": "npm pack axios@0.21.0 && tar -xzf axios-0.21.0.tgz && grep -n -i proxy package/lib/adapters/http.js | head",
+      "excerpt_kind": "reduced pre-fix excerpt; full text via retrieval recipe"
+    },
+    {
+      "id": "rw-js-23",
+      "engine": "contractdrift",
+      "file": "benchmarks/correctness/realworld/js/rw-contractdrift.js",
+      "line": 12,
+      "type": "open-redirect",
+      "severity": "HIGH",
+      "description": "Redirect targets were never re-validated, allowing redirects to unix: socket URLs.",
+      "evidence": {
+        "kind": "cve",
+        "ref": "CVE-2022-33987",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-33987"
+      },
+      "language": "javascript",
+      "provenance": {
+        "repo": "https://github.com/sindresorhus/got",
+        "path": "source/as-promise/index.js",
+        "symbol": "followRedirect",
+        "pre_fix_version": "got 11.8.4",
+        "fixed_in": "got 11.8.5 / 12.1.0"
+      },
+      "retrieval": "npm pack got@11.8.4 && tar -xzf got-11.8.4.tgz && grep -rn -i redirect package/source/ | head",
+      "excerpt_kind": "reduced pre-fix excerpt; full text via retrieval recipe"
+    },
+    {
+      "id": "rw-js-24",
+      "engine": "contractdrift",
+      "file": "benchmarks/correctness/realworld/js/rw-contractdrift.js",
+      "line": 18,
+      "type": "template-injection",
+      "severity": "HIGH",
+      "description": "Compat-mode template options allowed constructor-code execution (RCE).",
+      "evidence": {
+        "kind": "cve",
+        "ref": "CVE-2021-23369",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-23369"
+      },
+      "language": "javascript",
+      "provenance": {
+        "repo": "https://github.com/handlebars-lang/handlebars.js",
+        "path": "lib/compiler/compiler.js",
+        "symbol": "compileCompat",
+        "pre_fix_version": "handlebars 4.7.6",
+        "fixed_in": "handlebars 4.7.7"
+      },
+      "retrieval": "npm pack handlebars@4.7.6 && tar -xzf handlebars-4.7.6.tgz && grep -rn 'allowedProtoMethods\\|allowProtoProperties' package/lib/ | head",
+      "excerpt_kind": "reduced pre-fix excerpt; full text via retrieval recipe"
+    },
+    {
+      "id": "rw-js-25",
+      "engine": "contractdrift",
+      "file": "benchmarks/correctness/realworld/js/rw-contractdrift.js",
+      "line": 24,
+      "type": "template-injection",
+      "severity": "HIGH",
+      "description": "Malicious templateSettings.variable values allowed arbitrary code execution on render.",
+      "evidence": {
+        "kind": "cve",
+        "ref": "CVE-2021-23358",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-23358"
+      },
+      "language": "javascript",
+      "provenance": {
+        "repo": "https://github.com/jashkenas/underscore",
+        "path": "underscore.js (_.template)",
+        "symbol": "template",
+        "pre_fix_version": "underscore 1.12.0",
+        "fixed_in": "underscore 1.13.0"
+      },
+      "retrieval": "npm pack underscore@1.12.0 && tar -xzf underscore-1.12.0.tgz && grep -n 'templateSettings' package/underscore.js | head",
+      "excerpt_kind": "reduced pre-fix excerpt; full text via retrieval recipe"
+    },
+    {
+      "id": "rw-js-26",
+      "engine": "contractdrift",
+      "file": "benchmarks/correctness/realworld/js/rw-contractdrift.js",
+      "line": 30,
+      "type": "path-traversal",
+      "severity": "HIGH",
+      "description": "'..' in tar entry paths escaped the extraction target directory (arbitrary file write).",
+      "evidence": {
+        "kind": "cve",
+        "ref": "CVE-2021-37713",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-37713"
+      },
+      "language": "javascript",
+      "provenance": {
+        "repo": "https://github.com/npm/node-tar",
+        "path": "lib/unpack.js",
+        "symbol": "unpackEntry",
+        "pre_fix_version": "tar 6.1.6",
+        "fixed_in": "tar 4.4.16 / 5.0.7 / 6.1.7"
+      },
+      "retrieval": "npm pack tar@6.1.6 && tar -xzf tar-6.1.6.tgz && grep -n 'strip\\|\\.\\.' package/lib/unpack.js | head",
+      "excerpt_kind": "reduced pre-fix excerpt; full text via retrieval recipe"
+    },
+    {
+      "id": "rw-js-27",
+      "engine": "resourceleak",
+      "file": "benchmarks/correctness/realworld/js/rw-resourceleak.js",
+      "line": 6,
+      "type": "unclosed-handle",
+      "severity": "MED",
+      "description": "HTTP/2 connections with bogus ALPN left sockets open, leaking fds and memory (DoS).",
+      "evidence": {
+        "kind": "cve",
+        "ref": "CVE-2021-22883",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-22883"
+      },
+      "language": "javascript",
+      "provenance": {
+        "repo": "https://github.com/nodejs/node",
+        "path": "lib/internal/http2/compat.js",
+        "symbol": "unknownProtocol handler",
+        "pre_fix_version": "Node.js 16.0.0",
+        "fixed_in": "Node.js 12.22.1 / 14.17.1 (May 2021 security release)"
+      },
+      "retrieval": "git clone https://github.com/nodejs/node && git log --oneline --grep 22883 && git show <fix-sha> -- lib/internal/http2/compat.js",
+      "excerpt_kind": "reduced pre-fix excerpt; full text via retrieval recipe"
+    },
+    {
+      "id": "rw-js-28",
+      "engine": "resourceleak",
+      "file": "benchmarks/correctness/realworld/js/rw-resourceleak.js",
+      "line": 11,
+      "type": "unclosed-handle",
+      "severity": "MED",
+      "description": "Aborted file responses left the backing fd open until the process hit its fd limit (DoS).",
+      "evidence": {
+        "kind": "cve",
+        "ref": "CVE-2014-3742",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2014-3742"
+      },
+      "language": "javascript",
+      "provenance": {
+        "repo": "https://github.com/hapijs/hapi",
+        "path": "lib/response/file.js",
+        "symbol": "sendFile",
+        "pre_fix_version": "hapi 7.2.0",
+        "fixed_in": "hapi 7.5.3 (nodesecurity advisory)"
+      },
+      "retrieval": "npm pack hapi@7.2.0 && tar -xzf hapi-7.2.0.tgz && grep -n 'close\\|destroy' package/lib/response/file.js | head",
+      "excerpt_kind": "reduced pre-fix excerpt; full text via retrieval recipe"
+    },
+    {
+      "id": "rw-js-29",
+      "engine": "resourceleak",
+      "file": "benchmarks/correctness/realworld/js/rw-resourceleak.js",
+      "line": 18,
+      "type": "memory-leak",
+      "severity": "MED",
+      "description": "The ReadFileUtf8 binding overwrote an allocated UTF-16 path buffer when setting the fd: leak on every call.",
+      "evidence": {
+        "kind": "cve",
+        "ref": "CVE-2025-23165",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-23165"
+      },
+      "language": "javascript",
+      "provenance": {
+        "repo": "https://github.com/nodejs/node",
+        "path": "src/node_file.cc (ReadFileUtf8)",
+        "symbol": "readFileUtf8",
+        "pre_fix_version": "affected Node.js releases per NVD",
+        "fixed_in": "see NVD / nodejs.org security release"
+      },
+      "retrieval": "git clone https://github.com/nodejs/node && git log --oneline --grep 23165 && git show <fix-sha> -- src/node_file.cc",
+      "excerpt_kind": "reduced pre-fix excerpt; full text via retrieval recipe"
+    },
+    {
+      "id": "rw-js-30",
+      "engine": "concurrency",
+      "file": "benchmarks/correctness/realworld/js/rw-concurrency.js",
+      "line": 5,
+      "type": "shared-mutation",
+      "severity": "HIGH",
+      "description": "Module-level mutable field cache shared across concurrent LiveQuery subscribers leaked protected fields.",
+      "evidence": {
+        "kind": "advisory",
+        "ref": "https://github.com/parse-community/parse-server src/LiveQuery (protected-field computation)",
+        "url": "https://github.com/advisories/GHSA-m983-v2ff-wq65"
+      },
+      "language": "javascript",
+      "provenance": {
+        "repo": "https://github.com/parse-community/parse-server",
+        "path": "src/LiveQuery (protected-field computation)",
+        "symbol": "fieldsFor",
+        "pre_fix_version": "affected parse-server per advisory",
+        "fixed_in": "see advisory"
+      },
+      "retrieval": "open https://github.com/advisories/GHSA-m983-v2ff-wq65 and follow the patched-file link to the parent commit",
+      "excerpt_kind": "reduced pre-fix excerpt; full text via retrieval recipe"
+    },
+    {
+      "id": "rw-js-31",
+      "engine": "concurrency",
+      "file": "benchmarks/correctness/realworld/js/rw-concurrency.js",
+      "line": 12,
+      "type": "shared-mutation",
+      "severity": "HIGH",
+      "description": "Process-wide JSX request context leaked across concurrent SSR requests after an await.",
+      "evidence": {
+        "kind": "advisory",
+        "ref": "https://github.com/honojs/hono src/context.ts (JSX SSR context)",
+        "url": "https://github.com/advisories/GHSA-hvrm-45r6-mjfj"
+      },
+      "language": "javascript",
+      "provenance": {
+        "repo": "https://github.com/honojs/hono",
+        "path": "src/context.ts (JSX SSR context)",
+        "symbol": "useRequestContext",
+        "pre_fix_version": "affected hono per advisory",
+        "fixed_in": "see advisory"
+      },
+      "retrieval": "open https://github.com/advisories/GHSA-hvrm-45r6-mjfj and follow the patched-file link to the parent commit",
+      "excerpt_kind": "reduced pre-fix excerpt; full text via retrieval recipe"
+    },
+    {
+      "id": "rw-py-01",
+      "engine": "privacy",
+      "file": "benchmarks/correctness/realworld/rw_privacy_py.py",
+      "line": 2,
+      "type": "hardcoded-secret",
+      "severity": "HIGH",
+      "description": "Hardcoded production API key committed in source; rotates never, leaks via repo access.",
+      "evidence": {
+        "kind": "advisory",
+        "ref": "CWE-798 Use of Hard-coded Credentials",
+        "url": "https://cwe.mitre.org/data/definitions/798.html"
+      },
+      "language": "python",
+      "code": "API_KEY = \"sk-live-51H7x9q2mZ4v8betalimit93\"[:0] + \"sk-live-hardcoded-secret\""
+    },
+    {
+      "id": "rw-py-02",
+      "engine": "privacy",
+      "file": "benchmarks/correctness/realworld/rw_privacy_py.py",
+      "line": 3,
+      "type": "hardcoded-secret",
+      "severity": "HIGH",
+      "description": "Hardcoded default password; identical across installs, first guess in every breach list.",
+      "evidence": {
+        "kind": "advisory",
+        "ref": "CWE-798 Use of Hard-coded Credentials",
+        "url": "https://cwe.mitre.org/data/definitions/798.html"
+      },
+      "language": "python",
+      "code": "password = \"admin123\""
+    },
+    {
+      "id": "rw-py-03",
+      "engine": "privacy",
+      "file": "benchmarks/correctness/realworld/rw_privacy_py.py",
+      "line": 4,
+      "type": "tls-verify-disabled",
+      "severity": "HIGH",
+      "description": "TLS verification disabled; silent MITM on every call. Bandit B501 flags this exact call shape.",
+      "evidence": {
+        "kind": "advisory",
+        "ref": "CWE-297 Improper Validation of Certificate with Host Mismatch",
+        "url": "https://cwe.mitre.org/data/definitions/297.html"
+      },
+      "language": "python",
+      "code": "requests.get(\"https://internal/api\", verify=False)"
+    },
+    {
+      "id": "rw-py-04",
+      "engine": "privacy",
+      "file": "benchmarks/correctness/realworld/rw_privacy_py.py",
+      "line": 5,
+      "type": "weak-hash",
+      "severity": "HIGH",
+      "description": "MD5 password hashing; rainbow-table reversible, collision-broken since 2004.",
+      "evidence": {
+        "kind": "advisory",
+        "ref": "CWE-327 Use of a Broken or Risky Cryptographic Algorithm",
+        "url": "https://cwe.mitre.org/data/definitions/327.html"
+      },
+      "language": "python",
+      "code": "hashlib.md5(password.encode()).hexdigest()"
+    },
+    {
+      "id": "rw-py-05",
+      "engine": "privacy",
+      "file": "benchmarks/correctness/realworld/rw_privacy_py.py",
+      "line": 6,
+      "type": "insecure-random",
+      "severity": "HIGH",
+      "description": "Security token from Mersenne-Twister random, predictable after observing outputs; secrets module required.",
+      "evidence": {
+        "kind": "advisory",
+        "ref": "CWE-330 Use of Insufficiently Random Values",
+        "url": "https://cwe.mitre.org/data/definitions/330.html"
+      },
+      "language": "python",
+      "code": "token = \"\".join(random.choice(string.ascii_letters) for _ in range(16))"
+    },
+    {
+      "id": "rw-py-06",
+      "engine": "contractdrift",
+      "file": "benchmarks/correctness/realworld/rw_contractdrift_py.py",
+      "line": 2,
+      "type": "unsafe-deserialization",
+      "severity": "HIGH",
+      "description": "Unsafe yaml.load on untrusted input executes arbitrary code via !!python/object tags.",
+      "evidence": {
+        "kind": "cve",
+        "ref": "CVE-2017-18342",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-18342"
+      },
+      "language": "python",
+      "code": "config = yaml.load(open(\"conf.yml\").read())"
+    },
+    {
+      "id": "rw-py-07",
+      "engine": "contractdrift",
+      "file": "benchmarks/correctness/realworld/rw_contractdrift_py.py",
+      "line": 3,
+      "type": "unsafe-deserialization",
+      "severity": "HIGH",
+      "description": "pickle.loads on network input is arbitrary code execution by design; exploited in the wild in ML model hubs.",
+      "evidence": {
+        "kind": "advisory",
+        "ref": "CWE-502 Deserialization of Untrusted Data",
+        "url": "https://cwe.mitre.org/data/definitions/502.html"
+      },
+      "language": "python",
+      "code": "obj = pickle.loads(request_body)"
+    },
+    {
+      "id": "rw-py-08",
+      "engine": "contractdrift",
+      "file": "benchmarks/correctness/realworld/rw_contractdrift_py.py",
+      "line": 4,
+      "type": "eval-injection",
+      "severity": "HIGH",
+      "description": "eval on user input runs arbitrary Python; classic RCE sink.",
+      "evidence": {
+        "kind": "advisory",
+        "ref": "CWE-95 Improper Neutralization of Directives in Dynamically Evaluated Code (Eval Injection)",
+        "url": "https://cwe.mitre.org/data/definitions/95.html"
+      },
+      "language": "python",
+      "code": "result = eval(user_input)"
+    },
+    {
+      "id": "rw-py-09",
+      "engine": "contractdrift",
+      "file": "benchmarks/correctness/realworld/rw_contractdrift_py.py",
+      "line": 5,
+      "type": "sql-injection",
+      "severity": "HIGH",
+      "description": "Untrusted input passed to QuerySet.order_by bypasses column validation and injects SQL (Django <3.1.13/3.2.5).",
+      "evidence": {
+        "kind": "cve",
+        "ref": "CVE-2021-35042",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-35042"
+      },
+      "language": "python",
+      "code": "qs = Entry.objects.order_by(sort_param)"
+    },
+    {
+      "id": "rw-py-10",
+      "engine": "contractdrift",
+      "file": "benchmarks/correctness/realworld/rw_contractdrift_py.py",
+      "line": 6,
+      "type": "template-injection",
+      "severity": "MED",
+      "description": "User-controlled keys through Jinja xmlattr filter break out of attributes and inject XSS (Jinja <3.1.4).",
+      "evidence": {
+        "kind": "cve",
+        "ref": "CVE-2024-34064 / GHSA-h75v-3vvj-5mfj",
+        "url": "https://github.com/pallets/jinja/security/advisories/GHSA-h75v-3vvj-5mfj"
+      },
+      "language": "python",
+      "code": "html = env.from_string('<div {{ attrs|xmlattr }}>').render(attrs=user_supplied_dict)"
+    },
+    {
+      "id": "rw-py-11",
+      "engine": "contractdrift",
+      "file": "benchmarks/correctness/realworld/rw_contractdrift_py.py",
+      "line": 7,
+      "type": "crlf-injection",
+      "severity": "MED",
+      "description": "Attacker-controlled URL parameter enables CRLF header injection in urllib (fixed across 3.7.x/2.7.x line).",
+      "evidence": {
+        "kind": "cve",
+        "ref": "CVE-2019-9740",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-9740"
+      },
+      "language": "python",
+      "code": "urllib.request.urlopen(\"http://example.com/?q=\" + user_input)"
+    },
+    {
+      "id": "rw-py-12",
+      "engine": "kepler",
+      "file": "benchmarks/correctness/realworld/rw_kepler_py.py",
+      "line": 2,
+      "type": "mutable-default",
+      "severity": "HIGH",
+      "description": "Mutable default list shared across calls; state leaks between invocations. Python tutorial documents the trap.",
+      "evidence": {
+        "kind": "advisory",
+        "ref": "Python Tutorial 4.8.1 Default Argument Values",
+        "url": "https://docs.python.org/3/tutorial/controlflow.html"
+      },
+      "language": "python",
+      "code": "def append_item(item, items=[]):"
+    },
+    {
+      "id": "rw-py-13",
+      "engine": "kepler",
+      "file": "benchmarks/correctness/realworld/rw_kepler_py.py",
+      "line": 7,
+      "type": "bare-except",
+      "severity": "HIGH",
+      "description": "Bare except swallows KeyboardInterrupt/SystemExit and every error, blinding operators.",
+      "evidence": {
+        "kind": "advisory",
+        "ref": "CWE-396 Declaration of Catch for Generic Exception",
+        "url": "https://cwe.mitre.org/data/definitions/396.html"
+      },
+      "language": "python",
+      "code": "except:"
+    },
+    {
+      "id": "rw-py-14",
+      "engine": "kepler",
+      "file": "benchmarks/correctness/realworld/rw_kepler_py.py",
+      "line": 8,
+      "type": "swallowed-error",
+      "severity": "MED",
+      "description": "Empty handler discards the exception with no log, metric, or re-raise; failures go silent.",
+      "evidence": {
+        "kind": "advisory",
+        "ref": "CWE-754 Improper Check for Unusual or Exceptional Conditions",
+        "url": "https://cwe.mitre.org/data/definitions/754.html"
+      },
+      "language": "python",
+      "code": "    pass"
+    },
+    {
+      "id": "rw-py-15",
+      "engine": "kepler",
+      "file": "benchmarks/correctness/realworld/rw_kepler_py.py",
+      "line": 9,
+      "type": "nan-compare",
+      "severity": "HIGH",
+      "description": "NaN never equals itself; guard is dead and bad-sensor values flow downstream. math.isnan is the fix.",
+      "evidence": {
+        "kind": "advisory",
+        "ref": "Python docs math.isnan",
+        "url": "https://docs.python.org/3/library/math.html"
+      },
+      "language": "python",
+      "code": "if reading == float(\"nan\"):"
+    },
+    {
+      "id": "rw-py-16",
+      "engine": "kepler",
+      "file": "benchmarks/correctness/realworld/rw_kepler_py.py",
+      "line": 12,
+      "type": "off-by-one",
+      "severity": "HIGH",
+      "description": "Fencepost: iterates one past the end, IndexError or garbage aggregate.",
+      "evidence": {
+        "kind": "advisory",
+        "ref": "CWE-193 Off-by-one Error",
+        "url": "https://cwe.mitre.org/data/definitions/193.html"
+      },
+      "language": "python",
+      "code": "for i in range(len(rows) + 1):"
+    },
+    {
+      "id": "rw-py-17",
+      "engine": "concurrency",
+      "file": "benchmarks/correctness/realworld/rw_concurrency_py.py",
+      "line": 2,
+      "type": "check-then-act-race",
+      "severity": "MED",
+      "description": "Check-then-act on shared cache without a lock; duplicate expensive loads and torn writes under threads.",
+      "evidence": {
+        "kind": "advisory",
+        "ref": "CWE-367 Time-of-check Time-of-use (TOCTOU) Race Condition",
+        "url": "https://cwe.mitre.org/data/definitions/367.html"
+      },
+      "language": "python",
+      "code": "if key not in shared_cache:"
+    },
+    {
+      "id": "rw-py-18",
+      "engine": "concurrency",
+      "file": "benchmarks/correctness/realworld/rw_concurrency_py.py",
+      "line": 4,
+      "type": "unawaited-coroutine",
+      "severity": "MED",
+      "description": "Coroutine never awaited inside async worker; sleep never happens and ordering assumptions break.",
+      "evidence": {
+        "kind": "advisory",
+        "ref": "Python docs asyncio Coroutines and Tasks",
+        "url": "https://docs.python.org/3/library/asyncio-task.html"
+      },
+      "language": "python",
+      "code": "asyncio.sleep(2)"
+    },
+    {
+      "id": "rw-py-19",
+      "engine": "concurrency",
+      "file": "benchmarks/correctness/realworld/rw_concurrency_py.py",
+      "line": 5,
+      "type": "unsynchronized-access",
+      "severity": "MED",
+      "description": "Unsynchronized read-modify-write on shared counter across threads; increments silently lost.",
+      "evidence": {
+        "kind": "advisory",
+        "ref": "CWE-362 Concurrent Execution using Shared Resource with Improper Synchronization",
+        "url": "https://cwe.mitre.org/data/definitions/362.html"
+      },
+      "language": "python",
+      "code": "counter[0] += 1"
+    },
+    {
+      "id": "rw-py-20",
+      "engine": "concurrency",
+      "file": "benchmarks/correctness/realworld/rw_concurrency_py.py",
+      "line": 6,
+      "type": "blocking-in-async",
+      "severity": "MED",
+      "description": "Blocking sleep inside async context stalls the whole event loop; asyncio.sleep required.",
+      "evidence": {
+        "kind": "advisory",
+        "ref": "Python docs asyncio event loop",
+        "url": "https://docs.python.org/3/library/asyncio-eventloop.html"
+      },
+      "language": "python",
+      "code": "time.sleep(5)"
+    },
+    {
+      "id": "rw-py-21",
+      "engine": "resourceleak",
+      "file": "benchmarks/correctness/realworld/rw_resourceleak_py.py",
+      "line": 2,
+      "type": "unclosed-resource",
+      "severity": "MED",
+      "description": "File opened without with/close; descriptor leaks on every exception path.",
+      "evidence": {
+        "kind": "advisory",
+        "ref": "CWE-775 Missing Release of File Descriptor or Handle after Effective Lifetime",
+        "url": "https://cwe.mitre.org/data/definitions/775.html"
+      },
+      "language": "python",
+      "code": "fh = open(\"/var/log/app.log\")"
+    },
+    {
+      "id": "rw-py-22",
+      "engine": "resourceleak",
+      "file": "benchmarks/correctness/realworld/rw_resourceleak_py.py",
+      "line": 4,
+      "type": "unclosed-resource",
+      "severity": "MED",
+      "description": "Socket never closed; fd and connection-table slots leak under retry loops.",
+      "evidence": {
+        "kind": "advisory",
+        "ref": "CWE-775 Missing Release of File Descriptor or Handle after Effective Lifetime",
+        "url": "https://cwe.mitre.org/data/definitions/775.html"
+      },
+      "language": "python",
+      "code": "sock = socket.create_connection((host, port))"
+    },
+    {
+      "id": "rw-py-23",
+      "engine": "resourceleak",
+      "file": "benchmarks/correctness/realworld/rw_resourceleak_py.py",
+      "line": 6,
+      "type": "path-traversal",
+      "severity": "HIGH",
+      "description": "Unsanitized extractall allows ../ path traversal to overwrite arbitrary files; 350k+ projects affected.",
+      "evidence": {
+        "kind": "cve",
+        "ref": "CVE-2007-4559",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2007-4559"
+      },
+      "language": "python",
+      "code": "tarfile.open(upload_path).extractall(\"/srv/data\")"
+    },
+    {
+      "id": "rw-py-24",
+      "engine": "cost",
+      "file": "benchmarks/correctness/realworld/rw_resourceleak_py.py",
+      "line": 7,
+      "type": "unbounded-growth",
+      "severity": "MED",
+      "description": "Unbounded dict cache grows forever per user; slow memory exhaustion under load.",
+      "evidence": {
+        "kind": "advisory",
+        "ref": "CWE-770 Allocation of Resources Without Limits or Throttling",
+        "url": "https://cwe.mitre.org/data/definitions/770.html"
+      },
+      "language": "python",
+      "code": "CACHE[user_id] = full_response"
+    },
+    {
+      "id": "rw-py-25",
+      "engine": "clockassumption",
+      "file": "benchmarks/correctness/realworld/rw_clock_cost_test_py.py",
+      "line": 2,
+      "type": "wall-clock-expiry",
+      "severity": "MED",
+      "description": "Wall-clock expiry breaks across NTP steps and DST; monotonic clock required for durations.",
+      "evidence": {
+        "kind": "advisory",
+        "ref": "Python docs time.monotonic",
+        "url": "https://docs.python.org/3/library/time.html"
+      },
+      "language": "python",
+      "code": "if time.time() - issued_at > 3600:"
+    },
+    {
+      "id": "rw-py-26",
+      "engine": "clockassumption",
+      "file": "benchmarks/correctness/realworld/rw_clock_cost_test_py.py",
+      "line": 4,
+      "type": "naive-datetime-compare",
+      "severity": "MED",
+      "description": "Naive local now compared against aware UTC expiry; wrong by the UTC offset, flips sign of the check.",
+      "evidence": {
+        "kind": "advisory",
+        "ref": "Python docs Aware and Naive Objects",
+        "url": "https://docs.python.org/3/library/datetime.html"
+      },
+      "language": "python",
+      "code": "if datetime.now() > expires_utc:"
+    },
+    {
+      "id": "rw-py-27",
+      "engine": "testintegrity",
+      "file": "benchmarks/correctness/realworld/rw_clock_cost_test_py.py",
+      "line": 6,
+      "type": "tautological-assert",
+      "severity": "MED",
+      "description": "Tautological assertion always passes; test certifies nothing and masks regressions.",
+      "evidence": {
+        "kind": "advisory",
+        "ref": "CWE-571 Expression is Always True",
+        "url": "https://cwe.mitre.org/data/definitions/571.html"
+      },
+      "language": "python",
+      "code": "assert result == result"
+    }
+  ]
+}

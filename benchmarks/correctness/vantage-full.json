@@ -1,0 +1,220 @@
+{
+ "findings": [
+  {
+   "file": "benchmarks/correctness/realworld/js/rw-kepler.js",
+   "line": 10,
+   "type": "prototype-pollution",
+   "description": "[NEBULA] Computed-key assignment with parameter-derived key 'key' and no full __proto__/constructor/prototype guard — prototype pollution"
+  },
+  {
+   "file": "benchmarks/correctness/realworld/js/rw-kepler.js",
+   "line": 12,
+   "type": "prototype-pollution",
+   "description": "[NEBULA] Computed-key assignment with parameter-derived key 'key' and no full __proto__/constructor/prototype guard — prototype pollution"
+  },
+  {
+   "file": "benchmarks/correctness/realworld/js/rw-kepler.js",
+   "line": 19,
+   "type": "prototype-pollution",
+   "description": "[NEBULA] Computed-key assignment with parameter-derived key 'key' and no full __proto__/constructor/prototype guard — prototype pollution"
+  },
+  {
+   "file": "benchmarks/correctness/realworld/js/rw-kepler.js",
+   "line": 38,
+   "type": "prototype-pollution",
+   "description": "[NEBULA] Computed-key assignment with parameter-derived key 'keys' and no full __proto__/constructor/prototype guard — prototype pollution"
+  },
+  {
+   "file": "benchmarks/correctness/realworld/js/rw-kepler.js",
+   "line": 46,
+   "type": "prototype-pollution",
+   "description": "[NEBULA] Computed-key assignment with parameter-derived key 'key' and no full __proto__/constructor/prototype guard — prototype pollution"
+  },
+  {
+   "file": "benchmarks/correctness/realworld/js/rw-kepler.js",
+   "line": 52,
+   "type": "prototype-pollution",
+   "description": "[NEBULA] Computed-key assignment with parameter-derived key 'taskName' and no full __proto__/constructor/prototype guard — prototype pollution"
+  },
+  {
+   "file": "benchmarks/correctness/realworld/js/rw-kepler.js",
+   "line": 68,
+   "type": "prototype-pollution",
+   "description": "[NEBULA] Computed-key assignment with parameter-derived key 'key' and no full __proto__/constructor/prototype guard — prototype pollution"
+  },
+  {
+   "file": "benchmarks/correctness/realworld/js/rw-kepler.js",
+   "line": 18,
+   "type": "check-then-act",
+   "description": "Guard-then-mutate on 'obj' is not atomic — interleaved executions can both pass the check and both act"
+  },
+  {
+   "file": "benchmarks/correctness/realworld/js/rw-concurrency.js",
+   "line": 7,
+   "type": "prototype-pollution",
+   "description": "[NEBULA] Computed-key assignment with parameter-derived key 'cls' and no full __proto__/constructor/prototype guard — prototype pollution"
+  },
+  {
+   "file": "benchmarks/correctness/realworld/js/rw-privacy.js",
+   "line": 21,
+   "type": "credential-leak",
+   "description": "Redirect sanitizer strips authorization but never proxy-authorization — proxy credentials leak cross-origin"
+  },
+  {
+   "file": "benchmarks/correctness/realworld/js/rw-privacy.js",
+   "line": 27,
+   "type": "xss",
+   "description": "Non-literal value assigned to innerHTML — DOM XSS sink"
+  },
+  {
+   "file": "benchmarks/correctness/realworld/js/rw-cost.js",
+   "line": 5,
+   "type": "redos",
+   "description": "Regex with nested quantifiers — evil-pattern ReDoS on crafted input"
+  },
+  {
+   "file": "benchmarks/correctness/realworld/js/rw-cost.js",
+   "line": 17,
+   "type": "redos",
+   "description": "new RegExp() with non-literal argument — potential ReDoS if input is user-controlled"
+  },
+  {
+   "file": "benchmarks/correctness/realworld/js/rw-cost.js",
+   "line": 21,
+   "type": "redos",
+   "description": "Regex with nested quantifiers — evil-pattern ReDoS on crafted input"
+  },
+  {
+   "file": "benchmarks/correctness/realworld/js/rw-cost.js",
+   "line": 27,
+   "type": "redos",
+   "description": "Regex with nested quantifiers — evil-pattern ReDoS on crafted input"
+  },
+  {
+   "file": "benchmarks/correctness/realworld/js/rw-resourceleak.js",
+   "line": 5,
+   "type": "listener-leak",
+   "description": "Listener is added but never removed — the emitter pins the callback and its closure"
+  },
+  {
+   "file": "benchmarks/correctness/realworld/js/rw-resourceleak.js",
+   "line": 11,
+   "type": "listener-leak",
+   "description": "Listener is added but never removed — the emitter pins the callback and its closure"
+  },
+  {
+   "file": "benchmarks/correctness/realworld/rw_kepler_py.py",
+   "line": 7,
+   "type": "swallowed-error",
+   "description": "Exception handler body is pass — the failure is acknowledged nowhere"
+  },
+  {
+   "file": "benchmarks/correctness/realworld/rw_kepler_py.py",
+   "line": 2,
+   "type": "mutable-default",
+   "description": "Mutable default argument is shared across calls — state leaks from one call into the next"
+  },
+  {
+   "file": "benchmarks/correctness/realworld/rw_kepler_py.py",
+   "line": 7,
+   "type": "bare-except",
+   "description": "Bare except with pass buries every error including KeyboardInterrupt and MemoryError"
+  },
+  {
+   "file": "benchmarks/correctness/realworld/rw_concurrency_py.py",
+   "line": 2,
+   "type": "check-then-act",
+   "description": "Guard-then-store on 'shared_cache' is not atomic — threads can both pass the check and both store"
+  },
+  {
+   "file": "benchmarks/correctness/realworld/rw_concurrency_py.py",
+   "line": 4,
+   "type": "missing-await",
+   "description": "Asyncio call floats without await — the coroutine never runs to completion on this path"
+  },
+  {
+   "file": "benchmarks/correctness/realworld/rw_privacy_py.py",
+   "line": 2,
+   "type": "hardcoded-secret",
+   "description": "Hardcoded secret/key/token value — sensitive credential in source"
+  },
+  {
+   "file": "benchmarks/correctness/realworld/rw_privacy_py.py",
+   "line": 4,
+   "type": "tls-verify-disabled",
+   "description": "[NEBULA] TLS certificate verification disabled (verify=False) — man-in-the-middle (CWE-295)"
+  },
+  {
+   "file": "benchmarks/correctness/realworld/rw_privacy_py.py",
+   "line": 5,
+   "type": "weak-hash",
+   "description": "[NEBULA] Weak hash algorithm (md5/sha1) — weakhash (CWE-328)"
+  },
+  {
+   "file": "benchmarks/correctness/realworld/rw_privacy_py.py",
+   "line": 6,
+   "type": "insecure-random",
+   "description": "[NEBULA] Python random.* used for a token/id — weak PRNG / weakrand (CWE-330)"
+  },
+  {
+   "file": "benchmarks/correctness/realworld/rw_clock_cost_test_py.py",
+   "line": 4,
+   "type": "tz-naive-datetime",
+   "description": "Timezone-naive datetime.now() — arithmetic breaks across DST transitions and server timezone moves"
+  },
+  {
+   "file": "benchmarks/correctness/realworld/rw_contractdrift_py.py",
+   "line": 3,
+   "type": "unsafe-deserialization",
+   "description": "pickle.loads() on non-literal input — arbitrary code execution via __reduce__"
+  },
+  {
+   "file": "benchmarks/correctness/realworld/rw_contractdrift_py.py",
+   "line": 4,
+   "type": "eval-injection",
+   "description": "eval() on user-controlled input — arbitrary code execution"
+  },
+  {
+   "file": "benchmarks/correctness/realworld/rw_contractdrift_py.py",
+   "line": 5,
+   "type": "sql-injection",
+   "description": "QuerySet.order_by() on non-literal input — column validation bypass, SQL injection"
+  },
+  {
+   "file": "benchmarks/correctness/realworld/rw_contractdrift_py.py",
+   "line": 7,
+   "type": "injection",
+   "description": "[NEBULA] Cleartext HTTP (http://) — cleartext transmit (CWE-319)"
+  },
+  {
+   "file": "benchmarks/correctness/realworld/rw_contractdrift_py.py",
+   "line": 2,
+   "type": "unsafe-deserialization",
+   "description": "[NEBULA] yaml.UnsafeLoader / pickle.loads — insecure deserialization (CWE-502)"
+  },
+  {
+   "file": "benchmarks/correctness/realworld/rw_contractdrift_py.py",
+   "line": 2,
+   "type": "open-leak",
+   "description": "open() without a with-block or close() — the file descriptor leaks on every call"
+  },
+  {
+   "file": "benchmarks/correctness/realworld/rw_resourceleak_py.py",
+   "line": 7,
+   "type": "shared-mutation",
+   "description": "Unsynchronized mutation of shared 'CACHE' — threads interleave here without a lock"
+  },
+  {
+   "file": "benchmarks/correctness/realworld/rw_resourceleak_py.py",
+   "line": 2,
+   "type": "open-leak",
+   "description": "open() without a with-block or close() — the file descriptor leaks on every call"
+  },
+  {
+   "file": "benchmarks/correctness/realworld/rw_resourceleak_py.py",
+   "line": 6,
+   "type": "open-leak",
+   "description": "open() without a with-block or close() — the file descriptor leaks on every call"
+  }
+ ]
+}

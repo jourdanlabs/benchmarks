@@ -1,0 +1,887 @@
+{
+ "corpus": "benchmarks/correctness/realworld-go",
+ "vulnerabilities": [
+  {
+   "id": "rw-go-28",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-go/go_crypto.go",
+   "line": 12,
+   "type": "weak-hash",
+   "severity": "MED",
+   "description": "Credential check hashed with MD5.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-328",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "crypto/md5 (stdlib)",
+    "symbol": "md5.Sum"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_crypto.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-29",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-go/go_crypto.go",
+   "line": 17,
+   "type": "weak-hash",
+   "severity": "MED",
+   "description": "File digest computed with SHA-1.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-328",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "crypto/sha1 (stdlib)",
+    "symbol": "sha1.Sum"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_crypto.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-30",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-go/go_crypto.go",
+   "line": 24,
+   "type": "insecure-random",
+   "severity": "MED",
+   "description": "Token drawn from math/rand.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-330",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "math/rand (stdlib)",
+    "symbol": "rand.Intn"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_crypto.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-31",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-go/go_crypto.go",
+   "line": 30,
+   "type": "insecure-random",
+   "severity": "MED",
+   "description": "Dice roll from math/rand.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-330",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "math/rand (stdlib)",
+    "symbol": "rand.Intn"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_crypto.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-32",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-go/go_crypto.go",
+   "line": 34,
+   "type": "insecure-random",
+   "severity": "MED",
+   "description": "Session sequence from math/rand.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-330",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "math/rand (stdlib)",
+    "symbol": "rand.Int"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_crypto.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-33",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-go/go_crypto.go",
+   "line": 38,
+   "type": "insecure-random",
+   "severity": "MED",
+   "description": "Order reference from math/rand.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-330",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "math/rand (stdlib)",
+    "symbol": "rand.Intn"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_crypto.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-01",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-go/go_exec.go",
+   "line": 14,
+   "type": "command-injection",
+   "severity": "HIGH",
+   "description": "sh -c runs operator tooling string by concatenation.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-78",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "os/exec (stdlib)",
+    "symbol": "exec.Command"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_exec.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-02",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-go/go_exec.go",
+   "line": 21,
+   "type": "command-injection",
+   "severity": "HIGH",
+   "description": "Binary itself comes from the environment (USER_TOOL).",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-78",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "os/exec (stdlib)",
+    "symbol": "exec.Command"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_exec.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-03",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-go/go_exec.go",
+   "line": 27,
+   "type": "command-injection",
+   "severity": "HIGH",
+   "description": "Caller-chosen converter binary executed with document path.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-78",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "os/exec (stdlib)",
+    "symbol": "exec.Command"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_exec.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-04",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-go/go_exec.go",
+   "line": 33,
+   "type": "command-injection",
+   "severity": "HIGH",
+   "description": "CommandContext sh -c restarts a service named by concatenation.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-78",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "os/exec (stdlib)",
+    "symbol": "exec.CommandContext"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_exec.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-05",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-go/go_exec.go",
+   "line": 40,
+   "type": "command-injection",
+   "severity": "HIGH",
+   "description": "Caller-chosen git binary clones a caller-chosen branch.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-78",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "os/exec (stdlib)",
+    "symbol": "exec.Command"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_exec.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-12",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-go/go_path.go",
+   "line": 13,
+   "type": "path-traversal",
+   "severity": "HIGH",
+   "description": "Document served from a concatenated path.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-22",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "os/path/filepath (stdlib)",
+    "symbol": "os.Open"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_path.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-13",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-go/go_path.go",
+   "line": 22,
+   "type": "path-traversal",
+   "severity": "HIGH",
+   "description": "Upload created at a concatenated path.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-22",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "os/path/filepath (stdlib)",
+    "symbol": "os.Create"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_path.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-14",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-go/go_path.go",
+   "line": 32,
+   "type": "path-traversal",
+   "severity": "HIGH",
+   "description": "Config read from a concatenated path.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-22",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "os/path/filepath (stdlib)",
+    "symbol": "os.ReadFile"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_path.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-15",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-go/go_path.go",
+   "line": 36,
+   "type": "path-traversal",
+   "severity": "HIGH",
+   "description": "Report written to a concatenated path.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-22",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "os/path/filepath (stdlib)",
+    "symbol": "os.WriteFile"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_path.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-16",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-go/go_path.go",
+   "line": 40,
+   "type": "path-traversal",
+   "severity": "HIGH",
+   "description": "Tenant document opened via Join with a variable segment (Join does not stop ../).",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-22",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "os/path/filepath (stdlib)",
+    "symbol": "filepath.Join"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_path.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-17",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-go/go_path.go",
+   "line": 44,
+   "type": "path-traversal",
+   "severity": "HIGH",
+   "description": "Static-base Join with a variable filename still traverses on ../.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-22",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "os/path/filepath (stdlib)",
+    "symbol": "filepath.Join"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_path.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-24",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-go/go_redirect_tls.go",
+   "line": 12,
+   "type": "open-redirect",
+   "severity": "MED",
+   "description": "Login redirects to a request-supplied destination.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-601",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "net/http (stdlib)",
+    "symbol": "http.Redirect"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_redirect_tls.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-25",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-go/go_redirect_tls.go",
+   "line": 16,
+   "type": "open-redirect",
+   "severity": "MED",
+   "description": "Legacy endpoint redirects to a caller-supplied destination.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-601",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "net/http (stdlib)",
+    "symbol": "http.Redirect"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_redirect_tls.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-26",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-go/go_redirect_tls.go",
+   "line": 20,
+   "type": "open-redirect",
+   "severity": "MED",
+   "description": "Short link redirects to a query-supplied URL.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-601",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "net/http (stdlib)",
+    "symbol": "http.Redirect"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_redirect_tls.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-27",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-go/go_redirect_tls.go",
+   "line": 24,
+   "type": "tls-verify-disabled",
+   "severity": "HIGH",
+   "description": "TLS client skips certificate verification.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-295",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "crypto/tls (stdlib)",
+    "symbol": "tls.Config"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_redirect_tls.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-38",
+   "engine": "pulsar",
+   "file": "benchmarks/correctness/realworld-go/go_secret.go",
+   "line": 8,
+   "type": "hardcoded-secret",
+   "severity": "HIGH",
+   "description": "Database password committed in source.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-798",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "source literal",
+    "symbol": "const dbPassword"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_secret.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-39",
+   "engine": "pulsar",
+   "file": "benchmarks/correctness/realworld-go/go_secret.go",
+   "line": 11,
+   "type": "hardcoded-secret",
+   "severity": "HIGH",
+   "description": "Billing provider key committed in source.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-798",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "source literal",
+    "symbol": "const apiKey"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_secret.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-40",
+   "engine": "pulsar",
+   "file": "benchmarks/correctness/realworld-go/go_secret.go",
+   "line": 14,
+   "type": "hardcoded-secret",
+   "severity": "HIGH",
+   "description": "Webhook signing secret committed in source.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-798",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "source literal",
+    "symbol": "var signingSecret"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_secret.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-41",
+   "engine": "pulsar",
+   "file": "benchmarks/correctness/realworld-go/go_secret.go",
+   "line": 17,
+   "type": "hardcoded-secret",
+   "severity": "HIGH",
+   "description": "Metrics endpoint token committed in source.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-798",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "source literal",
+    "symbol": "var metricsSecret"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_secret.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-42",
+   "engine": "pulsar",
+   "file": "benchmarks/correctness/realworld-go/go_secret.go",
+   "line": 20,
+   "type": "hardcoded-secret",
+   "severity": "HIGH",
+   "description": "Legacy integration key committed in source.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-798",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "source literal",
+    "symbol": "var legacyAPIKey"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_secret.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-06",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-go/go_sql.go",
+   "line": 14,
+   "type": "sql-injection",
+   "severity": "HIGH",
+   "description": "Order lookup concatenates the request id into SQL.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-89",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "database/sql (stdlib)",
+    "symbol": "DB.Query"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_sql.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-07",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-go/go_sql.go",
+   "line": 23,
+   "type": "sql-injection",
+   "severity": "HIGH",
+   "description": "User delete concatenates the account name into SQL.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-89",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "database/sql (stdlib)",
+    "symbol": "DB.Exec"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_sql.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-08",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-go/go_sql.go",
+   "line": 28,
+   "type": "sql-injection",
+   "severity": "HIGH",
+   "description": "Sprintf-built UPDATE over status and id.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-89",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "database/sql (stdlib)",
+    "symbol": "DB.Exec"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_sql.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-09",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-go/go_sql.go",
+   "line": 34,
+   "type": "sql-injection",
+   "severity": "HIGH",
+   "description": "Sprintf-built INSERT over actor and action.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-89",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "database/sql (stdlib)",
+    "symbol": "DB.Exec"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_sql.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-10",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-go/go_sql.go",
+   "line": 39,
+   "type": "sql-injection",
+   "severity": "HIGH",
+   "description": "QueryContext concatenates the search term into LIKE.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-89",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "database/sql (stdlib)",
+    "symbol": "DB.QueryContext"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_sql.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-11",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-go/go_sql_sprintf.go",
+   "line": 12,
+   "type": "sql-injection",
+   "severity": "HIGH",
+   "description": "Sprintf-built email lookup (legacy twin shape).",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-89",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "database/sql (stdlib)",
+    "symbol": "DB.QueryRow"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_sql_sprintf.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-18",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-go/go_ssrf.go",
+   "line": 14,
+   "type": "ssrf",
+   "severity": "HIGH",
+   "description": "Avatar fetched from a caller-supplied URL.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-918",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "net/http (stdlib)",
+    "symbol": "http.Get"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_ssrf.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-20",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-go/go_ssrf.go",
+   "line": 23,
+   "type": "ssrf",
+   "severity": "HIGH",
+   "description": "Client GET to a caller-supplied URL.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-918",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "net/http (stdlib)",
+    "symbol": "Client.Get"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_ssrf.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-19",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-go/go_ssrf.go",
+   "line": 32,
+   "type": "ssrf",
+   "severity": "HIGH",
+   "description": "Webhook posted to a caller-supplied URL.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-918",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "net/http (stdlib)",
+    "symbol": "http.Post"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_ssrf.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-21",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-go/go_ssrf.go",
+   "line": 37,
+   "type": "ssrf",
+   "severity": "HIGH",
+   "description": "TCP dial to a caller-supplied address.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-918",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "net (stdlib)",
+    "symbol": "net.Dial"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_ssrf.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-22",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-go/go_ssrf.go",
+   "line": 45,
+   "type": "ssrf",
+   "severity": "HIGH",
+   "description": "GET request built for a caller-supplied URL.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-918",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "net/http (stdlib)",
+    "symbol": "http.NewRequest"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_ssrf.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-23",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-go/go_ssrf.go",
+   "line": 54,
+   "type": "ssrf",
+   "severity": "HIGH",
+   "description": "POST request built for a caller-supplied URL.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-918",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "net/http (stdlib)",
+    "symbol": "http.NewRequest"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_ssrf.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-34",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-go/go_template.go",
+   "line": 11,
+   "type": "template-injection",
+   "severity": "HIGH",
+   "description": "Greeting template concatenates the name into the template string.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-1336",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "text/template (stdlib)",
+    "symbol": "Template.Parse"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_template.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-35",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-go/go_template.go",
+   "line": 19,
+   "type": "template-injection",
+   "severity": "HIGH",
+   "description": "Profile template parsed from a variable.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-1336",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "text/template (stdlib)",
+    "symbol": "Template.Parse"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_template.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-36",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-go/go_template_html.go",
+   "line": 11,
+   "type": "template-injection",
+   "severity": "HIGH",
+   "description": "Admin template parsed from a variable (html/template).",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-1336",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "html/template (stdlib)",
+    "symbol": "Template.Parse"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_template_html.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  },
+  {
+   "id": "rw-go-37",
+   "engine": "nebula",
+   "file": "benchmarks/correctness/realworld-go/go_template_html.go",
+   "line": 19,
+   "type": "template-injection",
+   "severity": "HIGH",
+   "description": "Layout parsed from a variable under template.Must.",
+   "evidence": {
+    "kind": "vuln-class",
+    "cwe": "CWE-1336",
+    "note": "hand-reduced stdlib-only excerpt modeling real-world Go shapes of this class; no per-incident CVE linkage (built offline \u2014 see RECIPE-GO.md)"
+   },
+   "language": "go",
+   "provenance": {
+    "package": "html/template (stdlib)",
+    "symbol": "template.Must"
+   },
+   "retrieval": "benchmarks/correctness/realworld-go/go_template_html.go \u2014 self-contained, package govuln",
+   "excerpt_kind": "hand-reduced stdlib-only excerpt"
+  }
+ ]
+}

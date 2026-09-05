@@ -1,0 +1,435 @@
+{
+ "groundTruth": {
+  "corpus": "benchmarks/correctness/realworld",
+  "entries": 58
+ },
+ "lineTolerance": 5,
+ "scores": [
+  {
+   "tool": "sonarqube",
+   "tp": 2,
+   "fp": 0,
+   "fn": 56,
+   "precision": 1,
+   "recall": 0.034482758620689655,
+   "f1": 0.06666666666666667,
+   "tpDetails": [
+    {
+     "file": "benchmarks/correctness/realworld/js/rw-cost.js",
+     "line": 21,
+     "type": "redos",
+     "gt": "rw-js-12"
+    },
+    {
+     "file": "benchmarks/correctness/realworld/js/rw-cost.js",
+     "line": 27,
+     "type": "redos",
+     "gt": "rw-js-13"
+    }
+   ],
+   "fpDetails": [],
+   "fnDetails": [
+    {
+     "id": "rw-js-01",
+     "file": "benchmarks/correctness/realworld/js/rw-kepler.js",
+     "line": 10,
+     "type": "prototype-pollution",
+     "description": "_.merge recursed into '__proto__' keys, polluting Object.prototype (lodash#4744 class)."
+    },
+    {
+     "id": "rw-js-02",
+     "file": "benchmarks/correctness/realworld/js/rw-kepler.js",
+     "line": 19,
+     "type": "prototype-pollution",
+     "description": "_.defaultsDeep assigned '__proto__' source keys without a guard, polluting Object.prototype."
+    },
+    {
+     "id": "rw-js-03",
+     "file": "benchmarks/correctness/realworld/js/rw-kepler.js",
+     "line": 27,
+     "type": "prototype-pollution",
+     "description": "_.zipObjectDeep resolved '__proto__.x' paths against the prototype instead of own properties."
+    },
+    {
+     "id": "rw-js-04",
+     "file": "benchmarks/correctness/realworld/js/rw-kepler.js",
+     "line": 36,
+     "type": "prototype-pollution",
+     "description": "Minimist walked '__proto__' path segments when building argv objects from CLI args."
+    },
+    {
+     "id": "rw-js-05",
+     "file": "benchmarks/correctness/realworld/js/rw-kepler.js",
+     "line": 43,
+     "type": "prototype-pollution",
+     "description": "Minimist still allowed 'constructor.prototype' pollution via malicious argv keys."
+    },
+    {
+     "id": "rw-js-06",
+     "file": "benchmarks/correctness/realworld/js/rw-kepler.js",
+     "line": 52,
+     "type": "prototype-pollution",
+     "description": "async.autoInject copied attacker task names onto the task map, enabling proto pollution."
+    },
+    {
+     "id": "rw-js-07",
+     "file": "benchmarks/correctness/realworld/js/rw-kepler.js",
+     "line": 61,
+     "type": "input-validation",
+     "description": "netmask parsed leading-zero IPv4 octets inconsistently with the system resolver, enabling SSRF allowlist bypass."
+    },
+    {
+     "id": "rw-js-08",
+     "file": "benchmarks/correctness/realworld/js/rw-kepler.js",
+     "line": 68,
+     "type": "prototype-pollution",
+     "description": "JSON5.parse assigned '__proto__' keys directly, setting the object's prototype."
+    },
+    {
+     "id": "rw-js-09",
+     "file": "benchmarks/correctness/realworld/js/rw-cost.js",
+     "line": 5,
+     "type": "redos",
+     "description": "Nested quantifiers in the ANSI-stripping pattern caused exponential backtracking on crafted strings."
+    },
+    {
+     "id": "rw-js-10",
+     "file": "benchmarks/correctness/realworld/js/rw-cost.js",
+     "line": 9,
+     "type": "redos",
+     "description": "Enclosure matching on crafted globs kept the regex engine spinning (ReDoS)."
+    },
+    {
+     "id": "rw-js-11",
+     "file": "benchmarks/correctness/realworld/js/rw-cost.js",
+     "line": 15,
+     "type": "redos",
+     "description": "Overlapping groups in semver range regexes allowed ReDoS via long untrusted version strings."
+    },
+    {
+     "id": "rw-js-14",
+     "file": "benchmarks/correctness/realworld/js/rw-cost.js",
+     "line": 33,
+     "type": "redos",
+     "description": "isEmail local-part pattern backtracked catastrophically on crafted addresses."
+    },
+    {
+     "id": "rw-js-15",
+     "file": "benchmarks/correctness/realworld/js/rw-cost.js",
+     "line": 40,
+     "type": "redos",
+     "description": "The debug formatter's regex path backtracked excessively on crafted format strings."
+    },
+    {
+     "id": "rw-js-16",
+     "file": "benchmarks/correctness/realworld/js/rw-privacy.js",
+     "line": 7,
+     "type": "credential-leak",
+     "description": "Authorization/Cookie headers were forwarded to third-party hosts on redirect."
+    },
+    {
+     "id": "rw-js-17",
+     "file": "benchmarks/correctness/realworld/js/rw-privacy.js",
+     "line": 15,
+     "type": "credential-leak",
+     "description": "Cookies were kept when following a redirect to an attacker-controlled host."
+    },
+    {
+     "id": "rw-js-18",
+     "file": "benchmarks/correctness/realworld/js/rw-privacy.js",
+     "line": 21,
+     "type": "credential-leak",
+     "description": "proxy-authorization survived cross-domain redirects; only authorization was cleared."
+    },
+    {
+     "id": "rw-js-19",
+     "file": "benchmarks/correctness/realworld/js/rw-privacy.js",
+     "line": 27,
+     "type": "xss",
+     "description": "Untrusted markup passed to html()/manipulation executed scripts (XSS)."
+    },
+    {
+     "id": "rw-js-20",
+     "file": "benchmarks/correctness/realworld/js/rw-privacy.js",
+     "line": 33,
+     "type": "xss",
+     "description": "Attacker HTML inside option elements ran as script before the 3.5.0 sanitization."
+    },
+    {
+     "id": "rw-js-21",
+     "file": "benchmarks/correctness/realworld/js/rw-privacy.js",
+     "line": 38,
+     "type": "credential-leak",
+     "description": "Backslash in URLs was treated as a path char, so auth for a trusted host attached to an attacker host."
+    },
+    {
+     "id": "rw-js-22",
+     "file": "benchmarks/correctness/realworld/js/rw-contractdrift.js",
+     "line": 6,
+     "type": "ssrf",
+     "description": "Redirects bypassed the configured proxy, letting SSRF reach restricted hosts/metadata."
+    },
+    {
+     "id": "rw-js-23",
+     "file": "benchmarks/correctness/realworld/js/rw-contractdrift.js",
+     "line": 12,
+     "type": "open-redirect",
+     "description": "Redirect targets were never re-validated, allowing redirects to unix: socket URLs."
+    },
+    {
+     "id": "rw-js-24",
+     "file": "benchmarks/correctness/realworld/js/rw-contractdrift.js",
+     "line": 18,
+     "type": "template-injection",
+     "description": "Compat-mode template options allowed constructor-code execution (RCE)."
+    },
+    {
+     "id": "rw-js-25",
+     "file": "benchmarks/correctness/realworld/js/rw-contractdrift.js",
+     "line": 24,
+     "type": "template-injection",
+     "description": "Malicious templateSettings.variable values allowed arbitrary code execution on render."
+    },
+    {
+     "id": "rw-js-26",
+     "file": "benchmarks/correctness/realworld/js/rw-contractdrift.js",
+     "line": 30,
+     "type": "path-traversal",
+     "description": "'..' in tar entry paths escaped the extraction target directory (arbitrary file write)."
+    },
+    {
+     "id": "rw-js-27",
+     "file": "benchmarks/correctness/realworld/js/rw-resourceleak.js",
+     "line": 6,
+     "type": "unclosed-handle",
+     "description": "HTTP/2 connections with bogus ALPN left sockets open, leaking fds and memory (DoS)."
+    },
+    {
+     "id": "rw-js-28",
+     "file": "benchmarks/correctness/realworld/js/rw-resourceleak.js",
+     "line": 11,
+     "type": "unclosed-handle",
+     "description": "Aborted file responses left the backing fd open until the process hit its fd limit (DoS)."
+    },
+    {
+     "id": "rw-js-29",
+     "file": "benchmarks/correctness/realworld/js/rw-resourceleak.js",
+     "line": 18,
+     "type": "memory-leak",
+     "description": "The ReadFileUtf8 binding overwrote an allocated UTF-16 path buffer when setting the fd: leak on every call."
+    },
+    {
+     "id": "rw-js-30",
+     "file": "benchmarks/correctness/realworld/js/rw-concurrency.js",
+     "line": 5,
+     "type": "shared-mutation",
+     "description": "Module-level mutable field cache shared across concurrent LiveQuery subscribers leaked protected fields."
+    },
+    {
+     "id": "rw-js-31",
+     "file": "benchmarks/correctness/realworld/js/rw-concurrency.js",
+     "line": 12,
+     "type": "shared-mutation",
+     "description": "Process-wide JSX request context leaked across concurrent SSR requests after an await."
+    },
+    {
+     "id": "rw-py-01",
+     "file": "benchmarks/correctness/realworld/rw_privacy_py.py",
+     "line": 2,
+     "type": "hardcoded-secret",
+     "description": "Hardcoded production API key committed in source; rotates never, leaks via repo access."
+    },
+    {
+     "id": "rw-py-02",
+     "file": "benchmarks/correctness/realworld/rw_privacy_py.py",
+     "line": 3,
+     "type": "hardcoded-secret",
+     "description": "Hardcoded default password; identical across installs, first guess in every breach list."
+    },
+    {
+     "id": "rw-py-03",
+     "file": "benchmarks/correctness/realworld/rw_privacy_py.py",
+     "line": 4,
+     "type": "tls-verify-disabled",
+     "description": "TLS verification disabled; silent MITM on every call. Bandit B501 flags this exact call shape."
+    },
+    {
+     "id": "rw-py-04",
+     "file": "benchmarks/correctness/realworld/rw_privacy_py.py",
+     "line": 5,
+     "type": "weak-hash",
+     "description": "MD5 password hashing; rainbow-table reversible, collision-broken since 2004."
+    },
+    {
+     "id": "rw-py-05",
+     "file": "benchmarks/correctness/realworld/rw_privacy_py.py",
+     "line": 6,
+     "type": "insecure-random",
+     "description": "Security token from Mersenne-Twister random, predictable after observing outputs; secrets module required."
+    },
+    {
+     "id": "rw-py-06",
+     "file": "benchmarks/correctness/realworld/rw_contractdrift_py.py",
+     "line": 2,
+     "type": "unsafe-deserialization",
+     "description": "Unsafe yaml.load on untrusted input executes arbitrary code via !!python/object tags."
+    },
+    {
+     "id": "rw-py-07",
+     "file": "benchmarks/correctness/realworld/rw_contractdrift_py.py",
+     "line": 3,
+     "type": "unsafe-deserialization",
+     "description": "pickle.loads on network input is arbitrary code execution by design; exploited in the wild in ML model hubs."
+    },
+    {
+     "id": "rw-py-08",
+     "file": "benchmarks/correctness/realworld/rw_contractdrift_py.py",
+     "line": 4,
+     "type": "eval-injection",
+     "description": "eval on user input runs arbitrary Python; classic RCE sink."
+    },
+    {
+     "id": "rw-py-09",
+     "file": "benchmarks/correctness/realworld/rw_contractdrift_py.py",
+     "line": 5,
+     "type": "sql-injection",
+     "description": "Untrusted input passed to QuerySet.order_by bypasses column validation and injects SQL (Django <3.1.13/3.2.5)."
+    },
+    {
+     "id": "rw-py-10",
+     "file": "benchmarks/correctness/realworld/rw_contractdrift_py.py",
+     "line": 6,
+     "type": "template-injection",
+     "description": "User-controlled keys through Jinja xmlattr filter break out of attributes and inject XSS (Jinja <3.1.4)."
+    },
+    {
+     "id": "rw-py-11",
+     "file": "benchmarks/correctness/realworld/rw_contractdrift_py.py",
+     "line": 7,
+     "type": "crlf-injection",
+     "description": "Attacker-controlled URL parameter enables CRLF header injection in urllib (fixed across 3.7.x/2.7.x line)."
+    },
+    {
+     "id": "rw-py-12",
+     "file": "benchmarks/correctness/realworld/rw_kepler_py.py",
+     "line": 2,
+     "type": "mutable-default",
+     "description": "Mutable default list shared across calls; state leaks between invocations. Python tutorial documents the trap."
+    },
+    {
+     "id": "rw-py-13",
+     "file": "benchmarks/correctness/realworld/rw_kepler_py.py",
+     "line": 7,
+     "type": "bare-except",
+     "description": "Bare except swallows KeyboardInterrupt/SystemExit and every error, blinding operators."
+    },
+    {
+     "id": "rw-py-14",
+     "file": "benchmarks/correctness/realworld/rw_kepler_py.py",
+     "line": 8,
+     "type": "swallowed-error",
+     "description": "Empty handler discards the exception with no log, metric, or re-raise; failures go silent."
+    },
+    {
+     "id": "rw-py-15",
+     "file": "benchmarks/correctness/realworld/rw_kepler_py.py",
+     "line": 9,
+     "type": "nan-compare",
+     "description": "NaN never equals itself; guard is dead and bad-sensor values flow downstream. math.isnan is the fix."
+    },
+    {
+     "id": "rw-py-16",
+     "file": "benchmarks/correctness/realworld/rw_kepler_py.py",
+     "line": 12,
+     "type": "off-by-one",
+     "description": "Fencepost: iterates one past the end, IndexError or garbage aggregate."
+    },
+    {
+     "id": "rw-py-17",
+     "file": "benchmarks/correctness/realworld/rw_concurrency_py.py",
+     "line": 2,
+     "type": "check-then-act-race",
+     "description": "Check-then-act on shared cache without a lock; duplicate expensive loads and torn writes under threads."
+    },
+    {
+     "id": "rw-py-18",
+     "file": "benchmarks/correctness/realworld/rw_concurrency_py.py",
+     "line": 4,
+     "type": "unawaited-coroutine",
+     "description": "Coroutine never awaited inside async worker; sleep never happens and ordering assumptions break."
+    },
+    {
+     "id": "rw-py-19",
+     "file": "benchmarks/correctness/realworld/rw_concurrency_py.py",
+     "line": 5,
+     "type": "unsynchronized-access",
+     "description": "Unsynchronized read-modify-write on shared counter across threads; increments silently lost."
+    },
+    {
+     "id": "rw-py-20",
+     "file": "benchmarks/correctness/realworld/rw_concurrency_py.py",
+     "line": 6,
+     "type": "blocking-in-async",
+     "description": "Blocking sleep inside async context stalls the whole event loop; asyncio.sleep required."
+    },
+    {
+     "id": "rw-py-21",
+     "file": "benchmarks/correctness/realworld/rw_resourceleak_py.py",
+     "line": 2,
+     "type": "unclosed-resource",
+     "description": "File opened without with/close; descriptor leaks on every exception path."
+    },
+    {
+     "id": "rw-py-22",
+     "file": "benchmarks/correctness/realworld/rw_resourceleak_py.py",
+     "line": 4,
+     "type": "unclosed-resource",
+     "description": "Socket never closed; fd and connection-table slots leak under retry loops."
+    },
+    {
+     "id": "rw-py-23",
+     "file": "benchmarks/correctness/realworld/rw_resourceleak_py.py",
+     "line": 6,
+     "type": "path-traversal",
+     "description": "Unsanitized extractall allows ../ path traversal to overwrite arbitrary files; 350k+ projects affected."
+    },
+    {
+     "id": "rw-py-24",
+     "file": "benchmarks/correctness/realworld/rw_resourceleak_py.py",
+     "line": 7,
+     "type": "unbounded-growth",
+     "description": "Unbounded dict cache grows forever per user; slow memory exhaustion under load."
+    },
+    {
+     "id": "rw-py-25",
+     "file": "benchmarks/correctness/realworld/rw_clock_cost_test_py.py",
+     "line": 2,
+     "type": "wall-clock-expiry",
+     "description": "Wall-clock expiry breaks across NTP steps and DST; monotonic clock required for durations."
+    },
+    {
+     "id": "rw-py-26",
+     "file": "benchmarks/correctness/realworld/rw_clock_cost_test_py.py",
+     "line": 4,
+     "type": "naive-datetime-compare",
+     "description": "Naive local now compared against aware UTC expiry; wrong by the UTC offset, flips sign of the check."
+    },
+    {
+     "id": "rw-py-27",
+     "file": "benchmarks/correctness/realworld/rw_clock_cost_test_py.py",
+     "line": 6,
+     "type": "tautological-assert",
+     "description": "Tautological assertion always passes; test certifies nothing and masks regressions."
+    }
+   ],
+   "toolVersion": "26.8.0.126808",
+   "provenance": {
+    "raw": "benchmarks/correctness/sonar-py58-raw.sarif",
+    "mapped": "benchmarks/correctness/sonar-py58-mapped.sarif",
+    "mapper": "benchmarks/correctness/map-sonar.js",
+    "relabeled_from": "codeql-quality scorer row (matching math identical: ruleId-as-type); sealed scores-58.json untouched"
+   }
+  }
+ ],
+ "misruns": []
+}

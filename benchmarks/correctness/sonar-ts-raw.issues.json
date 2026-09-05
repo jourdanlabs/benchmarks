@@ -1,0 +1,366 @@
+[
+  {
+    "key": "4df30b6b-f381-4df7-9056-ca301887ea6b",
+    "rule": "typescript:S2245",
+    "severity": "MAJOR",
+    "component": "wavea-ts:ts_random.ts",
+    "project": "wavea-ts",
+    "line": 7,
+    "hash": "22a43849de8dc1393642dbb457f9e1ee",
+    "textRange": {
+      "startLine": 7,
+      "endLine": 7,
+      "startOffset": 16,
+      "endOffset": 29
+    },
+    "flows": [],
+    "status": "OPEN",
+    "message": "Make sure that using this pseudorandom number generator is safe here.",
+    "effort": "10min",
+    "debt": "10min",
+    "author": "",
+    "tags": [
+      "cwe",
+      "former-hotspot"
+    ],
+    "creationDate": "2026-09-04T09:38:51+0000",
+    "updateDate": "2026-09-04T09:38:51+0000",
+    "type": "VULNERABILITY",
+    "scope": "MAIN",
+    "quickFixAvailable": false,
+    "messageFormattings": [],
+    "codeVariants": [],
+    "cleanCodeAttribute": "TRUSTWORTHY",
+    "cleanCodeAttributeCategory": "RESPONSIBLE",
+    "impacts": [
+      {
+        "softwareQuality": "SECURITY",
+        "severity": "MEDIUM"
+      }
+    ],
+    "issueStatus": "OPEN",
+    "prioritizedRule": false,
+    "fromSonarQubeUpdate": false,
+    "internalTags": [],
+    "linkedTicketStatus": "NOT_LINKED"
+  },
+  {
+    "key": "3e4a9430-3fa2-48e3-90c5-b4a1f8ea1da0",
+    "rule": "typescript:S2245",
+    "severity": "MAJOR",
+    "component": "wavea-ts:ts_random.ts",
+    "project": "wavea-ts",
+    "line": 12,
+    "hash": "8f8b70ed2015c7402c450dee62ce5487",
+    "textRange": {
+      "startLine": 12,
+      "endLine": 12,
+      "startOffset": 20,
+      "endOffset": 33
+    },
+    "flows": [],
+    "status": "OPEN",
+    "message": "Make sure that using this pseudorandom number generator is safe here.",
+    "effort": "10min",
+    "debt": "10min",
+    "author": "",
+    "tags": [
+      "cwe",
+      "former-hotspot"
+    ],
+    "creationDate": "2026-09-04T09:38:51+0000",
+    "updateDate": "2026-09-04T09:38:51+0000",
+    "type": "VULNERABILITY",
+    "scope": "MAIN",
+    "quickFixAvailable": false,
+    "messageFormattings": [],
+    "codeVariants": [],
+    "cleanCodeAttribute": "TRUSTWORTHY",
+    "cleanCodeAttributeCategory": "RESPONSIBLE",
+    "impacts": [
+      {
+        "softwareQuality": "SECURITY",
+        "severity": "MEDIUM"
+      }
+    ],
+    "issueStatus": "OPEN",
+    "prioritizedRule": false,
+    "fromSonarQubeUpdate": false,
+    "internalTags": [],
+    "linkedTicketStatus": "NOT_LINKED"
+  },
+  {
+    "key": "ad82e162-d399-4933-bf3d-9ed294845100",
+    "rule": "typescript:S2245",
+    "severity": "MAJOR",
+    "component": "wavea-ts:ts_random.ts",
+    "project": "wavea-ts",
+    "line": 17,
+    "hash": "be13133331070fd01cd8db0a8862c379",
+    "textRange": {
+      "startLine": 17,
+      "endLine": 17,
+      "startOffset": 27,
+      "endOffset": 40
+    },
+    "flows": [],
+    "status": "OPEN",
+    "message": "Make sure that using this pseudorandom number generator is safe here.",
+    "effort": "10min",
+    "debt": "10min",
+    "author": "",
+    "tags": [
+      "cwe",
+      "former-hotspot"
+    ],
+    "creationDate": "2026-09-04T09:38:51+0000",
+    "updateDate": "2026-09-04T09:38:51+0000",
+    "type": "VULNERABILITY",
+    "scope": "MAIN",
+    "quickFixAvailable": false,
+    "messageFormattings": [],
+    "codeVariants": [],
+    "cleanCodeAttribute": "TRUSTWORTHY",
+    "cleanCodeAttributeCategory": "RESPONSIBLE",
+    "impacts": [
+      {
+        "softwareQuality": "SECURITY",
+        "severity": "MEDIUM"
+      }
+    ],
+    "issueStatus": "OPEN",
+    "prioritizedRule": false,
+    "fromSonarQubeUpdate": false,
+    "internalTags": [],
+    "linkedTicketStatus": "NOT_LINKED"
+  },
+  {
+    "key": "f1e71abc-35ca-4c2b-8ad1-645137316441",
+    "rule": "typescript:S5852",
+    "severity": "CRITICAL",
+    "component": "wavea-ts:ts_redos.ts",
+    "project": "wavea-ts",
+    "line": 15,
+    "hash": "fff6109ed7840b49e0d6932805ec1d8b",
+    "textRange": {
+      "startLine": 15,
+      "endLine": 15,
+      "startOffset": 9,
+      "endOffset": 18
+    },
+    "flows": [],
+    "status": "OPEN",
+    "message": "Fix this regular expression that is vulnerable to exponential backtracking, as it can lead to denial of service.",
+    "effort": "30min",
+    "debt": "30min",
+    "author": "",
+    "tags": [
+      "cwe",
+      "regex",
+      "type-dependent",
+      "former-hotspot"
+    ],
+    "creationDate": "2026-09-04T09:38:51+0000",
+    "updateDate": "2026-09-04T09:38:51+0000",
+    "type": "VULNERABILITY",
+    "scope": "MAIN",
+    "quickFixAvailable": false,
+    "messageFormattings": [],
+    "codeVariants": [],
+    "cleanCodeAttribute": "EFFICIENT",
+    "cleanCodeAttributeCategory": "INTENTIONAL",
+    "impacts": [
+      {
+        "softwareQuality": "SECURITY",
+        "severity": "HIGH"
+      }
+    ],
+    "issueStatus": "OPEN",
+    "prioritizedRule": false,
+    "fromSonarQubeUpdate": false,
+    "internalTags": [],
+    "linkedTicketStatus": "NOT_LINKED"
+  },
+  {
+    "key": "3d9907d4-72b7-4077-808c-1988b8820a59",
+    "rule": "typescript:S5852",
+    "severity": "CRITICAL",
+    "component": "wavea-ts:ts_redos.ts",
+    "project": "wavea-ts",
+    "line": 19,
+    "hash": "00fd07a9998e2fa468eafff8953b4c4f",
+    "textRange": {
+      "startLine": 19,
+      "endLine": 19,
+      "startOffset": 9,
+      "endOffset": 19
+    },
+    "flows": [],
+    "status": "OPEN",
+    "message": "Fix this regular expression that is vulnerable to exponential backtracking, as it can lead to denial of service.",
+    "effort": "30min",
+    "debt": "30min",
+    "author": "",
+    "tags": [
+      "cwe",
+      "regex",
+      "type-dependent",
+      "former-hotspot"
+    ],
+    "creationDate": "2026-09-04T09:38:51+0000",
+    "updateDate": "2026-09-04T09:38:51+0000",
+    "type": "VULNERABILITY",
+    "scope": "MAIN",
+    "quickFixAvailable": false,
+    "messageFormattings": [],
+    "codeVariants": [],
+    "cleanCodeAttribute": "EFFICIENT",
+    "cleanCodeAttributeCategory": "INTENTIONAL",
+    "impacts": [
+      {
+        "softwareQuality": "SECURITY",
+        "severity": "HIGH"
+      }
+    ],
+    "issueStatus": "OPEN",
+    "prioritizedRule": false,
+    "fromSonarQubeUpdate": false,
+    "internalTags": [],
+    "linkedTicketStatus": "NOT_LINKED"
+  },
+  {
+    "key": "3bbb1feb-545c-4fe6-8e69-093f6ddf5aca",
+    "rule": "typescript:S4790",
+    "severity": "CRITICAL",
+    "component": "wavea-ts:ts_weakhash.ts",
+    "project": "wavea-ts",
+    "line": 8,
+    "hash": "013cb739487569be59a305d4a1b9ee09",
+    "textRange": {
+      "startLine": 8,
+      "endLine": 8,
+      "startOffset": 9,
+      "endOffset": 26
+    },
+    "flows": [],
+    "status": "OPEN",
+    "message": "Make sure this weak hash algorithm is not used in a sensitive context here.",
+    "effort": "30min",
+    "debt": "30min",
+    "author": "",
+    "tags": [
+      "cwe",
+      "former-hotspot"
+    ],
+    "creationDate": "2026-09-04T09:38:51+0000",
+    "updateDate": "2026-09-04T09:38:51+0000",
+    "type": "VULNERABILITY",
+    "scope": "MAIN",
+    "quickFixAvailable": false,
+    "messageFormattings": [],
+    "codeVariants": [],
+    "cleanCodeAttribute": "TRUSTWORTHY",
+    "cleanCodeAttributeCategory": "RESPONSIBLE",
+    "impacts": [
+      {
+        "softwareQuality": "SECURITY",
+        "severity": "HIGH"
+      }
+    ],
+    "issueStatus": "OPEN",
+    "prioritizedRule": false,
+    "fromSonarQubeUpdate": false,
+    "internalTags": [],
+    "linkedTicketStatus": "NOT_LINKED"
+  },
+  {
+    "key": "82650100-42ad-4076-8ee8-b69c09f586fe",
+    "rule": "typescript:S4790",
+    "severity": "CRITICAL",
+    "component": "wavea-ts:ts_weakhash.ts",
+    "project": "wavea-ts",
+    "line": 12,
+    "hash": "6c6c6cfe376135fb1ef3852b99c134e1",
+    "textRange": {
+      "startLine": 12,
+      "endLine": 12,
+      "startOffset": 9,
+      "endOffset": 26
+    },
+    "flows": [],
+    "status": "OPEN",
+    "message": "Make sure this weak hash algorithm is not used in a sensitive context here.",
+    "effort": "30min",
+    "debt": "30min",
+    "author": "",
+    "tags": [
+      "cwe",
+      "former-hotspot"
+    ],
+    "creationDate": "2026-09-04T09:38:51+0000",
+    "updateDate": "2026-09-04T09:38:51+0000",
+    "type": "VULNERABILITY",
+    "scope": "MAIN",
+    "quickFixAvailable": false,
+    "messageFormattings": [],
+    "codeVariants": [],
+    "cleanCodeAttribute": "TRUSTWORTHY",
+    "cleanCodeAttributeCategory": "RESPONSIBLE",
+    "impacts": [
+      {
+        "softwareQuality": "SECURITY",
+        "severity": "HIGH"
+      }
+    ],
+    "issueStatus": "OPEN",
+    "prioritizedRule": false,
+    "fromSonarQubeUpdate": false,
+    "internalTags": [],
+    "linkedTicketStatus": "NOT_LINKED"
+  },
+  {
+    "key": "769f3864-1afa-458a-8dac-4171f1ad6e13",
+    "rule": "typescript:S4790",
+    "severity": "CRITICAL",
+    "component": "wavea-ts:ts_weakhash.ts",
+    "project": "wavea-ts",
+    "line": 16,
+    "hash": "089a0fc28d0128b68fb72c1527081e96",
+    "textRange": {
+      "startLine": 16,
+      "endLine": 16,
+      "startOffset": 9,
+      "endOffset": 26
+    },
+    "flows": [],
+    "status": "OPEN",
+    "message": "Make sure this weak hash algorithm is not used in a sensitive context here.",
+    "effort": "30min",
+    "debt": "30min",
+    "author": "",
+    "tags": [
+      "cwe",
+      "former-hotspot"
+    ],
+    "creationDate": "2026-09-04T09:38:51+0000",
+    "updateDate": "2026-09-04T09:38:51+0000",
+    "type": "VULNERABILITY",
+    "scope": "MAIN",
+    "quickFixAvailable": false,
+    "messageFormattings": [],
+    "codeVariants": [],
+    "cleanCodeAttribute": "TRUSTWORTHY",
+    "cleanCodeAttributeCategory": "RESPONSIBLE",
+    "impacts": [
+      {
+        "softwareQuality": "SECURITY",
+        "severity": "HIGH"
+      }
+    ],
+    "issueStatus": "OPEN",
+    "prioritizedRule": false,
+    "fromSonarQubeUpdate": false,
+    "internalTags": [],
+    "linkedTicketStatus": "NOT_LINKED"
+  }
+]

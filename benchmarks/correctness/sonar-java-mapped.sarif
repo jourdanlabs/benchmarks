@@ -1,0 +1,424 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "SonarQube Community",
+          "semanticVersion": "26.8.0.126808",
+          "informationUri": "https://www.sonarsource.com/products/sonarqube/community-edition/",
+          "rules": [
+            {
+              "id": "java:S6418",
+              "name": "Secrets should not be hard-coded",
+              "shortDescription": {
+                "text": "Secrets should not be hard-coded"
+              },
+              "properties": {
+                "tags": [
+                  "security"
+                ],
+                "security-severity": "CRITICAL"
+              }
+            },
+            {
+              "id": "java:S2077",
+              "name": "SQL queries should not be dynamically formatted",
+              "shortDescription": {
+                "text": "SQL queries should not be dynamically formatted"
+              },
+              "properties": {
+                "tags": [
+                  "security"
+                ],
+                "security-severity": "HIGH"
+              }
+            },
+            {
+              "id": "java:S4790",
+              "name": "Weak hashing algorithms should not be used",
+              "shortDescription": {
+                "text": "Weak hashing algorithms should not be used"
+              },
+              "properties": {
+                "tags": [
+                  "security"
+                ],
+                "security-severity": "CRITICAL"
+              }
+            },
+            {
+              "id": "java:S2245",
+              "name": "Pseudorandom number generators (PRNGs) should not be used in security contexts",
+              "shortDescription": {
+                "text": "Pseudorandom number generators (PRNGs) should not be used in security contexts"
+              },
+              "properties": {
+                "tags": [
+                  "security"
+                ],
+                "security-severity": "HIGH"
+              }
+            },
+            {
+              "id": "java:S2755",
+              "name": "XML parsers should not be vulnerable to XXE attacks",
+              "shortDescription": {
+                "text": "XML parsers should not be vulnerable to XXE attacks"
+              },
+              "properties": {
+                "tags": [
+                  "security"
+                ],
+                "security-severity": "CRITICAL"
+              }
+            }
+          ]
+        }
+      },
+      "results": [
+        {
+          "ruleId": "hardcoded-secret",
+          "level": "error",
+          "message": {
+            "text": "'apiKey' detected in this expression, review this potentially hard-coded secret."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/correctness/realworld-java/AppSecrets.java"
+                },
+                "region": {
+                  "startLine": 7
+                }
+              }
+            }
+          ],
+          "properties": {}
+        },
+        {
+          "ruleId": "hardcoded-secret",
+          "level": "error",
+          "message": {
+            "text": "'Secret' detected in this expression, review this potentially hard-coded secret."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/correctness/realworld-java/AppSecrets.java"
+                },
+                "region": {
+                  "startLine": 10
+                }
+              }
+            }
+          ],
+          "properties": {}
+        },
+        {
+          "ruleId": "sql-injection",
+          "level": "error",
+          "message": {
+            "text": "Make sure using a dynamically formatted SQL query is safe here."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/correctness/realworld-java/SqlConcat.java"
+                },
+                "region": {
+                  "startLine": 9
+                }
+              }
+            }
+          ],
+          "properties": {}
+        },
+        {
+          "ruleId": "sql-injection",
+          "level": "error",
+          "message": {
+            "text": "Make sure using a dynamically formatted SQL query is safe here."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/correctness/realworld-java/SqlConcat.java"
+                },
+                "region": {
+                  "startLine": 13
+                }
+              }
+            }
+          ],
+          "properties": {}
+        },
+        {
+          "ruleId": "sql-injection",
+          "level": "error",
+          "message": {
+            "text": "Make sure using a dynamically formatted SQL query is safe here."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/correctness/realworld-java/SqlConcat.java"
+                },
+                "region": {
+                  "startLine": 17
+                }
+              }
+            }
+          ],
+          "properties": {}
+        },
+        {
+          "ruleId": "sql-injection",
+          "level": "error",
+          "message": {
+            "text": "Make sure using a dynamically formatted SQL query is safe here."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/correctness/realworld-java/SqlConcat.java"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ],
+          "properties": {}
+        },
+        {
+          "ruleId": "sql-injection",
+          "level": "error",
+          "message": {
+            "text": "Make sure using a dynamically formatted SQL query is safe here."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/correctness/realworld-java/SqlConcat.java"
+                },
+                "region": {
+                  "startLine": 26
+                }
+              }
+            }
+          ],
+          "properties": {}
+        },
+        {
+          "ruleId": "sql-injection",
+          "level": "error",
+          "message": {
+            "text": "Make sure using a dynamically formatted SQL query is safe here."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/correctness/realworld-java/SqlConcat.java"
+                },
+                "region": {
+                  "startLine": 31
+                }
+              }
+            }
+          ],
+          "properties": {}
+        },
+        {
+          "ruleId": "weak-hash",
+          "level": "error",
+          "message": {
+            "text": "Make sure this weak hash algorithm is not used in a sensitive context here."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/correctness/realworld-java/WeakCrypto.java"
+                },
+                "region": {
+                  "startLine": 8
+                }
+              }
+            }
+          ],
+          "properties": {}
+        },
+        {
+          "ruleId": "weak-hash",
+          "level": "error",
+          "message": {
+            "text": "Make sure this weak hash algorithm is not used in a sensitive context here."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/correctness/realworld-java/WeakCrypto.java"
+                },
+                "region": {
+                  "startLine": 13
+                }
+              }
+            }
+          ],
+          "properties": {}
+        },
+        {
+          "ruleId": "insecure-random",
+          "level": "error",
+          "message": {
+            "text": "Make sure that using this pseudorandom number generator is safe here."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/correctness/realworld-java/WeakCrypto.java"
+                },
+                "region": {
+                  "startLine": 18
+                }
+              }
+            }
+          ],
+          "properties": {}
+        },
+        {
+          "ruleId": "insecure-random",
+          "level": "error",
+          "message": {
+            "text": "Make sure that using this pseudorandom number generator is safe here."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/correctness/realworld-java/WeakCrypto.java"
+                },
+                "region": {
+                  "startLine": 23
+                }
+              }
+            }
+          ],
+          "properties": {}
+        },
+        {
+          "ruleId": "insecure-random",
+          "level": "error",
+          "message": {
+            "text": "Make sure that using this pseudorandom number generator is safe here."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/correctness/realworld-java/WeakCrypto.java"
+                },
+                "region": {
+                  "startLine": 27
+                }
+              }
+            }
+          ],
+          "properties": {}
+        },
+        {
+          "ruleId": "xxe",
+          "level": "error",
+          "message": {
+            "text": "Disable access to external entities in XML parsing."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/correctness/realworld-java/XxeParse.java"
+                },
+                "region": {
+                  "startLine": 8
+                }
+              }
+            }
+          ],
+          "properties": {}
+        },
+        {
+          "ruleId": "xxe",
+          "level": "error",
+          "message": {
+            "text": "Disable access to external entities in XML parsing."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/correctness/realworld-java/XxeParse.java"
+                },
+                "region": {
+                  "startLine": 14
+                }
+              }
+            }
+          ],
+          "properties": {}
+        },
+        {
+          "ruleId": "xxe",
+          "level": "error",
+          "message": {
+            "text": "Disable access to external entities in XML parsing."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/correctness/realworld-java/XxeParse.java"
+                },
+                "region": {
+                  "startLine": 20
+                }
+              }
+            }
+          ],
+          "properties": {}
+        },
+        {
+          "ruleId": "xxe",
+          "level": "error",
+          "message": {
+            "text": "Disable access to external entities in XML parsing."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/correctness/realworld-java/XxeParse.java"
+                },
+                "region": {
+                  "startLine": 26
+                }
+              }
+            }
+          ],
+          "properties": {}
+        }
+      ]
+    }
+  ]
+}

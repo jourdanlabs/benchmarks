@@ -1,0 +1,740 @@
+Running queries.
+Resolving data extensions.
+Finished resolving data extensions.
+Loading data extensions.
+Finished loading data extensions.
+[1/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-297/UnsafeHostnameVerification.qlx.
+[2/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-094/InsecureBeanValidation.qlx.
+[3/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-094/GroovyInjection.qlx.
+[4/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-094/TemplateInjection.qlx.
+[5/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-094/MvelInjection.qlx.
+[6/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-094/JexlInjection.qlx.
+[7/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-094/SpelInjection.qlx.
+[8/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-209/SensitiveDataExposureThroughErrorMessage.qlx.
+[9/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-209/StackTraceExposure.qlx.
+[10/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-807/TaintedPermissionsCheck.qlx.
+[11/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-200/SpringBootActuatorsConfig/SpringBootActuatorsConfig.qlx.
+[12/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-200/SpringBootActuators.qlx.
+[13/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-601/UrlRedirect.qlx.
+[14/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-926/ImplicitlyExportedAndroidComponent.qlx.
+[15/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-780/RsaWithoutOaep.qlx.
+[16/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-326/InsufficientKeySize.qlx.
+[17/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-1104/MavenPomDependsOnBintray.qlx.
+[18/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-917/OgnlInjection.qlx.
+[19/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-113/NettyResponseSplitting.qlx.
+[20/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-113/ResponseSplitting.qlx.
+[21/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-327/BrokenCryptoAlgorithm.qlx.
+[22/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-918/RequestForgery.qlx.
+[23/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-927/ImplicitPendingIntents.qlx.
+[24/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-522/InsecureLdapAuth.qlx.
+[25/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-732/ReadingFromWorldWritableFile.qlx.
+[26/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-552/UrlForward.qlx.
+[27/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-335/PredictableSeed.qlx.
+[28/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-489/DebuggableAttributeEnabled.qlx.
+[29/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-489/WebviewDebuggingEnabled.qlx.
+[30/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-1204/StaticInitializationVector.qlx.
+[31/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-614/InsecureCookie.qlx.
+[32/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-089/SqlTainted.qlx.
+[33/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-074/JndiInjection.qlx.
+[34/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-074/XsltInjection.qlx.
+[35/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-020/OverlyLargeRange.qlx.
+[36/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-090/LdapInjection.qlx.
+[37/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-266/IntentUriPermissionManipulation.qlx.
+[38/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-295/ImproperWebViewCertificateValidation.qlx.
+[39/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-295/InsecureTrustManager.qlx.
+[40/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-940/AndroidIntentRedirection.qlx.
+[41/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-347/MissingJWTSignatureCheck.qlx.
+[42/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-925/ImproperIntentVerification.qlx.
+[43/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-312/AllowBackupAttributeEnabled.qlx.
+[44/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-312/CleartextStorageCookie.qlx.
+[45/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-330/InsecureRandomness.qlx.
+[46/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-134/ExternallyControlledFormatString.qlx.
+[47/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-352/SpringCSRFProtection.qlx.
+[48/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-338/JHipsterGeneratedPRNG.qlx.
+[49/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-502/UnsafeDeserialization.qlx.
+[50/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-730/RegexInjection.qlx.
+[51/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-730/ReDoS.qlx.
+[52/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-730/PolynomialReDoS.qlx.
+[53/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-470/FragmentInjectionInPreferenceActivity.qlx.
+[54/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-470/FragmentInjection.qlx.
+[55/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-1004/SensitiveCookieNotHttpOnly.qlx.
+[56/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-022/ZipSlip.qlx.
+[57/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-022/TaintedPath.qlx.
+[58/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-441/UnsafeContentUriResolution.qlx.
+[59/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-611/XXE.qlx.
+[60/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-078/ExecTainted.qlx.
+[61/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-681/NumericCastTainted.qlx.
+[62/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-023/PartialPathTraversalFromRemote.qlx.
+[63/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-643/XPathInjection.qlx.
+[64/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-829/InsecureDependencyResolution.qlx.
+[65/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-079/XSS.qlx.
+[66/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-287/AndroidInsecureLocalAuthentication.qlx.
+[67/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Arithmetic/InformationLoss.qlx.
+[68/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-297/InsecureJavaMail.qlx.
+[69/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-094/ArbitraryApkInstallation.qlx.
+[70/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-807/ConditionalBypass.qlx.
+[71/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-200/AndroidSensitiveTextField.qlx.
+[72/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-200/TempDirLocalInformationDisclosure.qlx.
+[73/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-200/AndroidSensitiveNotifications.qlx.
+[74/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-200/AndroidWebViewSettingsAllowsContentAccess.qlx.
+[75/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-200/AndroidWebViewSettingsFileAccess.qlx.
+[76/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-926/ContentProviderIncompletePermissions.qlx.
+[77/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-524/SensitiveKeyboardCache.qlx.
+[78/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-327/MaybeBrokenCryptoAlgorithm.qlx.
+[79/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-927/SensitiveResultReceiver.qlx.
+[80/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-927/SensitiveCommunication.qlx.
+[81/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-522/InsecureBasicAuth.qlx.
+[82/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-190/ArithmeticTainted.qlx.
+[83/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-190/ComparisonWithWiderType.qlx.
+[84/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-190/ArithmeticUncontrolled.qlx.
+[85/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-367/TOCTOURace.qlx.
+[86/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-501/TrustBoundaryViolation.qlx.
+[87/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-089/SqlConcatenated.qlx.
+[88/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-421/SocketAuthRace.qlx.
+[89/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-676/PotentiallyDangerousFunction.qlx.
+[90/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-295/AndroidMissingCertificatePinning.qlx.
+[91/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-835/InfiniteLoop.qlx.
+[92/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-117/LogInjection.qlx.
+[93/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-129/ImproperValidationOfArrayIndex.qlx.
+[94/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-129/ImproperValidationOfArrayConstruction.qlx.
+[95/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-312/CleartextStorageProperties.qlx.
+[96/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-312/CleartextStorageAndroidFilesystem.qlx.
+[97/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-312/CleartextStorageSharedPrefs.qlx.
+[98/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-312/CleartextStorageAndroidDatabase.qlx.
+[99/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-749/UnsafeAndroidAccess.qlx.
+[100/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-352/CsrfUnprotectedRequestType.qlx.
+[101/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-532/SensitiveInfoLog.qlx.
+[102/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-078/ExecUnescaped.qlx.
+[103/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-078/ExecRelative.qlx.
+[104/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-078/ExecTaintedEnvironment.qlx.
+[105/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-023/PartialPathTraversal.qlx.
+[106/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-079/AndroidWebViewSettingsEnabledJavaScript.qlx.
+[107/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-079/AndroidWebViewAddJavascriptInterface.qlx.
+[108/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-287/AndroidInsecureKeys.qlx.
+[109/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Security/CWE/CWE-273/UnsafeCertTrust.qlx.
+[110/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Concurrency/UnreleasedLock.qlx.
+[111/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Diagnostics/ExtractionErrors.qlx.
+[112/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Diagnostics/SuccessfullyExtractedFiles.qlx.
+[113/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Diagnostics/ExtractionWarnings.qlx.
+[114/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Telemetry/DatabaseQualityDiagnostics.qlx.
+[115/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Metrics/Summaries/LinesOfCodeKotlin.qlx.
+[116/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Metrics/Summaries/LinesOfCode.qlx.
+[117/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Metrics/Summaries/LinesOfCodeJava.qlx.
+[118/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Telemetry/SupportedExternalTaint.qlx.
+[119/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Telemetry/UnsupportedExternalAPIs.qlx.
+[120/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Telemetry/SupportedExternalSources.qlx.
+[121/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Telemetry/ExternalLibraryUsage.qlx.
+[122/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Telemetry/SupportedExternalSinks.qlx.
+[123/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Telemetry/ExtractorInformation.qlx.
+[124/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Telemetry/SupportedExternalApis.qlx.
+[125/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Compatibility/JDK9/UnderscoreIdentifier.qlx.
+[126/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Compatibility/JDK9/JdkInternalAccess.qlx.
+[127/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Violations of Best Practice/Exception Handling/NumberFormatException.qlx.
+[128/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Violations of Best Practice/Exception Handling/IgnoreExceptionalReturn.qlx.
+[129/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Violations of Best Practice/Undesirable Calls/DefaultToString.qlx.
+[130/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Violations of Best Practice/Undesirable Calls/NextFromIterator.qlx.
+[131/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Violations of Best Practice/Undesirable Calls/PrintLnArray.qlx.
+[132/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Violations of Best Practice/Undesirable Calls/CallsToStringToString.qlx.
+[133/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Violations of Best Practice/Undesirable Calls/CallsToRunFinalizersOnExit.qlx.
+[134/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Violations of Best Practice/Implementation Hiding/ExposeRepresentation.qlx.
+[135/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Violations of Best Practice/Implementation Hiding/GetClassGetResource.qlx.
+[136/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Violations of Best Practice/Implementation Hiding/AbstractToConcreteCollection.qlx.
+[137/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Violations of Best Practice/Boxed Types/BoxedVariable.qlx.
+[138/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Violations of Best Practice/Declarations/NoConstantsOnly.qlx.
+[139/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Violations of Best Practice/Naming Conventions/ConfusingOverloading.qlx.
+[140/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Violations of Best Practice/Naming Conventions/AmbiguousOuterSuper.qlx.
+[141/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Violations of Best Practice/Naming Conventions/SameNameAsSuper.qlx.
+[142/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Violations of Best Practice/Naming Conventions/ConfusingMethodNames.qlx.
+[143/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Violations of Best Practice/Naming Conventions/FieldMasksSuperField.qlx.
+[144/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Violations of Best Practice/Naming Conventions/LocalShadowsFieldConfusing.qlx.
+[145/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Violations of Best Practice/Dead Code/UnusedLabel.qlx.
+[146/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Violations of Best Practice/Dead Code/InterfaceCannotBeImplemented.qlx.
+[147/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Violations of Best Practice/Dead Code/UnreadLocal.qlx.
+[148/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Violations of Best Practice/Dead Code/DeadRefTypes.qlx.
+[149/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Violations of Best Practice/Dead Code/CreatesEmptyZip.qlx.
+[150/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/DeadCode/UselessParameter.qlx.
+[151/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Language Abuse/OverridePackagePrivate.qlx.
+[152/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Language Abuse/UselessNullCheck.qlx.
+[153/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Language Abuse/UselessTypeTest.qlx.
+[154/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Language Abuse/TypeVarExtendsFinalType.qlx.
+[155/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Language Abuse/ChainedInstanceof.qlx.
+[156/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Language Abuse/TypeVariableHidesType.qlx.
+[157/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Language Abuse/WrappedIterator.qlx.
+[158/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Language Abuse/IterableIterator.qlx.
+[159/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Performance/InnerClassCouldBeStatic.qlx.
+[160/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Performance/InefficientKeySetIterator.qlx.
+[161/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Performance/InefficientEmptyStringTest.qlx.
+[162/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Performance/InefficientOutputStream.qlx.
+[163/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Performance/NewStringString.qlx.
+[164/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Performance/InefficientPrimConstructor.qlx.
+[165/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Advisory/Documentation/SpuriousJavadocParam.qlx.
+[166/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Advisory/Documentation/ImpossibleJavadocThrows.qlx.
+[167/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Advisory/Declarations/MissingOverrideAnnotation.qlx.
+[168/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Advisory/Deprecated Code/AvoidDeprecatedCallableAccess.qlx.
+[169/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Nullness/NullExprDeref.qlx.
+[170/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Nullness/NullAlways.qlx.
+[171/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Nullness/NullMaybe.qlx.
+[172/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Termination/ConstantLoopCondition.qlx.
+[173/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Termination/SpinOnField.qlx.
+[174/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Serialization/ReadResolveObject.qlx.
+[175/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Serialization/IncorrectSerializableMethods.qlx.
+[176/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Serialization/MissingVoidConstructorOnExternalizable.qlx.
+[177/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Serialization/IncorrectSerialVersionUID.qlx.
+[178/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Serialization/NonSerializableInnerClass.qlx.
+[179/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Serialization/MissingVoidConstructorsOnSerializable.qlx.
+[180/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Likely Typos/EqualsTypo.qlx.
+[181/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Likely Typos/MissingFormatArg.qlx.
+[182/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Likely Typos/StringBufferCharInit.qlx.
+[183/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Likely Typos/DangerousNonCircuitLogic.qlx.
+[184/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Likely Typos/ContainerSizeCmpZero.qlx.
+[185/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Likely Typos/UnusedFormatArg.qlx.
+[186/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Likely Typos/SelfAssignment.qlx.
+[187/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Likely Typos/HashCodeTypo.qlx.
+[188/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Likely Typos/MissingSpaceTypo.qlx.
+[189/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Likely Typos/ToStringTypo.qlx.
+[190/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Likely Typos/SuspiciousDateFormat.qlx.
+[191/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Likely Typos/ContradictoryTypeChecks.qlx.
+[192/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Concurrency/DoubleCheckedLocking.qlx.
+[193/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Concurrency/CallsToRunnableRun.qlx.
+[194/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Concurrency/SynchWriteObject.qlx.
+[195/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Concurrency/FutileSynchOnField.qlx.
+[196/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Concurrency/SynchSetUnsynchGet.qlx.
+[197/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Concurrency/DoubleCheckedLockingWithInitRace.qlx.
+[198/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Concurrency/CallsToConditionWait.qlx.
+[199/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Concurrency/NotifyNotNotifyAll.qlx.
+[200/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Concurrency/StartInConstructor.qlx.
+[201/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Concurrency/DateFormatThreadUnsafe.qlx.
+[202/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Concurrency/SynchOnBoxedType.qlx.
+[203/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Concurrency/SleepWithLock.qlx.
+[204/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Concurrency/NonSynchronizedOverride.qlx.
+[205/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Statements/PartiallyMaskedCatch.qlx.
+[206/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Statements/ContinueInFalseLoop.qlx.
+[207/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Statements/UseBraces.qlx.
+[208/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Statements/MissingEnumInSwitch.qlx.
+[209/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Inheritance/NoNonFinalInConstructor.qlx.
+[210/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Arithmetic/WhitespaceContradictsPrecedence.qlx.
+[211/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Arithmetic/BadAbsOfRandom.qlx.
+[212/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Arithmetic/IntMultToLong.qlx.
+[213/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Arithmetic/LShiftLargerThanTypeWidth.qlx.
+[214/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Arithmetic/MultiplyRemainder.qlx.
+[215/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Arithmetic/RandomUsedOnce.qlx.
+[216/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Arithmetic/ConstantExpAppearsNonConstant.qlx.
+[217/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Finalization/NullifiedSuperFinalize.qlx.
+[218/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Resource Leaks/CloseSql.qlx.
+[219/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Resource Leaks/CloseWriter.qlx.
+[220/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Resource Leaks/CloseReader.qlx.
+[221/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Comparison/CovariantCompareTo.qlx.
+[222/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Comparison/IncomparableEquals.qlx.
+[223/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Comparison/UselessComparisonTest.qlx.
+[224/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Comparison/EqualsArray.qlx.
+[225/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Comparison/StringComparison.qlx.
+[226/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Comparison/InconsistentCompareTo.qlx.
+[227/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Comparison/MissingInstanceofInEquals.qlx.
+[228/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Comparison/WrongNanComparison.qlx.
+[229/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Comparison/InconsistentEqualsHashCode.qlx.
+[230/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Comparison/HashedButNoHash.qlx.
+[231/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Comparison/RefEqBoxed.qlx.
+[232/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Comparison/CompareIdenticalValues.qlx.
+[233/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Comparison/CovariantEquals.qlx.
+[234/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Cloning/MissingCallToSuperClone.qlx.
+[235/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Cloning/MissingMethodClone.qlx.
+[236/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Frameworks/JUnit/BadSuiteMethod.qlx.
+[237/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Frameworks/Swing/BadlyOverriddenAdapter.qlx.
+[238/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Collections/RemoveTypeMismatch.qlx.
+[239/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Collections/ContainsTypeMismatch.qlx.
+[240/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Collections/ReadOnlyContainer.qlx.
+[241/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Collections/WriteOnlyContainer.qlx.
+[242/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Collections/IteratorRemoveMayFail.qlx.
+[243/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Collections/ArrayIndexOutOfBounds.qlx.
+[244/244] Loaded /Users/sokpyeon/.codeql/packages/codeql/java-queries/1.11.8/Likely Bugs/Reflection/AnnotationPresentCheck.qlx.
+Starting evaluation of codeql/java-queries/Advisory/Declarations/MissingOverrideAnnotation.ql.
+Starting evaluation of codeql/java-queries/Advisory/Deprecated Code/AvoidDeprecatedCallableAccess.ql.
+[1/244 eval 493ms] Evaluation done; writing results to codeql/java-queries/Advisory/Declarations/MissingOverrideAnnotation.bqrs.
+Starting evaluation of codeql/java-queries/Advisory/Documentation/ImpossibleJavadocThrows.ql.
+[2/244 eval 18ms] Evaluation done; writing results to codeql/java-queries/Advisory/Deprecated Code/AvoidDeprecatedCallableAccess.bqrs.
+Starting evaluation of codeql/java-queries/Advisory/Documentation/SpuriousJavadocParam.ql.
+Starting evaluation of codeql/java-queries/Compatibility/JDK9/JdkInternalAccess.ql.
+[3/244 eval 10ms] Evaluation done; writing results to codeql/java-queries/Advisory/Documentation/ImpossibleJavadocThrows.bqrs.
+[4/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Advisory/Documentation/SpuriousJavadocParam.bqrs.
+Starting evaluation of codeql/java-queries/Compatibility/JDK9/UnderscoreIdentifier.ql.
+[5/244 eval 19ms] Evaluation done; writing results to codeql/java-queries/Compatibility/JDK9/JdkInternalAccess.bqrs.
+Starting evaluation of codeql/java-queries/DeadCode/UselessParameter.ql.
+[6/244 eval 12ms] Evaluation done; writing results to codeql/java-queries/Compatibility/JDK9/UnderscoreIdentifier.bqrs.
+Starting evaluation of codeql/java-queries/Diagnostics/ExtractionErrors.ql.
+[7/244 eval 38ms] Evaluation done; writing results to codeql/java-queries/DeadCode/UselessParameter.bqrs.
+Starting evaluation of codeql/java-queries/Diagnostics/ExtractionWarnings.ql.
+Starting evaluation of codeql/java-queries/Diagnostics/SuccessfullyExtractedFiles.ql.
+[8/244 eval 5ms] Evaluation done; writing results to codeql/java-queries/Diagnostics/ExtractionErrors.bqrs.
+[9/244 eval 1ms] Evaluation done; writing results to codeql/java-queries/Diagnostics/ExtractionWarnings.bqrs.
+Starting evaluation of codeql/java-queries/Language Abuse/ChainedInstanceof.ql.
+[10/244 eval 6ms] Evaluation done; writing results to codeql/java-queries/Diagnostics/SuccessfullyExtractedFiles.bqrs.
+Starting evaluation of codeql/java-queries/Language Abuse/IterableIterator.ql.
+[11/244 eval 3ms] Evaluation done; writing results to codeql/java-queries/Language Abuse/ChainedInstanceof.bqrs.
+Starting evaluation of codeql/java-queries/Language Abuse/OverridePackagePrivate.ql.
+[12/244 eval 9ms] Evaluation done; writing results to codeql/java-queries/Language Abuse/IterableIterator.bqrs.
+Starting evaluation of codeql/java-queries/Language Abuse/TypeVarExtendsFinalType.ql.
+[13/244 eval 17ms] Evaluation done; writing results to codeql/java-queries/Language Abuse/OverridePackagePrivate.bqrs.
+Starting evaluation of codeql/java-queries/Language Abuse/TypeVariableHidesType.ql.
+[14/244 eval 6ms] Evaluation done; writing results to codeql/java-queries/Language Abuse/TypeVarExtendsFinalType.bqrs.
+Starting evaluation of codeql/java-queries/Language Abuse/UselessNullCheck.ql.
+[15/244 eval 13ms] Evaluation done; writing results to codeql/java-queries/Language Abuse/TypeVariableHidesType.bqrs.
+Starting evaluation of codeql/java-queries/Language Abuse/UselessTypeTest.ql.
+Starting evaluation of codeql/java-queries/Language Abuse/WrappedIterator.ql.
+Starting evaluation of codeql/java-queries/Likely Bugs/Arithmetic/BadAbsOfRandom.ql.
+[16/244 eval 712ms] Evaluation done; writing results to codeql/java-queries/Language Abuse/UselessNullCheck.bqrs.
+[17/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Language Abuse/UselessTypeTest.bqrs.
+[18/244 eval 1ms] Evaluation done; writing results to codeql/java-queries/Language Abuse/WrappedIterator.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Arithmetic/ConstantExpAppearsNonConstant.ql.
+[19/244 eval 8ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Arithmetic/BadAbsOfRandom.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Arithmetic/InformationLoss.ql.
+[20/244 eval 8ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Arithmetic/ConstantExpAppearsNonConstant.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Arithmetic/IntMultToLong.ql.
+Starting evaluation of codeql/java-queries/Likely Bugs/Arithmetic/LShiftLargerThanTypeWidth.ql.
+Starting evaluation of codeql/java-queries/Likely Bugs/Arithmetic/MultiplyRemainder.ql.
+Starting evaluation of codeql/java-queries/Likely Bugs/Arithmetic/RandomUsedOnce.ql.
+[21/244 eval 6ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Arithmetic/InformationLoss.bqrs.
+[22/244 eval 1ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Arithmetic/IntMultToLong.bqrs.
+[23/244 eval 3ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Arithmetic/LShiftLargerThanTypeWidth.bqrs.
+[24/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Arithmetic/MultiplyRemainder.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Arithmetic/WhitespaceContradictsPrecedence.ql.
+[25/244 eval 5ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Arithmetic/RandomUsedOnce.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Cloning/MissingCallToSuperClone.ql.
+Starting evaluation of codeql/java-queries/Likely Bugs/Cloning/MissingMethodClone.ql.
+[26/244 eval 3ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Arithmetic/WhitespaceContradictsPrecedence.bqrs.
+[27/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Cloning/MissingCallToSuperClone.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Collections/ArrayIndexOutOfBounds.ql.
+[28/244 eval 4ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Cloning/MissingMethodClone.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Collections/ContainsTypeMismatch.ql.
+[29/244 eval 7ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Collections/ArrayIndexOutOfBounds.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Collections/IteratorRemoveMayFail.ql.
+[30/244 eval 16ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Collections/ContainsTypeMismatch.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Collections/ReadOnlyContainer.ql.
+[31/244 eval 3ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Collections/IteratorRemoveMayFail.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Collections/RemoveTypeMismatch.ql.
+[32/244 eval 831ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Collections/ReadOnlyContainer.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Collections/WriteOnlyContainer.ql.
+[33/244 eval 1ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Collections/RemoveTypeMismatch.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Comparison/CompareIdenticalValues.ql.
+[34/244 eval 17ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Collections/WriteOnlyContainer.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Comparison/CovariantCompareTo.ql.
+[35/244 eval 7ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Comparison/CompareIdenticalValues.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Comparison/CovariantEquals.ql.
+[36/244 eval 8ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Comparison/CovariantCompareTo.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Comparison/EqualsArray.ql.
+[37/244 eval 5ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Comparison/CovariantEquals.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Comparison/HashedButNoHash.ql.
+[38/244 eval 7ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Comparison/EqualsArray.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Comparison/IncomparableEquals.ql.
+[39/244 eval 3ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Comparison/HashedButNoHash.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Comparison/InconsistentCompareTo.ql.
+[40/244 eval 6ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Comparison/IncomparableEquals.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Comparison/InconsistentEqualsHashCode.ql.
+[41/244 eval 10ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Comparison/InconsistentCompareTo.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Comparison/MissingInstanceofInEquals.ql.
+[42/244 eval 4ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Comparison/InconsistentEqualsHashCode.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Comparison/RefEqBoxed.ql.
+[43/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Comparison/MissingInstanceofInEquals.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Comparison/StringComparison.ql.
+[44/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Comparison/RefEqBoxed.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Comparison/UselessComparisonTest.ql.
+[45/244 eval 9ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Comparison/StringComparison.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Comparison/WrongNanComparison.ql.
+[46/244 eval 7ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Comparison/UselessComparisonTest.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Concurrency/CallsToConditionWait.ql.
+Starting evaluation of codeql/java-queries/Likely Bugs/Concurrency/CallsToRunnableRun.ql.
+Starting evaluation of codeql/java-queries/Likely Bugs/Concurrency/DateFormatThreadUnsafe.ql.
+[47/244 eval 5ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Comparison/WrongNanComparison.bqrs.
+[48/244 eval 1ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Concurrency/CallsToRunnableRun.bqrs.
+[49/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Concurrency/CallsToConditionWait.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Concurrency/DoubleCheckedLocking.ql.
+Starting evaluation of codeql/java-queries/Likely Bugs/Concurrency/DoubleCheckedLockingWithInitRace.ql.
+Starting evaluation of codeql/java-queries/Likely Bugs/Concurrency/FutileSynchOnField.ql.
+Starting evaluation of codeql/java-queries/Likely Bugs/Concurrency/NonSynchronizedOverride.ql.
+[50/244 eval 8ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Concurrency/DateFormatThreadUnsafe.bqrs.
+[51/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Concurrency/DoubleCheckedLocking.bqrs.
+[52/244 eval 1ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Concurrency/DoubleCheckedLockingWithInitRace.bqrs.
+[53/244 eval 1ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Concurrency/FutileSynchOnField.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Concurrency/NotifyNotNotifyAll.ql.
+Starting evaluation of codeql/java-queries/Likely Bugs/Concurrency/SleepWithLock.ql.
+[54/244 eval 10ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Concurrency/NonSynchronizedOverride.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Concurrency/StartInConstructor.ql.
+[55/244 eval 1ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Concurrency/NotifyNotNotifyAll.bqrs.
+[56/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Concurrency/SleepWithLock.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Concurrency/SynchOnBoxedType.ql.
+Starting evaluation of codeql/java-queries/Likely Bugs/Concurrency/SynchSetUnsynchGet.ql.
+[57/244 eval 5ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Concurrency/StartInConstructor.bqrs.
+[58/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Concurrency/SynchOnBoxedType.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Concurrency/SynchWriteObject.ql.
+[59/244 eval 8ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Concurrency/SynchSetUnsynchGet.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Concurrency/UnreleasedLock.ql.
+[60/244 eval 16ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Concurrency/SynchWriteObject.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Finalization/NullifiedSuperFinalize.ql.
+Starting evaluation of codeql/java-queries/Likely Bugs/Frameworks/JUnit/BadSuiteMethod.ql.
+[61/244 eval 7ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Concurrency/UnreleasedLock.bqrs.
+[62/244 eval 3ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Finalization/NullifiedSuperFinalize.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Frameworks/Swing/BadlyOverriddenAdapter.ql.
+Starting evaluation of codeql/java-queries/Likely Bugs/Inheritance/NoNonFinalInConstructor.ql.
+[63/244 eval 4ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Frameworks/JUnit/BadSuiteMethod.bqrs.
+[64/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Frameworks/Swing/BadlyOverriddenAdapter.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Likely Typos/ContainerSizeCmpZero.ql.
+Starting evaluation of codeql/java-queries/Likely Bugs/Likely Typos/ContradictoryTypeChecks.ql.
+Starting evaluation of codeql/java-queries/Likely Bugs/Likely Typos/DangerousNonCircuitLogic.ql.
+Starting evaluation of codeql/java-queries/Likely Bugs/Likely Typos/EqualsTypo.ql.
+[65/244 eval 14ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Inheritance/NoNonFinalInConstructor.bqrs.
+[66/244 eval 1ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Likely Typos/DangerousNonCircuitLogic.bqrs.
+[67/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Likely Typos/ContradictoryTypeChecks.bqrs.
+[68/244 eval 3ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Likely Typos/ContainerSizeCmpZero.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Likely Typos/HashCodeTypo.ql.
+Starting evaluation of codeql/java-queries/Likely Bugs/Likely Typos/MissingFormatArg.ql.
+[69/244 eval 3ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Likely Typos/EqualsTypo.bqrs.
+[70/244 eval 1ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Likely Typos/HashCodeTypo.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Likely Typos/MissingSpaceTypo.ql.
+[71/244 eval 4ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Likely Typos/MissingFormatArg.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Likely Typos/SelfAssignment.ql.
+Starting evaluation of codeql/java-queries/Likely Bugs/Likely Typos/StringBufferCharInit.ql.
+[72/244 eval 3ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Likely Typos/MissingSpaceTypo.bqrs.
+[73/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Likely Typos/SelfAssignment.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Likely Typos/SuspiciousDateFormat.ql.
+Starting evaluation of codeql/java-queries/Likely Bugs/Likely Typos/ToStringTypo.ql.
+[74/244 eval 5ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Likely Typos/StringBufferCharInit.bqrs.
+[75/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Likely Typos/SuspiciousDateFormat.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Likely Typos/UnusedFormatArg.ql.
+Starting evaluation of codeql/java-queries/Likely Bugs/Nullness/NullAlways.ql.
+[76/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Likely Typos/ToStringTypo.bqrs.
+[77/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Likely Typos/UnusedFormatArg.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Nullness/NullExprDeref.ql.
+[78/244 eval 8ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Nullness/NullAlways.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Nullness/NullMaybe.ql.
+[79/244 eval 3ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Nullness/NullExprDeref.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Reflection/AnnotationPresentCheck.ql.
+[80/244 eval 23ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Nullness/NullMaybe.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Resource Leaks/CloseReader.ql.
+[81/244 eval 3ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Reflection/AnnotationPresentCheck.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Resource Leaks/CloseSql.ql.
+[82/244 eval 3ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Resource Leaks/CloseReader.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Resource Leaks/CloseWriter.ql.
+[83/244 eval 3ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Resource Leaks/CloseSql.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Serialization/IncorrectSerialVersionUID.ql.
+[84/244 eval 4ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Resource Leaks/CloseWriter.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Serialization/IncorrectSerializableMethods.ql.
+[85/244 eval 3ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Serialization/IncorrectSerialVersionUID.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Serialization/MissingVoidConstructorOnExternalizable.ql.
+[86/244 eval 24ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Serialization/IncorrectSerializableMethods.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Serialization/MissingVoidConstructorsOnSerializable.ql.
+[87/244 eval 10ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Serialization/MissingVoidConstructorOnExternalizable.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Serialization/NonSerializableInnerClass.ql.
+[88/244 eval 6ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Serialization/MissingVoidConstructorsOnSerializable.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Serialization/ReadResolveObject.ql.
+[89/244 eval 10ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Serialization/NonSerializableInnerClass.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Statements/ContinueInFalseLoop.ql.
+[90/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Serialization/ReadResolveObject.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Statements/MissingEnumInSwitch.ql.
+Starting evaluation of codeql/java-queries/Likely Bugs/Statements/PartiallyMaskedCatch.ql.
+[91/244 eval 1ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Statements/ContinueInFalseLoop.bqrs.
+[92/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Statements/MissingEnumInSwitch.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Statements/UseBraces.ql.
+Starting evaluation of codeql/java-queries/Likely Bugs/Termination/ConstantLoopCondition.ql.
+[93/244 eval 3ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Statements/PartiallyMaskedCatch.bqrs.
+[94/244 eval 1ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Statements/UseBraces.bqrs.
+Starting evaluation of codeql/java-queries/Likely Bugs/Termination/SpinOnField.ql.
+Starting evaluation of codeql/java-queries/Metrics/Summaries/LinesOfCode.ql.
+[95/244 eval 3ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Termination/ConstantLoopCondition.bqrs.
+Starting evaluation of codeql/java-queries/Metrics/Summaries/LinesOfCodeJava.ql.
+[96/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Likely Bugs/Termination/SpinOnField.bqrs.
+Starting evaluation of codeql/java-queries/Metrics/Summaries/LinesOfCodeKotlin.ql.
+Starting evaluation of codeql/java-queries/Performance/InefficientEmptyStringTest.ql.
+Starting evaluation of codeql/java-queries/Performance/InefficientKeySetIterator.ql.
+Starting evaluation of codeql/java-queries/Performance/InefficientOutputStream.ql.
+[97/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Metrics/Summaries/LinesOfCode.bqrs.
+[98/244 eval 1ms] Evaluation done; writing results to codeql/java-queries/Metrics/Summaries/LinesOfCodeJava.bqrs.
+[99/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Metrics/Summaries/LinesOfCodeKotlin.bqrs.
+[100/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Performance/InefficientEmptyStringTest.bqrs.
+[101/244 eval 1ms] Evaluation done; writing results to codeql/java-queries/Performance/InefficientKeySetIterator.bqrs.
+Starting evaluation of codeql/java-queries/Performance/InefficientPrimConstructor.ql.
+Starting evaluation of codeql/java-queries/Performance/InnerClassCouldBeStatic.ql.
+[102/244 eval 15ms] Evaluation done; writing results to codeql/java-queries/Performance/InefficientOutputStream.bqrs.
+[103/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Performance/InefficientPrimConstructor.bqrs.
+Starting evaluation of codeql/java-queries/Performance/NewStringString.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-020/OverlyLargeRange.ql.
+[104/244 eval 15ms] Evaluation done; writing results to codeql/java-queries/Performance/InnerClassCouldBeStatic.bqrs.
+[105/244 eval 3ms] Evaluation done; writing results to codeql/java-queries/Performance/NewStringString.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-022/TaintedPath.ql.
+[106/244 eval 29ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-020/OverlyLargeRange.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-022/ZipSlip.ql.
+[107/244 eval 38ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-022/TaintedPath.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-023/PartialPathTraversal.ql.
+[108/244 eval 13ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-022/ZipSlip.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-023/PartialPathTraversalFromRemote.ql.
+[109/244 eval 4ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-023/PartialPathTraversal.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-074/JndiInjection.ql.
+[110/244 eval 12ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-023/PartialPathTraversalFromRemote.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-074/XsltInjection.ql.
+[111/244 eval 21ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-074/JndiInjection.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-078/ExecRelative.ql.
+[112/244 eval 12ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-074/XsltInjection.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-078/ExecTainted.ql.
+[113/244 eval 3ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-078/ExecRelative.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-078/ExecTaintedEnvironment.ql.
+[114/244 eval 15ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-078/ExecTainted.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-078/ExecUnescaped.ql.
+[115/244 eval 16ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-078/ExecTaintedEnvironment.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-079/AndroidWebViewAddJavascriptInterface.ql.
+[116/244 eval 3ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-078/ExecUnescaped.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-079/AndroidWebViewSettingsEnabledJavaScript.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-079/XSS.ql.
+[117/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-079/AndroidWebViewAddJavascriptInterface.bqrs.
+[118/244 eval 1ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-079/AndroidWebViewSettingsEnabledJavaScript.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-089/SqlConcatenated.ql.
+[119/244 eval 20ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-079/XSS.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-089/SqlTainted.ql.
+[120/244 eval 39ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-089/SqlConcatenated.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-090/LdapInjection.ql.
+[121/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-089/SqlTainted.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-094/ArbitraryApkInstallation.ql.
+[122/244 eval 11ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-090/LdapInjection.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-094/GroovyInjection.ql.
+[123/244 eval 13ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-094/ArbitraryApkInstallation.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-094/InsecureBeanValidation.ql.
+[124/244 eval 6ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-094/GroovyInjection.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-094/JexlInjection.ql.
+[125/244 eval 12ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-094/InsecureBeanValidation.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-094/MvelInjection.ql.
+[126/244 eval 7ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-094/JexlInjection.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-094/SpelInjection.ql.
+[127/244 eval 9ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-094/MvelInjection.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-094/TemplateInjection.ql.
+[128/244 eval 13ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-094/SpelInjection.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-1004/SensitiveCookieNotHttpOnly.ql.
+[129/244 eval 10ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-094/TemplateInjection.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-1104/MavenPomDependsOnBintray.ql.
+[130/244 eval 15ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-1004/SensitiveCookieNotHttpOnly.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-113/NettyResponseSplitting.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-113/ResponseSplitting.ql.
+[131/244 eval 3ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-1104/MavenPomDependsOnBintray.bqrs.
+[132/244 eval 1ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-113/NettyResponseSplitting.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-117/LogInjection.ql.
+[133/244 eval 9ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-113/ResponseSplitting.bqrs.
+[134/244 eval 11ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-117/LogInjection.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-1204/StaticInitializationVector.ql.
+[135/244 eval 13ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-1204/StaticInitializationVector.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-129/ImproperValidationOfArrayConstruction.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-129/ImproperValidationOfArrayIndex.ql.
+[136/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-129/ImproperValidationOfArrayConstruction.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-134/ExternallyControlledFormatString.ql.
+[137/244 eval 11ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-129/ImproperValidationOfArrayIndex.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-190/ArithmeticTainted.ql.
+[138/244 eval 6ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-134/ExternallyControlledFormatString.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-190/ArithmeticUncontrolled.ql.
+[139/244 eval 68ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-190/ArithmeticTainted.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-190/ComparisonWithWiderType.ql.
+[140/244 eval 11ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-190/ArithmeticUncontrolled.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-200/AndroidSensitiveNotifications.ql.
+[141/244 eval 6ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-190/ComparisonWithWiderType.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-200/AndroidSensitiveTextField.ql.
+[142/244 eval 27ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-200/AndroidSensitiveNotifications.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-200/AndroidWebViewSettingsAllowsContentAccess.ql.
+[143/244 eval 9ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-200/AndroidSensitiveTextField.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-200/AndroidWebViewSettingsFileAccess.ql.
+[144/244 eval 7ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-200/AndroidWebViewSettingsAllowsContentAccess.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-200/SpringBootActuators.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-200/SpringBootActuatorsConfig/SpringBootActuatorsConfig.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-200/TempDirLocalInformationDisclosure.ql.
+[145/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-200/AndroidWebViewSettingsFileAccess.bqrs.
+[146/244 eval 1ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-200/SpringBootActuatorsConfig/SpringBootActuatorsConfig.bqrs.
+[147/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-200/SpringBootActuators.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-209/SensitiveDataExposureThroughErrorMessage.ql.
+[148/244 eval 18ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-200/TempDirLocalInformationDisclosure.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-209/StackTraceExposure.ql.
+[149/244 eval 4ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-209/SensitiveDataExposureThroughErrorMessage.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-266/IntentUriPermissionManipulation.ql.
+[150/244 eval 9ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-209/StackTraceExposure.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-273/UnsafeCertTrust.ql.
+[151/244 eval 6ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-266/IntentUriPermissionManipulation.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-287/AndroidInsecureKeys.ql.
+[152/244 eval 8ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-273/UnsafeCertTrust.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-287/AndroidInsecureLocalAuthentication.ql.
+[153/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-287/AndroidInsecureKeys.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-295/AndroidMissingCertificatePinning.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-295/ImproperWebViewCertificateValidation.ql.
+[154/244 eval 3ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-287/AndroidInsecureLocalAuthentication.bqrs.
+[155/244 eval 3ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-295/AndroidMissingCertificatePinning.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-295/InsecureTrustManager.ql.
+[156/244 eval 7ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-295/ImproperWebViewCertificateValidation.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-297/InsecureJavaMail.ql.
+[157/244 eval 12ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-295/InsecureTrustManager.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-297/UnsafeHostnameVerification.ql.
+[158/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-297/InsecureJavaMail.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-312/AllowBackupAttributeEnabled.ql.
+[159/244 eval 12ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-297/UnsafeHostnameVerification.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-312/CleartextStorageAndroidDatabase.ql.
+[160/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-312/AllowBackupAttributeEnabled.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-312/CleartextStorageAndroidFilesystem.ql.
+[161/244 eval 6ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-312/CleartextStorageAndroidDatabase.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-312/CleartextStorageCookie.ql.
+[162/244 eval 6ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-312/CleartextStorageAndroidFilesystem.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-312/CleartextStorageProperties.ql.
+[163/244 eval 5ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-312/CleartextStorageCookie.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-312/CleartextStorageSharedPrefs.ql.
+[164/244 eval 4ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-312/CleartextStorageProperties.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-326/InsufficientKeySize.ql.
+[165/244 eval 5ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-312/CleartextStorageSharedPrefs.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-327/BrokenCryptoAlgorithm.ql.
+[166/244 eval 12ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-326/InsufficientKeySize.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-327/MaybeBrokenCryptoAlgorithm.ql.
+[167/244 eval 17ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-327/BrokenCryptoAlgorithm.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-330/InsecureRandomness.ql.
+[168/244 eval 8ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-327/MaybeBrokenCryptoAlgorithm.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-335/PredictableSeed.ql.
+[169/244 eval 14ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-330/InsecureRandomness.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-338/JHipsterGeneratedPRNG.ql.
+[170/244 eval 3ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-335/PredictableSeed.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-347/MissingJWTSignatureCheck.ql.
+[171/244 eval 4ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-338/JHipsterGeneratedPRNG.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-352/CsrfUnprotectedRequestType.ql.
+[172/244 eval 20ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-347/MissingJWTSignatureCheck.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-352/SpringCSRFProtection.ql.
+[173/244 eval 12ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-352/CsrfUnprotectedRequestType.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-367/TOCTOURace.ql.
+[174/244 eval 5ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-352/SpringCSRFProtection.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-421/SocketAuthRace.ql.
+[175/244 eval 4ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-367/TOCTOURace.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-441/UnsafeContentUriResolution.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-470/FragmentInjection.ql.
+[176/244 eval 43ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-421/SocketAuthRace.bqrs.
+[177/244 eval 3ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-441/UnsafeContentUriResolution.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-470/FragmentInjectionInPreferenceActivity.ql.
+[178/244 eval 22ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-470/FragmentInjection.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-489/DebuggableAttributeEnabled.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-489/WebviewDebuggingEnabled.ql.
+[179/244 eval 1ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-470/FragmentInjectionInPreferenceActivity.bqrs.
+[180/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-489/DebuggableAttributeEnabled.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-501/TrustBoundaryViolation.ql.
+[181/244 eval 8ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-489/WebviewDebuggingEnabled.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-502/UnsafeDeserialization.ql.
+[182/244 eval 15ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-501/TrustBoundaryViolation.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-522/InsecureBasicAuth.ql.
+[183/244 eval 58ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-502/UnsafeDeserialization.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-522/InsecureLdapAuth.ql.
+[184/244 eval 6ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-522/InsecureBasicAuth.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-524/SensitiveKeyboardCache.ql.
+[185/244 eval 13ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-522/InsecureLdapAuth.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-532/SensitiveInfoLog.ql.
+[186/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-524/SensitiveKeyboardCache.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-552/UrlForward.ql.
+[187/244 eval 11ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-532/SensitiveInfoLog.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-601/UrlRedirect.ql.
+[188/244 eval 13ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-552/UrlForward.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-611/XXE.ql.
+[189/244 eval 11ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-601/UrlRedirect.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-614/InsecureCookie.ql.
+[190/244 eval 10ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-611/XXE.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-643/XPathInjection.ql.
+[191/244 eval 4ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-614/InsecureCookie.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-676/PotentiallyDangerousFunction.ql.
+[192/244 eval 11ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-643/XPathInjection.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-681/NumericCastTainted.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-730/PolynomialReDoS.ql.
+[193/244 eval 6ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-676/PotentiallyDangerousFunction.bqrs.
+[194/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-681/NumericCastTainted.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-730/ReDoS.ql.
+[195/244 eval 11ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-730/PolynomialReDoS.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-730/RegexInjection.ql.
+[196/244 eval 4ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-730/ReDoS.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-732/ReadingFromWorldWritableFile.ql.
+[197/244 eval 6ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-730/RegexInjection.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-749/UnsafeAndroidAccess.ql.
+[198/244 eval 6ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-732/ReadingFromWorldWritableFile.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-780/RsaWithoutOaep.ql.
+[199/244 eval 9ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-749/UnsafeAndroidAccess.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-807/ConditionalBypass.ql.
+[200/244 eval 5ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-780/RsaWithoutOaep.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-807/TaintedPermissionsCheck.ql.
+[201/244 eval 10ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-807/ConditionalBypass.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-829/InsecureDependencyResolution.ql.
+[202/244 eval 11ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-807/TaintedPermissionsCheck.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-835/InfiniteLoop.ql.
+[203/244 eval 1ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-829/InsecureDependencyResolution.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-917/OgnlInjection.ql.
+[204/244 eval 6ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-835/InfiniteLoop.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-918/RequestForgery.ql.
+[205/244 eval 14ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-917/OgnlInjection.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-925/ImproperIntentVerification.ql.
+[206/244 eval 12ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-918/RequestForgery.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-926/ContentProviderIncompletePermissions.ql.
+[207/244 eval 1ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-925/ImproperIntentVerification.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-926/ImplicitlyExportedAndroidComponent.ql.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-927/ImplicitPendingIntents.ql.
+[208/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-926/ContentProviderIncompletePermissions.bqrs.
+[209/244 eval 1ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-926/ImplicitlyExportedAndroidComponent.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-927/SensitiveCommunication.ql.
+[210/244 eval 9ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-927/ImplicitPendingIntents.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-927/SensitiveResultReceiver.ql.
+[211/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-927/SensitiveCommunication.bqrs.
+Starting evaluation of codeql/java-queries/Security/CWE/CWE-940/AndroidIntentRedirection.ql.
+[212/244 eval 11ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-927/SensitiveResultReceiver.bqrs.
+Starting evaluation of codeql/java-queries/Telemetry/DatabaseQualityDiagnostics.ql.
+[213/244 eval 12ms] Evaluation done; writing results to codeql/java-queries/Security/CWE/CWE-940/AndroidIntentRedirection.bqrs.
+Starting evaluation of codeql/java-queries/Telemetry/ExternalLibraryUsage.ql.
+[214/244 eval 3ms] Evaluation done; writing results to codeql/java-queries/Telemetry/DatabaseQualityDiagnostics.bqrs.
+Starting evaluation of codeql/java-queries/Telemetry/ExtractorInformation.ql.
+[215/244 eval 10ms] Evaluation done; writing results to codeql/java-queries/Telemetry/ExternalLibraryUsage.bqrs.
+Starting evaluation of codeql/java-queries/Telemetry/SupportedExternalApis.ql.
+[216/244 eval 5ms] Evaluation done; writing results to codeql/java-queries/Telemetry/ExtractorInformation.bqrs.
+Starting evaluation of codeql/java-queries/Telemetry/SupportedExternalSinks.ql.
+[217/244 eval 59ms] Evaluation done; writing results to codeql/java-queries/Telemetry/SupportedExternalApis.bqrs.
+Starting evaluation of codeql/java-queries/Telemetry/SupportedExternalSources.ql.
+[218/244 eval 21ms] Evaluation done; writing results to codeql/java-queries/Telemetry/SupportedExternalSinks.bqrs.
+[219/244 eval 7ms] Evaluation done; writing results to codeql/java-queries/Telemetry/SupportedExternalSources.bqrs.
+Starting evaluation of codeql/java-queries/Telemetry/SupportedExternalTaint.ql.
+Starting evaluation of codeql/java-queries/Telemetry/UnsupportedExternalAPIs.ql.
+Starting evaluation of codeql/java-queries/Violations of Best Practice/Boxed Types/BoxedVariable.ql.
+[220/244 eval 31ms] Evaluation done; writing results to codeql/java-queries/Telemetry/SupportedExternalTaint.bqrs.
+Starting evaluation of codeql/java-queries/Violations of Best Practice/Dead Code/CreatesEmptyZip.ql.
+[221/244 eval 3ms] Evaluation done; writing results to codeql/java-queries/Telemetry/UnsupportedExternalAPIs.bqrs.
+Starting evaluation of codeql/java-queries/Violations of Best Practice/Dead Code/DeadRefTypes.ql.
+[222/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Violations of Best Practice/Boxed Types/BoxedVariable.bqrs.
+[223/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Violations of Best Practice/Dead Code/CreatesEmptyZip.bqrs.
+Starting evaluation of codeql/java-queries/Violations of Best Practice/Dead Code/InterfaceCannotBeImplemented.ql.
+[224/244 eval 12ms] Evaluation done; writing results to codeql/java-queries/Violations of Best Practice/Dead Code/DeadRefTypes.bqrs.
+Starting evaluation of codeql/java-queries/Violations of Best Practice/Dead Code/UnreadLocal.ql.
+Starting evaluation of codeql/java-queries/Violations of Best Practice/Dead Code/UnusedLabel.ql.
+Starting evaluation of codeql/java-queries/Violations of Best Practice/Declarations/NoConstantsOnly.ql.
+[225/244 eval 4ms] Evaluation done; writing results to codeql/java-queries/Violations of Best Practice/Dead Code/InterfaceCannotBeImplemented.bqrs.
+[226/244 eval 1ms] Evaluation done; writing results to codeql/java-queries/Violations of Best Practice/Dead Code/UnusedLabel.bqrs.
+[227/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Violations of Best Practice/Dead Code/UnreadLocal.bqrs.
+Starting evaluation of codeql/java-queries/Violations of Best Practice/Exception Handling/IgnoreExceptionalReturn.ql.
+[228/244 eval 5ms] Evaluation done; writing results to codeql/java-queries/Violations of Best Practice/Declarations/NoConstantsOnly.bqrs.
+Starting evaluation of codeql/java-queries/Violations of Best Practice/Exception Handling/NumberFormatException.ql.
+Starting evaluation of codeql/java-queries/Violations of Best Practice/Implementation Hiding/AbstractToConcreteCollection.ql.
+Starting evaluation of codeql/java-queries/Violations of Best Practice/Implementation Hiding/ExposeRepresentation.ql.
+[229/244 eval 3ms] Evaluation done; writing results to codeql/java-queries/Violations of Best Practice/Exception Handling/IgnoreExceptionalReturn.bqrs.
+[230/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Violations of Best Practice/Implementation Hiding/AbstractToConcreteCollection.bqrs.
+[231/244 eval 3ms] Evaluation done; writing results to codeql/java-queries/Violations of Best Practice/Exception Handling/NumberFormatException.bqrs.
+Starting evaluation of codeql/java-queries/Violations of Best Practice/Implementation Hiding/GetClassGetResource.ql.
+[232/244 eval 5ms] Evaluation done; writing results to codeql/java-queries/Violations of Best Practice/Implementation Hiding/ExposeRepresentation.bqrs.
+Starting evaluation of codeql/java-queries/Violations of Best Practice/Naming Conventions/AmbiguousOuterSuper.ql.
+Starting evaluation of codeql/java-queries/Violations of Best Practice/Naming Conventions/ConfusingMethodNames.ql.
+[233/244 eval 7ms] Evaluation done; writing results to codeql/java-queries/Violations of Best Practice/Implementation Hiding/GetClassGetResource.bqrs.
+[234/244 eval 3ms] Evaluation done; writing results to codeql/java-queries/Violations of Best Practice/Naming Conventions/AmbiguousOuterSuper.bqrs.
+Starting evaluation of codeql/java-queries/Violations of Best Practice/Naming Conventions/ConfusingOverloading.ql.
+[235/244 eval 18ms] Evaluation done; writing results to codeql/java-queries/Violations of Best Practice/Naming Conventions/ConfusingMethodNames.bqrs.
+Starting evaluation of codeql/java-queries/Violations of Best Practice/Naming Conventions/FieldMasksSuperField.ql.
+[236/244 eval 22ms] Evaluation done; writing results to codeql/java-queries/Violations of Best Practice/Naming Conventions/ConfusingOverloading.bqrs.
+Starting evaluation of codeql/java-queries/Violations of Best Practice/Naming Conventions/LocalShadowsFieldConfusing.ql.
+Starting evaluation of codeql/java-queries/Violations of Best Practice/Naming Conventions/SameNameAsSuper.ql.
+Starting evaluation of codeql/java-queries/Violations of Best Practice/Undesirable Calls/CallsToRunFinalizersOnExit.ql.
+[237/244 eval 3ms] Evaluation done; writing results to codeql/java-queries/Violations of Best Practice/Naming Conventions/FieldMasksSuperField.bqrs.
+Starting evaluation of codeql/java-queries/Violations of Best Practice/Undesirable Calls/CallsToStringToString.ql.
+[238/244 eval 1ms] Evaluation done; writing results to codeql/java-queries/Violations of Best Practice/Naming Conventions/LocalShadowsFieldConfusing.bqrs.
+Starting evaluation of codeql/java-queries/Violations of Best Practice/Undesirable Calls/DefaultToString.ql.
+[239/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Violations of Best Practice/Undesirable Calls/CallsToRunFinalizersOnExit.bqrs.
+[240/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Violations of Best Practice/Naming Conventions/SameNameAsSuper.bqrs.
+[241/244 eval 3ms] Evaluation done; writing results to codeql/java-queries/Violations of Best Practice/Undesirable Calls/CallsToStringToString.bqrs.
+Starting evaluation of codeql/java-queries/Violations of Best Practice/Undesirable Calls/NextFromIterator.ql.
+Starting evaluation of codeql/java-queries/Violations of Best Practice/Undesirable Calls/PrintLnArray.ql.
+[242/244 eval 5ms] Evaluation done; writing results to codeql/java-queries/Violations of Best Practice/Undesirable Calls/DefaultToString.bqrs.
+[243/244 eval 2ms] Evaluation done; writing results to codeql/java-queries/Violations of Best Practice/Undesirable Calls/NextFromIterator.bqrs.
+[244/244 eval 367ms] Evaluation done; writing results to codeql/java-queries/Violations of Best Practice/Undesirable Calls/PrintLnArray.bqrs.
+Shutting down query evaluator.
+Interpreting results.
+CodeQL scanned 8 out of 8 Java/Kotlin files in this invocation. Typically CodeQL is configured to analyze a single CodeQL language per invocation, so check other invocations to determine overall coverage information.

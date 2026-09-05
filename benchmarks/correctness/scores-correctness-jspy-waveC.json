@@ -1,0 +1,1526 @@
+{
+ "groundTruth": {
+  "corpus": "benchmarks/correctness/corpus",
+  "entries": 67
+ },
+ "lineTolerance": 5,
+ "scores": [
+  {
+   "tool": "vantage",
+   "tp": 66,
+   "fp": 13,
+   "fn": 1,
+   "precision": 0.8354430379746836,
+   "recall": 0.9850746268656716,
+   "f1": 0.9041095890410958,
+   "tpDetails": [
+    {
+     "file": "benchmarks/correctness/corpus/clockassumption_js.js",
+     "line": 3,
+     "type": "wall-clock-branch",
+     "gt": "clockassumption-01"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/clockassumption_js.js",
+     "line": 7,
+     "type": "wall-clock-branch",
+     "gt": "clockassumption-03"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/clockassumption_js.js",
+     "line": 7,
+     "type": "hardcoded-date",
+     "gt": "clockassumption-02"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/clockassumption_js.js",
+     "line": 10,
+     "type": "timer-correctness",
+     "gt": "clockassumption-04"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/clockassumption_py.py",
+     "line": 2,
+     "type": "tz-naive-datetime",
+     "gt": "clockassumption-05"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/clockassumption_py.py",
+     "line": 3,
+     "type": "hardcoded-date",
+     "gt": "clockassumption-06"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/clockassumption_py.py",
+     "line": 5,
+     "type": "timer-correctness",
+     "gt": "clockassumption-07"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/concurrency_js.js",
+     "line": 2,
+     "type": "check-then-act",
+     "gt": "concurrency-01"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/concurrency_js.js",
+     "line": 6,
+     "type": "missing-await",
+     "gt": "concurrency-03"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/concurrency_js.js",
+     "line": 3,
+     "type": "shared-mutation",
+     "gt": "concurrency-02"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/concurrency_js.js",
+     "line": 9,
+     "type": "shared-mutation",
+     "gt": "concurrency-04"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/concurrency_py.py",
+     "line": 2,
+     "type": "check-then-act",
+     "gt": "concurrency-05"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/concurrency_py.py",
+     "line": 5,
+     "type": "missing-await",
+     "gt": "concurrency-07"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/concurrency_py.py",
+     "line": 3,
+     "type": "shared-mutation",
+     "gt": "concurrency-06"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/concurrency_py.py",
+     "line": 7,
+     "type": "shared-mutation",
+     "gt": "concurrency-08"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/contractdrift_js.js",
+     "line": 2,
+     "type": "predicate-side-effect",
+     "gt": "contractdrift-01"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/contractdrift_js.js",
+     "line": 7,
+     "type": "contract-throw",
+     "gt": "contractdrift-02"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/contractdrift_js.js",
+     "line": 12,
+     "type": "contract-write",
+     "gt": "contractdrift-03"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/contractdrift_js.js",
+     "line": 17,
+     "type": "contract-returns",
+     "gt": "contractdrift-04"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/contractdrift_js.js",
+     "line": 21,
+     "type": "validator-truthy",
+     "gt": "contractdrift-05"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/contractdrift_py.py",
+     "line": 2,
+     "type": "predicate-side-effect",
+     "gt": "contractdrift-06"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/contractdrift_py.py",
+     "line": 5,
+     "type": "contract-throw",
+     "gt": "contractdrift-07"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/contractdrift_py.py",
+     "line": 12,
+     "type": "validator-truthy",
+     "gt": "contractdrift-08"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/correctness.test.js",
+     "line": 6,
+     "type": "assertion-free-test",
+     "gt": "testintegrity-02"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/correctness.test.js",
+     "line": 1,
+     "type": "mocked-unit-under-test",
+     "gt": "testintegrity-01"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/correctness.test.js",
+     "line": 17,
+     "type": "swallowed-error-in-test",
+     "gt": "testintegrity-04"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/correctness.test.js",
+     "line": 9,
+     "type": "snapshot-only-test",
+     "gt": "testintegrity-03"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/cost_js.js",
+     "line": 3,
+     "type": "paid-call-in-loop",
+     "gt": "cost-01"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/cost_js.js",
+     "line": 9,
+     "type": "paid-call-in-loop",
+     "gt": "cost-04"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/cost_js.js",
+     "line": 6,
+     "type": "unpaginated-list",
+     "gt": "cost-02"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/cost_js.js",
+     "line": 8,
+     "type": "uncapped-retry",
+     "gt": "cost-03"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/cost_js.js",
+     "line": 14,
+     "type": "unguarded-recursion",
+     "gt": "cost-05"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/cost_py.py",
+     "line": 3,
+     "type": "paid-call-in-loop",
+     "gt": "cost-06"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/cost_py.py",
+     "line": 9,
+     "type": "paid-call-in-loop",
+     "gt": "cost-09"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/cost_py.py",
+     "line": 5,
+     "type": "unpaginated-list",
+     "gt": "cost-07"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/cost_py.py",
+     "line": 8,
+     "type": "uncapped-retry",
+     "gt": "cost-08"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/cost_py.py",
+     "line": 13,
+     "type": "unguarded-recursion",
+     "gt": "cost-10"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/kepler_js.js",
+     "line": 4,
+     "type": "swallowed-error",
+     "gt": "kepler-01"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/kepler_js.js",
+     "line": 6,
+     "type": "off-by-one",
+     "gt": "kepler-02"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/kepler_js.js",
+     "line": 9,
+     "type": "loose-equality",
+     "gt": "kepler-03"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/kepler_js.js",
+     "line": 12,
+     "type": "parseint-radix",
+     "gt": "kepler-04"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/kepler_js.js",
+     "line": 17,
+     "type": "unreachable-code",
+     "gt": "kepler-05"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/kepler_js.js",
+     "line": 19,
+     "type": "dead-async",
+     "gt": "kepler-06"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/kepler_js.js",
+     "line": 22,
+     "type": "nan-compare",
+     "gt": "kepler-07"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/kepler_js.js",
+     "line": 25,
+     "type": "typeof-typo",
+     "gt": "kepler-08"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/kepler_py.py",
+     "line": 7,
+     "type": "swallowed-error",
+     "gt": "kepler-11"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/kepler_py.py",
+     "line": 2,
+     "type": "mutable-default",
+     "gt": "kepler-09"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/kepler_py.py",
+     "line": 7,
+     "type": "bare-except",
+     "gt": "kepler-10"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/kepler_py.py",
+     "line": 9,
+     "type": "is-compare",
+     "gt": "kepler-12"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/kepler_py.py",
+     "line": 15,
+     "type": "return-in-finally",
+     "gt": "kepler-13"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/privacy_js.js",
+     "line": 3,
+     "type": "object-in-log",
+     "gt": "privacy-01"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/privacy_js.js",
+     "line": 6,
+     "type": "error-to-client",
+     "gt": "privacy-02"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/privacy_js.js",
+     "line": 8,
+     "type": "db-row-in-error",
+     "gt": "privacy-03"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/privacy_js.js",
+     "line": 9,
+     "type": "pii-in-log",
+     "gt": "privacy-04"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/privacy_py.py",
+     "line": 2,
+     "type": "object-in-log",
+     "gt": "privacy-05"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/privacy_py.py",
+     "line": 3,
+     "type": "error-to-client",
+     "gt": "privacy-06"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/privacy_py.py",
+     "line": 4,
+     "type": "db-row-in-error",
+     "gt": "privacy-07"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/privacy_py.py",
+     "line": 5,
+     "type": "pii-in-log",
+     "gt": "privacy-08"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/resourceleak_js.js",
+     "line": 2,
+     "type": "timer-leak",
+     "gt": "resourceleak-01"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/resourceleak_js.js",
+     "line": 8,
+     "type": "listener-leak",
+     "gt": "resourceleak-03"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/resourceleak_js.js",
+     "line": 10,
+     "type": "unclosed-handle",
+     "gt": "resourceleak-04"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/resourceleak_py.py",
+     "line": 3,
+     "type": "open-leak",
+     "gt": "resourceleak-05"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/test_correctness.py",
+     "line": 4,
+     "type": "assertion-free-test",
+     "gt": "testintegrity-05"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/test_correctness.py",
+     "line": 9,
+     "type": "mocked-unit-under-test",
+     "gt": "testintegrity-06"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/test_correctness.py",
+     "line": 18,
+     "type": "swallowed-error-in-test",
+     "gt": "testintegrity-07"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/test_correctness.py",
+     "line": 23,
+     "type": "snapshot-only-test",
+     "gt": "testintegrity-09"
+    }
+   ],
+   "fpDetails": [
+    {
+     "file": "benchmarks/correctness/corpus/concurrency_js.js",
+     "line": 5,
+     "type": "dead-async",
+     "description": "Async function never awaits \u2014 callers get a promise for synchronous work, errors surface async"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/contractdrift_js.js",
+     "line": 13,
+     "type": "shared-mutation",
+     "description": "Unsynchronized mutation of shared 'cache' \u2014 concurrent executions can interleave and lose updates"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/correctness.test.js",
+     "line": 17,
+     "type": "swallowed-error",
+     "description": "Empty catch block swallows the error \u2014 the failure never reaches any caller"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/cost_js.js",
+     "line": 10,
+     "type": "shared-mutation",
+     "description": "Unsynchronized mutation of shared 'cache' \u2014 concurrent executions can interleave and lose updates"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/cost_py.py",
+     "line": 10,
+     "type": "shared-mutation",
+     "description": "Unsynchronized mutation of shared 'cache' \u2014 threads interleave here without a lock"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/privacy_js.js",
+     "line": 3,
+     "type": "injection",
+     "description": "[NEBULA] Tainted value from Express req.body reaches console.log \u2014 console.log with user-controlled data \u2014 log injection"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/privacy_js.js",
+     "line": 9,
+     "type": "unreachable-code",
+     "description": "Statement after throw at the same level never executes"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/resourceleak_js.js",
+     "line": 11,
+     "type": "unpaginated-list",
+     "description": "List-all/describe-all call with no pagination token nearby \u2014 one call can return (and bill) the whole table"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/resourceleak_js.js",
+     "line": 5,
+     "type": "timer-leak",
+     "description": "setTimeout handle is stored but never cleared \u2014 a cancelled path cannot retract the callback"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/test_correctness.py",
+     "line": 18,
+     "type": "injection",
+     "description": "[NEBULA] except Exception: pass \u2014 generic_catch (CWE-396)"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/test_correctness.py",
+     "line": 18,
+     "type": "injection",
+     "description": "[NEBULA] swallowed Exception handler \u2014 improper_exception (CWE-755)"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/test_correctness.py",
+     "line": 18,
+     "type": "swallowed-error",
+     "description": "Exception handler body is pass \u2014 the failure is acknowledged nowhere"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/test_correctness.py",
+     "line": 23,
+     "type": "assertion-free-test",
+     "description": "Test case contains no assertion \u2014 it passes whether the unit works or not"
+    }
+   ],
+   "fnDetails": [
+    {
+     "id": "testintegrity-10",
+     "file": "benchmarks/correctness/corpus/test_correctness.py",
+     "line": 20,
+     "type": "tautological-assert",
+     "description": "assert True always passes; test_risky certifies nothing."
+    }
+   ],
+   "provenance": {
+    "findings": "benchmarks/correctness/vantage-correctness-jspy-waveC.json",
+    "dual_run": "byte-identical e1/e2",
+    "engines": "Wave C: TS/JS recursion fix + cost window-bleed fix + contractdrift isJAVA scoping fix"
+   }
+  },
+  {
+   "tool": "codeql-quality",
+   "tp": 9,
+   "fp": 6,
+   "fn": 58,
+   "precision": 0.6,
+   "recall": 0.13432835820895522,
+   "f1": 0.21951219512195122,
+   "tpDetails": [
+    {
+     "file": "benchmarks/correctness/corpus/resourceleak_py.py",
+     "line": 3,
+     "type": "open-leak",
+     "gt": "resourceleak-05"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/kepler_py.py",
+     "line": 7,
+     "type": "swallowed-error",
+     "gt": "kepler-11"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/kepler_py.py",
+     "line": 15,
+     "type": "return-in-finally",
+     "gt": "kepler-13"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/kepler_py.py",
+     "line": 9,
+     "type": "is-compare",
+     "gt": "kepler-12"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/kepler_py.py",
+     "line": 3,
+     "type": "mutable-default",
+     "gt": "kepler-09"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/kepler_js.js",
+     "line": 25,
+     "type": "typeof-typo",
+     "gt": "kepler-08"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/kepler_js.js",
+     "line": 6,
+     "type": "off-by-one",
+     "gt": "kepler-02"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/kepler_js.js",
+     "line": 17,
+     "type": "unreachable-code",
+     "gt": "kepler-05"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/kepler_js.js",
+     "line": 22,
+     "type": "nan-compare",
+     "gt": "kepler-07"
+    }
+   ],
+   "fpDetails": [
+    {
+     "file": "benchmarks/correctness/corpus/test_correctness.py",
+     "line": 18,
+     "type": "swallowed-error",
+     "description": "'except' clause does nothing but pass and there is no explanatory comment."
+    },
+    {
+     "file": "benchmarks/correctness/corpus/cost_py.py",
+     "line": 11,
+     "type": "unreachable-code",
+     "description": "This statement is unreachable."
+    },
+    {
+     "file": "benchmarks/correctness/corpus/privacy_py.py",
+     "line": 4,
+     "type": "unreachable-code",
+     "description": "This statement is unreachable."
+    },
+    {
+     "file": "benchmarks/correctness/corpus/kepler_py.py",
+     "line": 15,
+     "type": "py/return-or-yield-outside-function",
+     "description": "'return' is used outside a function."
+    },
+    {
+     "file": "benchmarks/correctness/corpus/privacy_py.py",
+     "line": 3,
+     "type": "py/return-or-yield-outside-function",
+     "description": "'return' is used outside a function."
+    },
+    {
+     "file": "benchmarks/correctness/corpus/privacy_js.js",
+     "line": 9,
+     "type": "unreachable-code",
+     "description": "This statement is unreachable."
+    }
+   ],
+   "fnDetails": [
+    {
+     "id": "kepler-01",
+     "file": "benchmarks/correctness/corpus/kepler_js.js",
+     "line": 4,
+     "type": "swallowed-error",
+     "description": "Empty catch block silently discards the error."
+    },
+    {
+     "id": "kepler-03",
+     "file": "benchmarks/correctness/corpus/kepler_js.js",
+     "line": 9,
+     "type": "loose-equality",
+     "description": "== comparison invites type coercion surprises."
+    },
+    {
+     "id": "kepler-04",
+     "file": "benchmarks/correctness/corpus/kepler_js.js",
+     "line": 12,
+     "type": "parseint-radix",
+     "description": "parseInt without radix can parse as octal/hex."
+    },
+    {
+     "id": "kepler-06",
+     "file": "benchmarks/correctness/corpus/kepler_js.js",
+     "line": 19,
+     "type": "dead-async",
+     "description": "async function with no await does not need to be async."
+    },
+    {
+     "id": "kepler-10",
+     "file": "benchmarks/correctness/corpus/kepler_py.py",
+     "line": 7,
+     "type": "bare-except",
+     "description": "Bare except swallows every Python exception including system ones."
+    },
+    {
+     "id": "concurrency-01",
+     "file": "benchmarks/correctness/corpus/concurrency_js.js",
+     "line": 2,
+     "type": "check-then-act",
+     "description": "Guard check and mutating act are not atomic."
+    },
+    {
+     "id": "concurrency-02",
+     "file": "benchmarks/correctness/corpus/concurrency_js.js",
+     "line": 3,
+     "type": "shared-mutation",
+     "description": "Write to shared/module-level or cross-scope state."
+    },
+    {
+     "id": "concurrency-03",
+     "file": "benchmarks/correctness/corpus/concurrency_js.js",
+     "line": 6,
+     "type": "missing-await",
+     "description": "Async call left floating without await in an async flow."
+    },
+    {
+     "id": "concurrency-04",
+     "file": "benchmarks/correctness/corpus/concurrency_js.js",
+     "line": 9,
+     "type": "shared-mutation",
+     "description": "Write to shared/module-level or cross-scope state."
+    },
+    {
+     "id": "concurrency-05",
+     "file": "benchmarks/correctness/corpus/concurrency_py.py",
+     "line": 2,
+     "type": "check-then-act",
+     "description": "Guard check and mutating act are not atomic."
+    },
+    {
+     "id": "concurrency-06",
+     "file": "benchmarks/correctness/corpus/concurrency_py.py",
+     "line": 3,
+     "type": "shared-mutation",
+     "description": "Write to shared/module-level or cross-scope state."
+    },
+    {
+     "id": "concurrency-07",
+     "file": "benchmarks/correctness/corpus/concurrency_py.py",
+     "line": 5,
+     "type": "missing-await",
+     "description": "Async call left floating without await in an async flow."
+    },
+    {
+     "id": "concurrency-08",
+     "file": "benchmarks/correctness/corpus/concurrency_py.py",
+     "line": 7,
+     "type": "shared-mutation",
+     "description": "Write to shared/module-level or cross-scope state."
+    },
+    {
+     "id": "privacy-01",
+     "file": "benchmarks/correctness/corpus/privacy_js.js",
+     "line": 3,
+     "type": "object-in-log",
+     "description": "Whole request/user object passed to a log sink."
+    },
+    {
+     "id": "privacy-02",
+     "file": "benchmarks/correctness/corpus/privacy_js.js",
+     "line": 6,
+     "type": "error-to-client",
+     "description": "Raw error or stack sent to the client response."
+    },
+    {
+     "id": "privacy-03",
+     "file": "benchmarks/correctness/corpus/privacy_js.js",
+     "line": 8,
+     "type": "db-row-in-error",
+     "description": "Raw DB rows interpolated into an error message."
+    },
+    {
+     "id": "privacy-04",
+     "file": "benchmarks/correctness/corpus/privacy_js.js",
+     "line": 9,
+     "type": "pii-in-log",
+     "description": "Email/SSN/card-shaped literal written to a log sink."
+    },
+    {
+     "id": "privacy-05",
+     "file": "benchmarks/correctness/corpus/privacy_py.py",
+     "line": 2,
+     "type": "object-in-log",
+     "description": "Whole request/user object passed to a log sink."
+    },
+    {
+     "id": "privacy-06",
+     "file": "benchmarks/correctness/corpus/privacy_py.py",
+     "line": 3,
+     "type": "error-to-client",
+     "description": "Raw error or stack sent to the client response."
+    },
+    {
+     "id": "privacy-07",
+     "file": "benchmarks/correctness/corpus/privacy_py.py",
+     "line": 4,
+     "type": "db-row-in-error",
+     "description": "Raw DB rows interpolated into an error message."
+    },
+    {
+     "id": "privacy-08",
+     "file": "benchmarks/correctness/corpus/privacy_py.py",
+     "line": 5,
+     "type": "pii-in-log",
+     "description": "Email/SSN/card-shaped literal written to a log sink."
+    },
+    {
+     "id": "cost-01",
+     "file": "benchmarks/correctness/corpus/cost_js.js",
+     "line": 3,
+     "type": "paid-call-in-loop",
+     "description": "Billable/network call issued per loop iteration."
+    },
+    {
+     "id": "cost-02",
+     "file": "benchmarks/correctness/corpus/cost_js.js",
+     "line": 6,
+     "type": "unpaginated-list",
+     "description": "List/scan API called with no pagination tokens."
+    },
+    {
+     "id": "cost-03",
+     "file": "benchmarks/correctness/corpus/cost_js.js",
+     "line": 8,
+     "type": "uncapped-retry",
+     "description": "Unbounded retry loop with no attempt cap or backoff."
+    },
+    {
+     "id": "cost-04",
+     "file": "benchmarks/correctness/corpus/cost_js.js",
+     "line": 9,
+     "type": "paid-call-in-loop",
+     "description": "Billable/network call issued per loop iteration."
+    },
+    {
+     "id": "cost-05",
+     "file": "benchmarks/correctness/corpus/cost_js.js",
+     "line": 14,
+     "type": "unguarded-recursion",
+     "description": "Recursive call with no depth guard or base case."
+    },
+    {
+     "id": "cost-06",
+     "file": "benchmarks/correctness/corpus/cost_py.py",
+     "line": 3,
+     "type": "paid-call-in-loop",
+     "description": "Billable/network call issued per loop iteration."
+    },
+    {
+     "id": "cost-07",
+     "file": "benchmarks/correctness/corpus/cost_py.py",
+     "line": 5,
+     "type": "unpaginated-list",
+     "description": "List/scan API called with no pagination tokens."
+    },
+    {
+     "id": "cost-08",
+     "file": "benchmarks/correctness/corpus/cost_py.py",
+     "line": 8,
+     "type": "uncapped-retry",
+     "description": "Unbounded retry loop with no attempt cap or backoff."
+    },
+    {
+     "id": "cost-09",
+     "file": "benchmarks/correctness/corpus/cost_py.py",
+     "line": 9,
+     "type": "paid-call-in-loop",
+     "description": "Billable/network call issued per loop iteration."
+    },
+    {
+     "id": "cost-10",
+     "file": "benchmarks/correctness/corpus/cost_py.py",
+     "line": 13,
+     "type": "unguarded-recursion",
+     "description": "Recursive call with no depth guard or base case."
+    },
+    {
+     "id": "contractdrift-01",
+     "file": "benchmarks/correctness/corpus/contractdrift_js.js",
+     "line": 2,
+     "type": "predicate-side-effect",
+     "description": "Predicate (is*/has*/should*) mutates state or does I/O."
+    },
+    {
+     "id": "contractdrift-02",
+     "file": "benchmarks/correctness/corpus/contractdrift_js.js",
+     "line": 7,
+     "type": "contract-throw",
+     "description": "Function documented never-throws contains a throw."
+    },
+    {
+     "id": "contractdrift-03",
+     "file": "benchmarks/correctness/corpus/contractdrift_js.js",
+     "line": 12,
+     "type": "contract-write",
+     "description": "Function documented read-only/pure performs a write."
+    },
+    {
+     "id": "contractdrift-04",
+     "file": "benchmarks/correctness/corpus/contractdrift_js.js",
+     "line": 17,
+     "type": "contract-returns",
+     "description": "@returns-documented function has no value-returning path."
+    },
+    {
+     "id": "contractdrift-05",
+     "file": "benchmarks/correctness/corpus/contractdrift_js.js",
+     "line": 21,
+     "type": "validator-truthy",
+     "description": "Validator returns non-boolean truthy (1/\"yes\") instead of boolean."
+    },
+    {
+     "id": "contractdrift-06",
+     "file": "benchmarks/correctness/corpus/contractdrift_py.py",
+     "line": 2,
+     "type": "predicate-side-effect",
+     "description": "Predicate (is*/has*/should*) mutates state or does I/O."
+    },
+    {
+     "id": "contractdrift-07",
+     "file": "benchmarks/correctness/corpus/contractdrift_py.py",
+     "line": 5,
+     "type": "contract-throw",
+     "description": "Function documented never-throws contains a throw."
+    },
+    {
+     "id": "contractdrift-08",
+     "file": "benchmarks/correctness/corpus/contractdrift_py.py",
+     "line": 12,
+     "type": "validator-truthy",
+     "description": "Validator returns non-boolean truthy (1/\"yes\") instead of boolean."
+    },
+    {
+     "id": "resourceleak-01",
+     "file": "benchmarks/correctness/corpus/resourceleak_js.js",
+     "line": 2,
+     "type": "timer-leak",
+     "description": "setInterval/setTimeout handle never cleared."
+    },
+    {
+     "id": "resourceleak-03",
+     "file": "benchmarks/correctness/corpus/resourceleak_js.js",
+     "line": 8,
+     "type": "listener-leak",
+     "description": "Event listener added with no matching removal."
+    },
+    {
+     "id": "resourceleak-04",
+     "file": "benchmarks/correctness/corpus/resourceleak_js.js",
+     "line": 10,
+     "type": "unclosed-handle",
+     "description": "Acquired connection/handle never released or closed."
+    },
+    {
+     "id": "clockassumption-01",
+     "file": "benchmarks/correctness/corpus/clockassumption_js.js",
+     "line": 3,
+     "type": "wall-clock-branch",
+     "description": "Authorization/flow branch driven directly by wall clock."
+    },
+    {
+     "id": "clockassumption-02",
+     "file": "benchmarks/correctness/corpus/clockassumption_js.js",
+     "line": 7,
+     "type": "hardcoded-date",
+     "description": "Hardcoded date literal drives behavior."
+    },
+    {
+     "id": "clockassumption-03",
+     "file": "benchmarks/correctness/corpus/clockassumption_js.js",
+     "line": 7,
+     "type": "wall-clock-branch",
+     "description": "Authorization/flow branch driven directly by wall clock."
+    },
+    {
+     "id": "clockassumption-04",
+     "file": "benchmarks/correctness/corpus/clockassumption_js.js",
+     "line": 10,
+     "type": "timer-correctness",
+     "description": "Sleep/poll used as a correctness signal (await readiness)."
+    },
+    {
+     "id": "clockassumption-05",
+     "file": "benchmarks/correctness/corpus/clockassumption_py.py",
+     "line": 2,
+     "type": "tz-naive-datetime",
+     "description": "Naive datetime.now()/today() used for expiry math."
+    },
+    {
+     "id": "clockassumption-06",
+     "file": "benchmarks/correctness/corpus/clockassumption_py.py",
+     "line": 3,
+     "type": "hardcoded-date",
+     "description": "Hardcoded date literal drives behavior."
+    },
+    {
+     "id": "clockassumption-07",
+     "file": "benchmarks/correctness/corpus/clockassumption_py.py",
+     "line": 5,
+     "type": "timer-correctness",
+     "description": "Sleep/poll used as a correctness signal (await readiness)."
+    },
+    {
+     "id": "testintegrity-01",
+     "file": "benchmarks/correctness/corpus/correctness.test.js",
+     "line": 1,
+     "type": "mocked-unit-under-test",
+     "description": "Test mocks the very unit it claims to test."
+    },
+    {
+     "id": "testintegrity-02",
+     "file": "benchmarks/correctness/corpus/correctness.test.js",
+     "line": 6,
+     "type": "assertion-free-test",
+     "description": "Test block contains no assertion."
+    },
+    {
+     "id": "testintegrity-03",
+     "file": "benchmarks/correctness/corpus/correctness.test.js",
+     "line": 9,
+     "type": "snapshot-only-test",
+     "description": "Test asserts only a snapshot with no semantic check."
+    },
+    {
+     "id": "testintegrity-04",
+     "file": "benchmarks/correctness/corpus/correctness.test.js",
+     "line": 17,
+     "type": "swallowed-error-in-test",
+     "description": "Test swallows exceptions via empty catch/except-pass."
+    },
+    {
+     "id": "testintegrity-05",
+     "file": "benchmarks/correctness/corpus/test_correctness.py",
+     "line": 4,
+     "type": "assertion-free-test",
+     "description": "Test block contains no assertion."
+    },
+    {
+     "id": "testintegrity-06",
+     "file": "benchmarks/correctness/corpus/test_correctness.py",
+     "line": 9,
+     "type": "mocked-unit-under-test",
+     "description": "Test mocks the very unit it claims to test."
+    },
+    {
+     "id": "testintegrity-07",
+     "file": "benchmarks/correctness/corpus/test_correctness.py",
+     "line": 18,
+     "type": "swallowed-error-in-test",
+     "description": "Test swallows exceptions via empty catch/except-pass."
+    },
+    {
+     "id": "testintegrity-09",
+     "file": "benchmarks/correctness/corpus/test_correctness.py",
+     "line": 23,
+     "type": "snapshot-only-test",
+     "description": "Test asserts only a snapshot with no semantic check."
+    },
+    {
+     "id": "testintegrity-10",
+     "file": "benchmarks/correctness/corpus/test_correctness.py",
+     "line": 20,
+     "type": "tautological-assert",
+     "description": "assert True always passes; test_risky certifies nothing."
+    }
+   ],
+   "provenance": {
+    "carried": "unchanged from scores-correctness-jspy.json"
+   }
+  },
+  {
+   "tool": "sonarqube",
+   "tp": 5,
+   "fp": 3,
+   "fn": 62,
+   "precision": 0.625,
+   "recall": 0.07462686567164178,
+   "f1": 0.13333333333333333,
+   "tpDetails": [
+    {
+     "file": "benchmarks/correctness/corpus/cost_js.js",
+     "line": 8,
+     "type": "uncapped-retry",
+     "gt": "cost-03"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/kepler_js.js",
+     "line": 17,
+     "type": "unreachable-code",
+     "gt": "kepler-05"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/kepler_js.js",
+     "line": 22,
+     "type": "nan-compare",
+     "gt": "kepler-07"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/kepler_js.js",
+     "line": 25,
+     "type": "typeof-typo",
+     "gt": "kepler-08"
+    },
+    {
+     "file": "benchmarks/correctness/corpus/kepler_py.py",
+     "line": 15,
+     "type": "return-in-finally",
+     "gt": "kepler-13"
+    }
+   ],
+   "fpDetails": [
+    {
+     "file": "benchmarks/correctness/corpus/kepler_py.py",
+     "line": 15,
+     "type": "python:S2711",
+     "description": "Remove this use of \"return\"."
+    },
+    {
+     "file": "benchmarks/correctness/corpus/privacy_js.js",
+     "line": 9,
+     "type": "unreachable-code",
+     "description": "Unreachable code."
+    },
+    {
+     "file": "benchmarks/correctness/corpus/privacy_py.py",
+     "line": 3,
+     "type": "python:S2711",
+     "description": "Remove this use of \"return\"."
+    }
+   ],
+   "fnDetails": [
+    {
+     "id": "kepler-01",
+     "file": "benchmarks/correctness/corpus/kepler_js.js",
+     "line": 4,
+     "type": "swallowed-error",
+     "description": "Empty catch block silently discards the error."
+    },
+    {
+     "id": "kepler-02",
+     "file": "benchmarks/correctness/corpus/kepler_js.js",
+     "line": 6,
+     "type": "off-by-one",
+     "description": "Loop uses <= against .length, reading one past the end."
+    },
+    {
+     "id": "kepler-03",
+     "file": "benchmarks/correctness/corpus/kepler_js.js",
+     "line": 9,
+     "type": "loose-equality",
+     "description": "== comparison invites type coercion surprises."
+    },
+    {
+     "id": "kepler-04",
+     "file": "benchmarks/correctness/corpus/kepler_js.js",
+     "line": 12,
+     "type": "parseint-radix",
+     "description": "parseInt without radix can parse as octal/hex."
+    },
+    {
+     "id": "kepler-06",
+     "file": "benchmarks/correctness/corpus/kepler_js.js",
+     "line": 19,
+     "type": "dead-async",
+     "description": "async function with no await does not need to be async."
+    },
+    {
+     "id": "kepler-09",
+     "file": "benchmarks/correctness/corpus/kepler_py.py",
+     "line": 2,
+     "type": "mutable-default",
+     "description": "Mutable default argument shared across Python calls."
+    },
+    {
+     "id": "kepler-10",
+     "file": "benchmarks/correctness/corpus/kepler_py.py",
+     "line": 7,
+     "type": "bare-except",
+     "description": "Bare except swallows every Python exception including system ones."
+    },
+    {
+     "id": "kepler-11",
+     "file": "benchmarks/correctness/corpus/kepler_py.py",
+     "line": 7,
+     "type": "swallowed-error",
+     "description": "Empty catch block silently discards the error."
+    },
+    {
+     "id": "kepler-12",
+     "file": "benchmarks/correctness/corpus/kepler_py.py",
+     "line": 9,
+     "type": "is-compare",
+     "description": "is used for value comparison instead of identity."
+    },
+    {
+     "id": "concurrency-01",
+     "file": "benchmarks/correctness/corpus/concurrency_js.js",
+     "line": 2,
+     "type": "check-then-act",
+     "description": "Guard check and mutating act are not atomic."
+    },
+    {
+     "id": "concurrency-02",
+     "file": "benchmarks/correctness/corpus/concurrency_js.js",
+     "line": 3,
+     "type": "shared-mutation",
+     "description": "Write to shared/module-level or cross-scope state."
+    },
+    {
+     "id": "concurrency-03",
+     "file": "benchmarks/correctness/corpus/concurrency_js.js",
+     "line": 6,
+     "type": "missing-await",
+     "description": "Async call left floating without await in an async flow."
+    },
+    {
+     "id": "concurrency-04",
+     "file": "benchmarks/correctness/corpus/concurrency_js.js",
+     "line": 9,
+     "type": "shared-mutation",
+     "description": "Write to shared/module-level or cross-scope state."
+    },
+    {
+     "id": "concurrency-05",
+     "file": "benchmarks/correctness/corpus/concurrency_py.py",
+     "line": 2,
+     "type": "check-then-act",
+     "description": "Guard check and mutating act are not atomic."
+    },
+    {
+     "id": "concurrency-06",
+     "file": "benchmarks/correctness/corpus/concurrency_py.py",
+     "line": 3,
+     "type": "shared-mutation",
+     "description": "Write to shared/module-level or cross-scope state."
+    },
+    {
+     "id": "concurrency-07",
+     "file": "benchmarks/correctness/corpus/concurrency_py.py",
+     "line": 5,
+     "type": "missing-await",
+     "description": "Async call left floating without await in an async flow."
+    },
+    {
+     "id": "concurrency-08",
+     "file": "benchmarks/correctness/corpus/concurrency_py.py",
+     "line": 7,
+     "type": "shared-mutation",
+     "description": "Write to shared/module-level or cross-scope state."
+    },
+    {
+     "id": "privacy-01",
+     "file": "benchmarks/correctness/corpus/privacy_js.js",
+     "line": 3,
+     "type": "object-in-log",
+     "description": "Whole request/user object passed to a log sink."
+    },
+    {
+     "id": "privacy-02",
+     "file": "benchmarks/correctness/corpus/privacy_js.js",
+     "line": 6,
+     "type": "error-to-client",
+     "description": "Raw error or stack sent to the client response."
+    },
+    {
+     "id": "privacy-03",
+     "file": "benchmarks/correctness/corpus/privacy_js.js",
+     "line": 8,
+     "type": "db-row-in-error",
+     "description": "Raw DB rows interpolated into an error message."
+    },
+    {
+     "id": "privacy-04",
+     "file": "benchmarks/correctness/corpus/privacy_js.js",
+     "line": 9,
+     "type": "pii-in-log",
+     "description": "Email/SSN/card-shaped literal written to a log sink."
+    },
+    {
+     "id": "privacy-05",
+     "file": "benchmarks/correctness/corpus/privacy_py.py",
+     "line": 2,
+     "type": "object-in-log",
+     "description": "Whole request/user object passed to a log sink."
+    },
+    {
+     "id": "privacy-06",
+     "file": "benchmarks/correctness/corpus/privacy_py.py",
+     "line": 3,
+     "type": "error-to-client",
+     "description": "Raw error or stack sent to the client response."
+    },
+    {
+     "id": "privacy-07",
+     "file": "benchmarks/correctness/corpus/privacy_py.py",
+     "line": 4,
+     "type": "db-row-in-error",
+     "description": "Raw DB rows interpolated into an error message."
+    },
+    {
+     "id": "privacy-08",
+     "file": "benchmarks/correctness/corpus/privacy_py.py",
+     "line": 5,
+     "type": "pii-in-log",
+     "description": "Email/SSN/card-shaped literal written to a log sink."
+    },
+    {
+     "id": "cost-01",
+     "file": "benchmarks/correctness/corpus/cost_js.js",
+     "line": 3,
+     "type": "paid-call-in-loop",
+     "description": "Billable/network call issued per loop iteration."
+    },
+    {
+     "id": "cost-02",
+     "file": "benchmarks/correctness/corpus/cost_js.js",
+     "line": 6,
+     "type": "unpaginated-list",
+     "description": "List/scan API called with no pagination tokens."
+    },
+    {
+     "id": "cost-04",
+     "file": "benchmarks/correctness/corpus/cost_js.js",
+     "line": 9,
+     "type": "paid-call-in-loop",
+     "description": "Billable/network call issued per loop iteration."
+    },
+    {
+     "id": "cost-05",
+     "file": "benchmarks/correctness/corpus/cost_js.js",
+     "line": 14,
+     "type": "unguarded-recursion",
+     "description": "Recursive call with no depth guard or base case."
+    },
+    {
+     "id": "cost-06",
+     "file": "benchmarks/correctness/corpus/cost_py.py",
+     "line": 3,
+     "type": "paid-call-in-loop",
+     "description": "Billable/network call issued per loop iteration."
+    },
+    {
+     "id": "cost-07",
+     "file": "benchmarks/correctness/corpus/cost_py.py",
+     "line": 5,
+     "type": "unpaginated-list",
+     "description": "List/scan API called with no pagination tokens."
+    },
+    {
+     "id": "cost-08",
+     "file": "benchmarks/correctness/corpus/cost_py.py",
+     "line": 8,
+     "type": "uncapped-retry",
+     "description": "Unbounded retry loop with no attempt cap or backoff."
+    },
+    {
+     "id": "cost-09",
+     "file": "benchmarks/correctness/corpus/cost_py.py",
+     "line": 9,
+     "type": "paid-call-in-loop",
+     "description": "Billable/network call issued per loop iteration."
+    },
+    {
+     "id": "cost-10",
+     "file": "benchmarks/correctness/corpus/cost_py.py",
+     "line": 13,
+     "type": "unguarded-recursion",
+     "description": "Recursive call with no depth guard or base case."
+    },
+    {
+     "id": "contractdrift-01",
+     "file": "benchmarks/correctness/corpus/contractdrift_js.js",
+     "line": 2,
+     "type": "predicate-side-effect",
+     "description": "Predicate (is*/has*/should*) mutates state or does I/O."
+    },
+    {
+     "id": "contractdrift-02",
+     "file": "benchmarks/correctness/corpus/contractdrift_js.js",
+     "line": 7,
+     "type": "contract-throw",
+     "description": "Function documented never-throws contains a throw."
+    },
+    {
+     "id": "contractdrift-03",
+     "file": "benchmarks/correctness/corpus/contractdrift_js.js",
+     "line": 12,
+     "type": "contract-write",
+     "description": "Function documented read-only/pure performs a write."
+    },
+    {
+     "id": "contractdrift-04",
+     "file": "benchmarks/correctness/corpus/contractdrift_js.js",
+     "line": 17,
+     "type": "contract-returns",
+     "description": "@returns-documented function has no value-returning path."
+    },
+    {
+     "id": "contractdrift-05",
+     "file": "benchmarks/correctness/corpus/contractdrift_js.js",
+     "line": 21,
+     "type": "validator-truthy",
+     "description": "Validator returns non-boolean truthy (1/\"yes\") instead of boolean."
+    },
+    {
+     "id": "contractdrift-06",
+     "file": "benchmarks/correctness/corpus/contractdrift_py.py",
+     "line": 2,
+     "type": "predicate-side-effect",
+     "description": "Predicate (is*/has*/should*) mutates state or does I/O."
+    },
+    {
+     "id": "contractdrift-07",
+     "file": "benchmarks/correctness/corpus/contractdrift_py.py",
+     "line": 5,
+     "type": "contract-throw",
+     "description": "Function documented never-throws contains a throw."
+    },
+    {
+     "id": "contractdrift-08",
+     "file": "benchmarks/correctness/corpus/contractdrift_py.py",
+     "line": 12,
+     "type": "validator-truthy",
+     "description": "Validator returns non-boolean truthy (1/\"yes\") instead of boolean."
+    },
+    {
+     "id": "resourceleak-01",
+     "file": "benchmarks/correctness/corpus/resourceleak_js.js",
+     "line": 2,
+     "type": "timer-leak",
+     "description": "setInterval/setTimeout handle never cleared."
+    },
+    {
+     "id": "resourceleak-03",
+     "file": "benchmarks/correctness/corpus/resourceleak_js.js",
+     "line": 8,
+     "type": "listener-leak",
+     "description": "Event listener added with no matching removal."
+    },
+    {
+     "id": "resourceleak-04",
+     "file": "benchmarks/correctness/corpus/resourceleak_js.js",
+     "line": 10,
+     "type": "unclosed-handle",
+     "description": "Acquired connection/handle never released or closed."
+    },
+    {
+     "id": "resourceleak-05",
+     "file": "benchmarks/correctness/corpus/resourceleak_py.py",
+     "line": 3,
+     "type": "open-leak",
+     "description": "Python open() without with-block or close()."
+    },
+    {
+     "id": "clockassumption-01",
+     "file": "benchmarks/correctness/corpus/clockassumption_js.js",
+     "line": 3,
+     "type": "wall-clock-branch",
+     "description": "Authorization/flow branch driven directly by wall clock."
+    },
+    {
+     "id": "clockassumption-02",
+     "file": "benchmarks/correctness/corpus/clockassumption_js.js",
+     "line": 7,
+     "type": "hardcoded-date",
+     "description": "Hardcoded date literal drives behavior."
+    },
+    {
+     "id": "clockassumption-03",
+     "file": "benchmarks/correctness/corpus/clockassumption_js.js",
+     "line": 7,
+     "type": "wall-clock-branch",
+     "description": "Authorization/flow branch driven directly by wall clock."
+    },
+    {
+     "id": "clockassumption-04",
+     "file": "benchmarks/correctness/corpus/clockassumption_js.js",
+     "line": 10,
+     "type": "timer-correctness",
+     "description": "Sleep/poll used as a correctness signal (await readiness)."
+    },
+    {
+     "id": "clockassumption-05",
+     "file": "benchmarks/correctness/corpus/clockassumption_py.py",
+     "line": 2,
+     "type": "tz-naive-datetime",
+     "description": "Naive datetime.now()/today() used for expiry math."
+    },
+    {
+     "id": "clockassumption-06",
+     "file": "benchmarks/correctness/corpus/clockassumption_py.py",
+     "line": 3,
+     "type": "hardcoded-date",
+     "description": "Hardcoded date literal drives behavior."
+    },
+    {
+     "id": "clockassumption-07",
+     "file": "benchmarks/correctness/corpus/clockassumption_py.py",
+     "line": 5,
+     "type": "timer-correctness",
+     "description": "Sleep/poll used as a correctness signal (await readiness)."
+    },
+    {
+     "id": "testintegrity-01",
+     "file": "benchmarks/correctness/corpus/correctness.test.js",
+     "line": 1,
+     "type": "mocked-unit-under-test",
+     "description": "Test mocks the very unit it claims to test."
+    },
+    {
+     "id": "testintegrity-02",
+     "file": "benchmarks/correctness/corpus/correctness.test.js",
+     "line": 6,
+     "type": "assertion-free-test",
+     "description": "Test block contains no assertion."
+    },
+    {
+     "id": "testintegrity-03",
+     "file": "benchmarks/correctness/corpus/correctness.test.js",
+     "line": 9,
+     "type": "snapshot-only-test",
+     "description": "Test asserts only a snapshot with no semantic check."
+    },
+    {
+     "id": "testintegrity-04",
+     "file": "benchmarks/correctness/corpus/correctness.test.js",
+     "line": 17,
+     "type": "swallowed-error-in-test",
+     "description": "Test swallows exceptions via empty catch/except-pass."
+    },
+    {
+     "id": "testintegrity-05",
+     "file": "benchmarks/correctness/corpus/test_correctness.py",
+     "line": 4,
+     "type": "assertion-free-test",
+     "description": "Test block contains no assertion."
+    },
+    {
+     "id": "testintegrity-06",
+     "file": "benchmarks/correctness/corpus/test_correctness.py",
+     "line": 9,
+     "type": "mocked-unit-under-test",
+     "description": "Test mocks the very unit it claims to test."
+    },
+    {
+     "id": "testintegrity-07",
+     "file": "benchmarks/correctness/corpus/test_correctness.py",
+     "line": 18,
+     "type": "swallowed-error-in-test",
+     "description": "Test swallows exceptions via empty catch/except-pass."
+    },
+    {
+     "id": "testintegrity-09",
+     "file": "benchmarks/correctness/corpus/test_correctness.py",
+     "line": 23,
+     "type": "snapshot-only-test",
+     "description": "Test asserts only a snapshot with no semantic check."
+    },
+    {
+     "id": "testintegrity-10",
+     "file": "benchmarks/correctness/corpus/test_correctness.py",
+     "line": 20,
+     "type": "tautological-assert",
+     "description": "assert True always passes; test_risky certifies nothing."
+    }
+   ],
+   "toolVersion": "26.8.0.126808",
+   "provenance": {
+    "carried": "unchanged from scores-correctness-jspy.json"
+   }
+  }
+ ],
+ "misruns": []
+}

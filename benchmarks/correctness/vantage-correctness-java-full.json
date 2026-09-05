@@ -1,0 +1,20 @@
+[
+  {
+    "file": "benchmarks/correctness/correctness-java/CostCorr.java",
+    "line": 13,
+    "type": "ssrf",
+    "description": "[NEBULA] HttpRequest without host allowlist — untrusted cdn (CWE-830)"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-java/CostCorr.java",
+    "line": 29,
+    "type": "ssrf",
+    "description": "[NEBULA] HttpRequest without host allowlist — untrusted cdn (CWE-830)"
+  },
+  {
+    "file": "benchmarks/correctness/correctness-java/PrivacyCorr.java",
+    "line": 13,
+    "type": "xss",
+    "description": "[NEBULA] PrintWriter.print of concatenated HTML without encoding — xss (CWE-79)"
+  }
+]

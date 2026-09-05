@@ -1,0 +1,340 @@
+{
+  "java:S6418": {
+    "rule": {
+      "key": "java:S6418",
+      "repo": "java",
+      "name": "Secrets should not be hard-coded",
+      "createdAt": "2026-08-17T03:16:31+0000",
+      "severity": "BLOCKER",
+      "status": "READY",
+      "isTemplate": false,
+      "tags": [],
+      "sysTags": [
+        "cwe",
+        "cert",
+        "secret",
+        "former-hotspot"
+      ],
+      "lang": "java",
+      "langName": "Java",
+      "params": [
+        {
+          "key": "secretWords",
+          "htmlDesc": "Comma separated list of words identifying potential secrets",
+          "defaultValue": "api[_.-]?key,auth,credential,secret,token",
+          "type": "STRING"
+        },
+        {
+          "key": "randomnessSensibility",
+          "htmlDesc": "Allows to tune the Randomness Sensibility (from 0 to 10)",
+          "defaultValue": "5.0",
+          "type": "STRING"
+        }
+      ],
+      "defaultDebtRemFnType": "CONSTANT_ISSUE",
+      "debtRemFnType": "CONSTANT_ISSUE",
+      "type": "VULNERABILITY",
+      "defaultRemFnType": "CONSTANT_ISSUE",
+      "defaultRemFnBaseEffort": "30min",
+      "remFnType": "CONSTANT_ISSUE",
+      "remFnBaseEffort": "30min",
+      "remFnOverloaded": false,
+      "scope": "MAIN",
+      "isExternal": false,
+      "descriptionSections": [
+        {
+          "key": "root_cause",
+          "content": "<p>Hard-coding secrets in source code or binaries makes it easy for attackers to extract sensitive information, especially in distributed or\nopen-source applications. This practice exposes credentials and tokens, increasing the risk of unauthorized access and data breaches.</p>\n<p>This rule detects variables/fields having a name matching a list of words (secret, token, credential, auth, api[_.-]?key) being assigned a\npseudorandom hard-coded value. The pseudorandomness of the hard-coded value is based on its entropy and the probability to be human-readable. The\nrandomness sensibility can be adjusted if needed. Lower values will detect less random values, raising potentially more false positives.</p>"
+        },
+        {
+          "key": "how_to_fix",
+          "content": "<p>Secrets should be stored in a configuration file that is not committed to the code repository, in a database, or managed by your cloud provider’s\nsecrets management service. If a secret is exposed in the source code, it must be rotated immediately.</p>\n<h3>Code Examples</h3>\n<h4>Noncompliant code example</h4>\n<pre data-diff-id=\"1\" data-diff-type=\"noncompliant\">\nprivate static final String MY_SECRET = \"47828a8dd77ee1eb9dde2d5e93cb221ce8c32b37\";\n\npublic static void main(String[] args) {\n  MyClass.callMyService(MY_SECRET);\n}\n</pre>\n<h4>Compliant solution</h4>\n<p>Using <a href=\"https://github.com/awsdocs/aws-doc-sdk-examples/tree/main/javav2/example_code/secrets-manager\">AWS Secrets Manager</a>:</p>\n<pre data-diff-id=\"1\" data-diff-type=\"compliant\">\nimport software.amazon.awssdk.services.secretsmanager.model.GetSecretValueRequest;\nimport software.amazon.awssdk.services.secretsmanager.model.GetSecretValueResponse;\n\npublic static void main(String[] args) {\n  SecretsManagerClient secretsClient = ...\n  MyClass.doSomething(secretsClient, \"MY_SERVICE_SECRET\");\n}\n\npublic static void doSomething(SecretsManagerClient secretsClient, String secretName) {\n  GetSecretValueRequest valueRequest = GetSecretValueRequest.builder()\n    .secretId(secretName)\n    .build();\n\n  GetSecretValueResponse valueResponse = secretsClient.getSecretValue(valueRequest);\n  String secret = valueResponse.secretString();\n  // do something with the secret\n  MyClass.callMyService(secret);\n}\n</pre>\n<p>Using <a href=\"https://docs.microsoft.com/en-us/azure/key-vault/secrets/quick-create-java?tabs=azure-cli\">Azure Key Vault Secret</a>:</p>\n<pre>\nimport com.azure.identity.DefaultAzureCredentialBuilder;\n\nimport com.azure.security.keyvault.secrets.SecretClient;\nimport com.azure.security.keyvault.secrets.SecretClientBuilder;\nimport com.azure.security.keyvault.secrets.models.KeyVaultSecret;\n\npublic static void main(String[] args) throws InterruptedException, IllegalArgumentException {\n  String keyVaultName = System.getenv(\"KEY_VAULT_NAME\");\n  String keyVaultUri = \"https://\" + keyVaultName + \".vault.azure.net\";\n\n  SecretClient secretClient = new SecretClientBuilder()\n    .vaultUrl(keyVaultUri)\n    .credential(new DefaultAzureCredentialBuilder().build())\n    .buildClient();\n\n  MyClass.doSomething(secretClient, \"MY_SERVICE_SECRET\");\n}\n\npublic static void doSomething(SecretClient secretClient, String secretName) {\n  KeyVaultSecret retrievedSecret = secretClient.getSecret(secretName);\n  String secret = retrievedSecret.getValue(),\n\n  // do something with the secret\n  MyClass.callMyService(secret);\n}\n</pre>"
+        },
+        {
+          "key": "resources",
+          "content": "<ul>\n  <li>OWASP - <a href=\"https://owasp.org/Top10/A07_2021-Identification_and_Authentication_Failures/\">Top 10 2021 Category A7 - Identification and\n  Authentication Failures</a></li>\n  <li>OWASP - <a href=\"https://owasp.org/www-project-top-ten/2017/A2_2017-Broken_Authentication\">Top 10 2017 Category A2 - Broken\n  Authentication</a></li>\n  <li>CWE - <a href=\"https://cwe.mitre.org/data/definitions/798\">CWE-798 - Use of Hard-coded Credentials</a></li>\n  <li>MSC - <a\n  href=\"https://cmu-sei.github.io/secure-coding-standards/sei-cert-oracle-coding-standard-for-java/rules/miscellaneous-msc/msc03-j\">MSC03-J - Never\n  hard code sensitive information</a></li>\n  <li>OWASP - <a href=\"https://owasp.org/www-project-mobile-top-10/2023-risks/m1-improper-credential-usage.html\">Mobile Top 10 2024 Category M1 -\n  Improper Credential Usage</a></li>\n</ul>"
+        }
+      ],
+      "educationPrinciples": [],
+      "updatedAt": "2026-08-17T03:16:31+0000",
+      "cleanCodeAttribute": "TRUSTWORTHY",
+      "cleanCodeAttributeCategory": "RESPONSIBLE",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "BLOCKER"
+        }
+      ]
+    },
+    "actives": []
+  },
+  "java:S2077": {
+    "rule": {
+      "key": "java:S2077",
+      "repo": "java",
+      "name": "SQL queries should not be dynamically formatted",
+      "createdAt": "2026-08-17T03:16:31+0000",
+      "severity": "MAJOR",
+      "status": "READY",
+      "isTemplate": false,
+      "tags": [],
+      "sysTags": [
+        "cwe",
+        "spring",
+        "bad-practice",
+        "cert",
+        "hibernate",
+        "former-hotspot",
+        "sql"
+      ],
+      "lang": "java",
+      "langName": "Java",
+      "params": [],
+      "defaultDebtRemFnType": "CONSTANT_ISSUE",
+      "debtRemFnType": "CONSTANT_ISSUE",
+      "type": "VULNERABILITY",
+      "defaultRemFnType": "CONSTANT_ISSUE",
+      "defaultRemFnBaseEffort": "20min",
+      "remFnType": "CONSTANT_ISSUE",
+      "remFnBaseEffort": "20min",
+      "remFnOverloaded": false,
+      "scope": "MAIN",
+      "isExternal": false,
+      "descriptionSections": [
+        {
+          "key": "introduction",
+          "content": "<p>Dynamically building SQL query strings can result in broken SQL syntax and open SQL injection attacks.</p>"
+        },
+        {
+          "key": "how_to_fix",
+          "content": "<p>The following code builds a SQL query by concatenating a value directly into the query string.</p>\n<h4>Noncompliant code example</h4>\n<pre data-diff-id=\"1\" data-diff-type=\"noncompliant\">\npublic User getUser(Connection con, String user) throws SQLException {\n\n  Statement stmt1 = null;\n  Statement stmt2 = null;\n  PreparedStatement pstmt;\n  try {\n    stmt1 = con.createStatement();\n    ResultSet rs1 = stmt1.executeQuery(\"GETDATE()\"); // No issue; hardcoded query\n\n    stmt2 = con.createStatement();\n    ResultSet rs2 = stmt2.executeQuery(\"select FNAME, LNAME, SSN \" +\n                 \"from USERS where UNAME=\" + user);  // Noncompliant\n\n    pstmt = con.prepareStatement(\"select FNAME, LNAME, SSN \" +\n                 \"from USERS where UNAME=\" + user);  // Noncompliant\n    ResultSet rs3 = pstmt.executeQuery();\n\n    //...\n}\n\npublic User getUserHibernate(org.hibernate.Session session, String data) {\n\n  org.hibernate.Query query = session.createQuery(\n            \"FROM students where fname = \" + data);  // Noncompliant\n  // ...\n}\n</pre>\n<h4>Compliant solution</h4>\n<pre data-diff-id=\"1\" data-diff-type=\"compliant\">\npublic User getUser(Connection con, String user) throws SQLException {\n\n  Statement stmt1 = null;\n  PreparedStatement pstmt = null;\n  String query = \"select FNAME, LNAME, SSN \" +\n                 \"from USERS where UNAME=?\"\n  try {\n    stmt1 = con.createStatement();\n    ResultSet rs1 = stmt1.executeQuery(\"GETDATE()\");\n\n    pstmt = con.prepareStatement(query);\n    pstmt.setString(1, user);\n    ResultSet rs2 = pstmt.executeQuery();\n\n    //...\n  }\n}\n\npublic User getUserHibernate(org.hibernate.Session session, String data) {\n\n  org.hibernate.Query query =  session.createQuery(\"FROM students where fname = ?\");\n  query = query.setParameter(0,data);  // Good; Parameter binding escapes all input\n</pre>"
+        },
+        {
+          "key": "resources",
+          "content": "<h3>Articles &amp; blog posts</h3>\n<ul>\n  <li>Derived from FindSecBugs rules <a href=\"https://h3xstream.github.io/find-sec-bugs/bugs.htm#SQL_INJECTION_JPA\">Potential SQL/JPQL Injection\n  (JPA)</a>, <a href=\"https://h3xstream.github.io/find-sec-bugs/bugs.htm#SQL_INJECTION_JDO\">Potential SQL/JDOQL Injection (JDO)</a>, <a\n  href=\"https://h3xstream.github.io/find-sec-bugs/bugs.htm#SQL_INJECTION_HIBERNATE\">Potential SQL/HQL Injection (Hibernate)</a></li>\n</ul>\n<h3>Standards</h3>\n<ul>\n  <li>OWASP - <a href=\"https://owasp.org/Top10/A03_2021-Injection/\">Top 10 2021 Category A3 - Injection</a></li>\n  <li>OWASP - <a href=\"https://owasp.org/www-project-top-ten/2017/A1_2017-Injection\">Top 10 2017 Category A1 - Injection</a></li>\n  <li>CWE - <a href=\"https://cwe.mitre.org/data/definitions/89\">CWE-89 - Improper Neutralization of Special Elements used in an SQL Command</a></li>\n  <li>CWE - <a href=\"https://cwe.mitre.org/data/definitions/943\">CWE-943 - Improper Neutralization of Special Elements in Data Query Logic</a></li>\n  <li><a\n  href=\"https://cmu-sei.github.io/secure-coding-standards/sei-cert-oracle-coding-standard-for-java/rules/input-validation-and-data-sanitization-ids/ids00-j\">CERT, IDS00-J.</a> - Prevent SQL injection</li>\n</ul>"
+        },
+        {
+          "key": "root_cause",
+          "content": "<p>When SQL queries are constructed by concatenating or formatting user-supplied values directly into the query string, the structure of the query\nitself can be altered by a malicious input. This rule flags calls to SQL execution functions where the query string is built using string\nconcatenation or format operators rather than parameterized queries or prepared statements. Unlike rule <a href='/coding_rules#rule_key=javasecurity%3AS3649'>S3649</a>, this rule does not perform\ntaint analysis — it flags all dynamically formatted SQL queries as a potential risk regardless of the data source.</p>\n<h3>What is the potential impact?</h3>\n<h4>SQL injection</h4>\n<p>If any part of a dynamically formatted query string originates from untrusted input, an attacker can manipulate the query to read, modify, or\ndelete data they should not have access to, bypass authentication checks, or in some configurations execute operating system commands.</p>"
+        }
+      ],
+      "educationPrinciples": [],
+      "updatedAt": "2026-08-17T03:16:31+0000",
+      "cleanCodeAttribute": "COMPLETE",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "MEDIUM"
+        },
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ]
+    },
+    "actives": []
+  },
+  "java:S4790": {
+    "rule": {
+      "key": "java:S4790",
+      "repo": "java",
+      "name": "Weak hashing algorithms should not be used",
+      "createdAt": "2026-08-17T03:16:31+0000",
+      "severity": "CRITICAL",
+      "status": "READY",
+      "isTemplate": false,
+      "tags": [],
+      "sysTags": [
+        "cwe",
+        "former-hotspot"
+      ],
+      "lang": "java",
+      "langName": "Java",
+      "params": [],
+      "defaultDebtRemFnType": "CONSTANT_ISSUE",
+      "debtRemFnType": "CONSTANT_ISSUE",
+      "type": "VULNERABILITY",
+      "defaultRemFnType": "CONSTANT_ISSUE",
+      "defaultRemFnBaseEffort": "30min",
+      "remFnType": "CONSTANT_ISSUE",
+      "remFnBaseEffort": "30min",
+      "remFnOverloaded": false,
+      "scope": "MAIN",
+      "isExternal": false,
+      "descriptionSections": [
+        {
+          "key": "introduction",
+          "content": "<p>Using a weak hashing algorithm to protect sensitive data can compromise the security guarantees the hash is meant to provide.</p>"
+        },
+        {
+          "key": "resources",
+          "content": "<h3>Documentation</h3>\n<ul>\n  <li>OWASP CheatSheet - <a href=\"https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html\">Password Storage Cheat\n  Sheet</a></li>\n</ul>\n<h3>Standards</h3>\n<ul>\n  <li>OWASP - <a href=\"https://owasp.org/Top10/A02_2021-Cryptographic_Failures/\">Top 10 2021 Category A2 - Cryptographic Failures</a></li>\n  <li>OWASP - <a href=\"https://owasp.org/www-project-top-ten/2017/A3_2017-Sensitive_Data_Exposure\">Top 10 2017 Category A3 - Sensitive Data\n  Exposure</a></li>\n  <li>OWASP - <a href=\"https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration\">Top 10 2017 Category A6 - Security\n  Misconfiguration</a></li>\n  <li>CWE - <a href=\"https://cwe.mitre.org/data/definitions/1240\">CWE-1240 - Use of a Risky Cryptographic Primitive</a></li>\n</ul>"
+        },
+        {
+          "key": "root_cause",
+          "content": "<p>Cryptographic hash algorithms such as MD2, MD4, MD5, MD6, HAVAL-128, DSA (which uses SHA-1), RIPEMD, RIPEMD-128, RIPEMD-160, and SHA-1 are no\nlonger considered secure, because it is computationally feasible to find two different inputs that produce the same hash output — a collision. Message\nauthentication code (MAC) algorithms such as HMAC-MD5 or HMAC-SHA1 use these weak hash functions as building blocks and are likewise considered legacy\nalgorithms. When a weak hashing algorithm is used to protect sensitive data — such as storing passwords, generating security tokens, or verifying data\nintegrity — its weakness can be exploited to defeat that protection.</p>\n<h3>What is the potential impact?</h3>\n<h4>Breach of confidentiality</h4>\n<p>When weak hashing is used for password storage or security tokens, an attacker who obtains the hashed values can recover the original data more\neasily through brute force or precomputed (rainbow table) attacks.</p>\n<h4>Data integrity compromise</h4>\n<p>When weak hashing is used to verify the integrity of data or downloaded files, an attacker can craft a different input that produces the same hash,\nallowing them to substitute malicious content without detection.</p>"
+        },
+        {
+          "key": "how_to_fix",
+          "content": "<p>To hash passwords or other sensitive data, use a slow, memory-hard algorithm specifically designed for that purpose. In order of preference:\n<code>Argon2</code>, <code>scrypt</code>, <code>bcrypt</code>, or <code>PBKDF2</code>. These algorithms make brute-force and rainbow-table attacks\ncomputationally expensive.</p>\n<p>For non-sensitive use cases such as data integrity or fingerprinting, use a modern cryptographic hash function such as <code>SHA-256</code>,\n<code>SHA-512</code>, or <code>SHA-3</code>.</p>\n\n<p>The following noncompliant example uses a weak hashing algorithm that is vulnerable to collision and preimage attacks.</p>\n<h4>Noncompliant code example</h4>\n<pre data-diff-id=\"1\" data-diff-type=\"noncompliant\">\nMessageDigest md1 = MessageDigest.getInstance(\"SHA\");  // Noncompliant: SHA is not a standard name, for most security providers it's an alias of SHA-1\nMessageDigest md2 = MessageDigest.getInstance(\"SHA1\");  // Noncompliant\n</pre>\n<h4>Compliant solution</h4>\n<pre data-diff-id=\"1\" data-diff-type=\"compliant\">\nMessageDigest md1 = MessageDigest.getInstance(\"SHA-512\");\n</pre>"
+        }
+      ],
+      "educationPrinciples": [],
+      "updatedAt": "2026-08-17T03:16:31+0000",
+      "cleanCodeAttribute": "TRUSTWORTHY",
+      "cleanCodeAttributeCategory": "RESPONSIBLE",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "HIGH"
+        }
+      ]
+    },
+    "actives": []
+  },
+  "java:S2245": {
+    "rule": {
+      "key": "java:S2245",
+      "repo": "java",
+      "name": "Pseudorandom number generators (PRNGs) should not be used in security contexts",
+      "createdAt": "2026-08-17T03:16:31+0000",
+      "severity": "MAJOR",
+      "status": "READY",
+      "isTemplate": false,
+      "tags": [],
+      "sysTags": [
+        "cwe",
+        "former-hotspot"
+      ],
+      "lang": "java",
+      "langName": "Java",
+      "params": [],
+      "defaultDebtRemFnType": "CONSTANT_ISSUE",
+      "debtRemFnType": "CONSTANT_ISSUE",
+      "type": "VULNERABILITY",
+      "defaultRemFnType": "CONSTANT_ISSUE",
+      "defaultRemFnBaseEffort": "10min",
+      "remFnType": "CONSTANT_ISSUE",
+      "remFnBaseEffort": "10min",
+      "remFnOverloaded": false,
+      "scope": "MAIN",
+      "isExternal": false,
+      "descriptionSections": [
+        {
+          "key": "root_cause",
+          "content": "<p>When software generates predictable values in a context requiring unpredictability, an attacker who knows or can guess the internal state of the\nPRNG may predict the next value that will be generated. The rule flags the use of non-cryptographic PRNGs in contexts where a cryptographically secure\npseudorandom number generator (CSPRNG) is required, such as generating encryption keys, tokens, or other secret values.</p>\n<p>As the <code>java.util.Random</code> class relies on a non-cryptographic pseudorandom number generator, this class and the related\n<code>java.lang.Math.random()</code> method should not be used for security-critical applications or for protecting sensitive data. In such contexts,\nthe <code>java.security.SecureRandom</code> class which relies on a CSPRNG should be used instead.</p>\n<h3>What is the potential impact?</h3>\n<h4>Predictable values</h4>\n<p>If an attacker can predict the values generated by a PRNG, they may be able to guess session tokens, encryption keys, password reset links, or\nother secrets, leading to unauthorized access or impersonation.</p>\n<h4>Broken cryptography</h4>\n<p>Using a non-cryptographic PRNG to generate keys or initialization vectors weakens the security of the cryptographic scheme, potentially making it\ntrivially breakable.</p>"
+        },
+        {
+          "key": "how_to_fix",
+          "content": "<p>Use a cryptographically secure pseudorandom number generator (CSPRNG) instead of a non-cryptographic PRNG.</p>\n<h4>Noncompliant code example</h4>\n<pre data-diff-id=\"1\" data-diff-type=\"noncompliant\">\nRandom random = new Random(); // Noncompliant\nbyte bytes[] = new byte[20];\nrandom.nextBytes(bytes);\n</pre>\n<h4>Compliant solution</h4>\n<pre data-diff-id=\"1\" data-diff-type=\"compliant\">\nSecureRandom random = new SecureRandom();\nbyte bytes[] = new byte[20];\nrandom.nextBytes(bytes);\n</pre>"
+        },
+        {
+          "key": "introduction",
+          "content": "<p>Pseudorandom number generators (PRNGs) produce sequences that only approximate true randomness and are not suitable for security-sensitive\ncontexts.</p>"
+        },
+        {
+          "key": "resources",
+          "content": "<h3>Documentation</h3>\n<ul>\n  <li>OWASP - <a href=\"https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html#secure-random-number-generation\">Secure\n  Random Number Generation Cheat Sheet</a></li>\n</ul>\n<h3>Standards</h3>\n<ul>\n  <li>OWASP - <a href=\"https://owasp.org/Top10/A02_2021-Cryptographic_Failures/\">Top 10 2021 Category A2 - Cryptographic Failures</a></li>\n  <li>OWASP - <a href=\"https://owasp.org/www-project-top-ten/2017/A3_2017-Sensitive_Data_Exposure\">Top 10 2017 Category A3 - Sensitive Data\n  Exposure</a></li>\n  <li>CWE - <a href=\"https://cwe.mitre.org/data/definitions/338\">CWE-338 - Use of Cryptographically Weak Pseudo-Random Number Generator\n  (PRNG)</a></li>\n  <li>CWE - <a href=\"https://cwe.mitre.org/data/definitions/330\">CWE-330 - Use of Insufficiently Random Values</a></li>\n  <li>CWE - <a href=\"https://cwe.mitre.org/data/definitions/326\">CWE-326 - Inadequate Encryption Strength</a></li>\n  <li>CWE - <a href=\"https://cwe.mitre.org/data/definitions/1241\">CWE-1241 - Use of Predictable Algorithm in Random Number Generator</a></li>\n  <li>OWASP - <a href=\"https://mas.owasp.org/checklists/MASVS-CRYPTO/\">Mobile AppSec Verification Standard - Cryptography Requirements</a></li>\n  <li>OWASP - <a href=\"https://owasp.org/www-project-mobile-top-10/2016-risks/m5-insufficient-cryptography\">Mobile Top 10 2016 Category M5 -\n  Insufficient Cryptography</a></li>\n  <li>OWASP - <a href=\"https://owasp.org/www-project-mobile-top-10/2023-risks/m10-insufficient-cryptography\">Mobile Top 10 2024 Category M10 -\n  Insufficient Cryptography</a></li>\n  <li><a href=\"https://cmu-sei.github.io/secure-coding-standards/sei-cert-oracle-coding-standard-for-java/rules/miscellaneous-msc/msc02-j\">CERT,\n  MSC02-J.</a> - Generate strong random numbers</li>\n</ul>"
+        }
+      ],
+      "educationPrinciples": [],
+      "updatedAt": "2026-08-17T03:16:31+0000",
+      "cleanCodeAttribute": "TRUSTWORTHY",
+      "cleanCodeAttributeCategory": "RESPONSIBLE",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
+    "actives": []
+  },
+  "java:S2755": {
+    "rule": {
+      "key": "java:S2755",
+      "repo": "java",
+      "name": "XML parsers should not be vulnerable to XXE attacks",
+      "createdAt": "2026-08-17T03:16:31+0000",
+      "severity": "BLOCKER",
+      "status": "READY",
+      "isTemplate": false,
+      "tags": [],
+      "sysTags": [
+        "cwe",
+        "symbolic-execution"
+      ],
+      "lang": "java",
+      "langName": "Java",
+      "params": [],
+      "defaultDebtRemFnType": "CONSTANT_ISSUE",
+      "debtRemFnType": "CONSTANT_ISSUE",
+      "type": "VULNERABILITY",
+      "defaultRemFnType": "CONSTANT_ISSUE",
+      "defaultRemFnBaseEffort": "15min",
+      "remFnType": "CONSTANT_ISSUE",
+      "remFnBaseEffort": "15min",
+      "remFnOverloaded": false,
+      "scope": "MAIN",
+      "isExternal": false,
+      "descriptionSections": [
+        {
+          "key": "how_to_fix",
+          "content": "<p>The following code contains examples of XML parsers that have external entity processing enabled. As a result, the parsers are vulnerable to XXE\nattacks if an attacker can control the XML file that is processed.</p>\n<h4>Noncompliant code example</h4>\n<pre data-diff-id=\"1\" data-diff-type=\"noncompliant\">\nimport javax.xml.XMLConstants;\nimport javax.xml.parsers.DocumentBuilderFactory;\n\npublic void decode() {\n    DocumentBuilderFactory factory = DocumentBuilderFactory.newInstance(); // Noncompliant\n}\n</pre>\n<pre data-diff-id=\"2\" data-diff-type=\"noncompliant\">\nimport javax.xml.stream.XMLInputFactory;\n\npublic void decode() {\n    XMLInputFactory factory = XMLInputFactory.newInstance(); // Noncompliant\n}\n</pre>\n<h4>Compliant solution</h4>\n<p>For <code>DocumentBuilderFactory</code>, <code>SAXParserFactory</code>, <code>TransformerFactory</code>, and <code>SchemaFactory</code> set\n<code>XMLConstants.FEATURE_SECURE_PROCESSING</code> to <code>true</code>.</p>\n<pre data-diff-id=\"1\" data-diff-type=\"compliant\">\nimport javax.xml.XMLConstants;\nimport javax.xml.parsers.DocumentBuilderFactory;\n\npublic void decode() {\n    DocumentBuilderFactory factory = DocumentBuilderFactory.newInstance();\n    factory.setFeature(XMLConstants.FEATURE_SECURE_PROCESSING, true);\n}\n</pre>\n<p>For <code>XMLInputFactory</code> set <code>SUPPORT_DTD</code> to <code>false</code>.</p>\n<pre data-diff-id=\"2\" data-diff-type=\"compliant\">\nimport javax.xml.stream.XMLInputFactory;\n\npublic void decode() {\n    XMLInputFactory factory = XMLInputFactory.newInstance();\n    factory.setProperty(XMLInputFactory.SUPPORT_DTD, false);\n}\n</pre>\n<p>Other combinations of settings are secure, but in general, it is recommendable to use the approaches shown here, as they are the most clear.</p>\n<h3>How does this work?</h3>\n<h4>Disable external entities</h4>\n<p>The most effective approach to prevent XXE vulnerabilities is to disable external entity processing entirely, unless it is explicitly required for\nspecific use cases. By default, XML parsers should be configured to reject the processing of external entities. This can be achieved by setting the\nappropriate properties or options in your XML parser library or framework.</p>\n<p>If external entity processing is necessary for certain scenarios, adopt a whitelisting approach to restrict the entities that can be resolved\nduring XML parsing. Create a list of trusted external entities and disallow all others. This approach ensures that only known and safe entities are\nprocessed.\n  <br>\n  You should rely on features provided by your XML parser to restrict the external entities.</p>\n<h3>Going the extra mile</h3>\n<h4>Disable entity expansion</h4>\n<p>Specifically for <code>DocumentBuilderFactory</code>, it is possible to disable the entity expansion. Note, however, that this does not prevent the\nretrieval of external entities.</p>\n<pre>\nfactory.setExpandEntityReferences(false);\n</pre>",
+          "context": {
+            "displayName": "Java SE",
+            "key": "java_se"
+          }
+        },
+        {
+          "key": "how_to_fix",
+          "content": "<p>The following code contains examples of XML parsers that have external entity processing enabled. As a result, the parsers are vulnerable to XXE\nattacks if an attacker can control the XML file that is processed.</p>\n<h4>Noncompliant code example</h4>\n<pre data-diff-id=\"11\" data-diff-type=\"noncompliant\">\nimport org.jdom2.input.SAXBuilder;\n\npublic void decode() {\n    SAXBuilder builder = new SAXBuilder(); // Noncompliant\n}\n</pre>\n<h4>Compliant solution</h4>\n<pre data-diff-id=\"11\" data-diff-type=\"compliant\">\nimport org.jdom2.input.SAXBuilder;\n\npublic void decode() {\n    SAXBuilder builder = new SAXBuilder();\n    builder.setProperty(XMLConstants.ACCESS_EXTERNAL_DTD, \"\");\n}\n</pre>\n<h3>How does this work?</h3>\n<h4>Disable external entities</h4>\n<p>The most effective approach to prevent XXE vulnerabilities is to disable external entity processing entirely, unless it is explicitly required for\nspecific use cases. By default, XML parsers should be configured to reject the processing of external entities. This can be achieved by setting the\nappropriate properties or options in your XML parser library or framework.</p>\n<p>If external entity processing is necessary for certain scenarios, adopt a whitelisting approach to restrict the entities that can be resolved\nduring XML parsing. Create a list of trusted external entities and disallow all others. This approach ensures that only known and safe entities are\nprocessed.\n  <br>\n  You should rely on features provided by your XML parser to restrict the external entities.</p>",
+          "context": {
+            "displayName": "Jdom2",
+            "key": "jdom2"
+          }
+        },
+        {
+          "key": "introduction",
+          "content": "<p>This vulnerability allows the usage of external entities in XML.</p>"
+        },
+        {
+          "key": "how_to_fix",
+          "content": "<p>The following code contains examples of XML parsers that have external entity processing enabled. As a result, the parsers are vulnerable to XXE\nattacks if an attacker can control the XML file that is processed.</p>\n<h4>Noncompliant code example</h4>\n<pre data-diff-id=\"21\" data-diff-type=\"noncompliant\">\nimport org.dom4j.io.SAXReader;\n\npublic void decode() {\n    SAXReader xmlReader = new SAXReader(); // Noncompliant\n}\n</pre>\n<h4>Compliant solution</h4>\n<pre data-diff-id=\"21\" data-diff-type=\"compliant\">\nimport org.dom4j.io.SAXReader;\n\npublic void decode() {\n    SAXReader xmlReader = new SAXReader();\n    xmlReader.setFeature(\"http://apache.org/xml/features/disallow-doctype-decl\", true);\n}\n</pre>\n<h3>How does this work?</h3>\n<h4>Disable external entities</h4>\n<p>The most effective approach to prevent XXE vulnerabilities is to disable external entity processing entirely, unless it is explicitly required for\nspecific use cases. By default, XML parsers should be configured to reject the processing of external entities. This can be achieved by setting the\nappropriate properties or options in your XML parser library or framework.</p>\n<p>If external entity processing is necessary for certain scenarios, adopt a whitelisting approach to restrict the entities that can be resolved\nduring XML parsing. Create a list of trusted external entities and disallow all others. This approach ensures that only known and safe entities are\nprocessed.\n  <br>\n  You should rely on features provided by your XML parser to restrict the external entities.</p>",
+          "context": {
+            "displayName": "Dom4j",
+            "key": "dom4j"
+          }
+        },
+        {
+          "key": "how_to_fix",
+          "content": "<p>The following code contains examples of XML parsers that have external entity processing enabled. As a result, the parsers are vulnerable to XXE\nattacks if an attacker can control the XML file that is processed.</p>\n<h4>Noncompliant code example</h4>\n<pre data-diff-id=\"31\" data-diff-type=\"noncompliant\">\nimport org.xml.sax.XMLReader;\nimport org.xml.sax.helpers.XMLReaderFactory;\n\npublic void decode() {\n    XMLReader reader = XMLReaderFactory.createXMLReader(); // Noncompliant\n}\n</pre>\n<h4>Compliant solution</h4>\n<p>Set <code>disallow-doctype-decl</code> to <code>true</code>.</p>\n<pre data-diff-id=\"31\" data-diff-type=\"compliant\">\nimport org.xml.sax.XMLReader;\nimport org.xml.sax.helpers.XMLReaderFactory;\n\npublic void decode() {\n    XMLReader reader = XMLReaderFactory.createXMLReader();\n    reader.setFeature(\"http://apache.org/xml/features/disallow-doctype-decl\", true);\n}\n</pre>\n<h3>How does this work?</h3>\n<h4>Disable external entities</h4>\n<p>The most effective approach to prevent XXE vulnerabilities is to disable external entity processing entirely, unless it is explicitly required for\nspecific use cases. By default, XML parsers should be configured to reject the processing of external entities. This can be achieved by setting the\nappropriate properties or options in your XML parser library or framework.</p>\n<p>If external entity processing is necessary for certain scenarios, adopt a whitelisting approach to restrict the entities that can be resolved\nduring XML parsing. Create a list of trusted external entities and disallow all others. This approach ensures that only known and safe entities are\nprocessed.\n  <br>\n  You should rely on features provided by your XML parser to restrict the external entities.</p>",
+          "context": {
+            "displayName": "SAX",
+            "key": "sax"
+          }
+        },
+        {
+          "key": "resources",
+          "content": "<h3>Standards</h3>\n<ul>\n  <li>OWASP - <a href=\"https://owasp.org/Top10/A05_2021-Security_Misconfiguration/\">Top 10 2021 Category A5 - Security Misconfiguration</a></li>\n  <li>OWASP - <a href=\"https://owasp.org/www-project-top-ten/2017/A4_2017-XML_External_Entities_(XXE)\">Top 10 2017 Category A4 - XML External Entities\n  (XXE)</a></li>\n  <li>OWASP - <a href=\"https://owasp.org/www-project-mobile-top-10/2023-risks/m4-insufficient-input-output-validation\">Mobile Top 10 2024 Category M4\n  - Insufficient Input/Output Validation</a></li>\n  <li>OWASP - <a href=\"https://owasp.org/www-project-mobile-top-10/2023-risks/m8-security-misconfiguration\">Mobile Top 10 2024 Category M8 - Security\n  Misconfiguration</a></li>\n  <li>CWE - <a href=\"https://cwe.mitre.org/data/definitions/611\">CWE-611 - Information Exposure Through XML External Entity Reference</a></li>\n  <li>CWE - <a href=\"https://cwe.mitre.org/data/definitions/827\">CWE-827 - Improper Control of Document Type Definition</a></li>\n  <li>STIG Viewer - <a href=\"https://stigviewer.com/stigs/application_security_and_development/2024-12-06/finding/V-222608\">Application Security and\n  Development: V-222608</a> - The application must not be vulnerable to XML-oriented attacks.</li>\n</ul>"
+        },
+        {
+          "key": "root_cause",
+          "content": "<p>External Entity Processing allows for XML parsing with the involvement of external entities. However, when this functionality is enabled without\nproper precautions, it can lead to a vulnerability known as XML External Entity (XXE) attack.</p>\n<h3>What is the potential impact?</h3>\n<h4>Exposing sensitive data</h4>\n<p>One significant danger of XXE vulnerabilities is the potential for sensitive data exposure. By crafting malicious XML payloads, attackers can\nreference external entities that contain sensitive information, such as system files, database credentials, or configuration files. When these\nentities are processed during XML parsing, the attacker can extract the contents and gain unauthorized access to sensitive data. This poses a severe\nthreat to the confidentiality of critical information.</p>\n<h4>Exhausting system resources</h4>\n<p>Another consequence of XXE vulnerabilities is the potential for denial-of-service attacks. By exploiting the ability to include external entities,\nattackers can construct XML payloads that cause resource exhaustion. This can overwhelm the system’s memory, CPU, or other critical resources, leading\nto system unresponsiveness or crashes. A successful DoS attack can disrupt the availability of services and negatively impact the user experience.</p>\n<h4>Forging requests</h4>\n<p>XXE vulnerabilities can also enable Server-Side Request Forgery (SSRF) attacks. By leveraging the ability to include external entities, an attacker\ncan make the vulnerable application send arbitrary requests to other internal or external systems. This can result in unintended actions, such as\nretrieving data from internal resources, scanning internal networks, or attacking other systems. SSRF attacks can lead to severe consequences,\nincluding unauthorized data access, system compromise, or even further exploitation within the network infrastructure.</p>"
+        }
+      ],
+      "educationPrinciples": [],
+      "updatedAt": "2026-08-17T03:16:31+0000",
+      "cleanCodeAttribute": "COMPLETE",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "BLOCKER"
+        }
+      ]
+    },
+    "actives": []
+  }
+}

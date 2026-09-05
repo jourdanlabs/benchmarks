@@ -1,0 +1,95 @@
+[
+  {
+    "key": "6afc9b0b-8456-460b-9e0f-44c333d9360a",
+    "rule": "java:S2189",
+    "severity": "BLOCKER",
+    "component": "waveb-cjava:CostCorr.java",
+    "project": "waveb-cjava",
+    "line": 28,
+    "hash": "6679fa07d5cd0b8180e541cc97b31026",
+    "textRange": {
+      "startLine": 28,
+      "endLine": 32,
+      "startOffset": 8,
+      "endOffset": 9
+    },
+    "flows": [],
+    "status": "OPEN",
+    "message": "Add an end condition to this loop.",
+    "effort": "15min",
+    "debt": "15min",
+    "author": "",
+    "tags": [
+      "symbolic-execution",
+      "cert"
+    ],
+    "creationDate": "2026-09-04T11:21:08+0000",
+    "updateDate": "2026-09-04T11:21:08+0000",
+    "type": "BUG",
+    "scope": "MAIN",
+    "quickFixAvailable": false,
+    "messageFormattings": [],
+    "codeVariants": [],
+    "cleanCodeAttribute": "LOGICAL",
+    "cleanCodeAttributeCategory": "INTENTIONAL",
+    "impacts": [
+      {
+        "softwareQuality": "RELIABILITY",
+        "severity": "BLOCKER"
+      }
+    ],
+    "issueStatus": "OPEN",
+    "prioritizedRule": false,
+    "fromSonarQubeUpdate": false,
+    "internalTags": [],
+    "linkedTicketStatus": "NOT_LINKED"
+  },
+  {
+    "key": "f924b6c6-3f78-4298-8ae5-7c19084f900a",
+    "rule": "java:S2095",
+    "severity": "BLOCKER",
+    "component": "waveb-cjava:ResourceLeakCorr.java",
+    "project": "waveb-cjava",
+    "line": 20,
+    "hash": "a1ed51f45965a846f2cb836762d23633",
+    "textRange": {
+      "startLine": 20,
+      "endLine": 20,
+      "startOffset": 31,
+      "endOffset": 45
+    },
+    "flows": [],
+    "status": "OPEN",
+    "message": "Use try-with-resources or close this \"Stream\" in a \"finally\" clause.",
+    "effort": "5min",
+    "debt": "5min",
+    "author": "",
+    "tags": [
+      "cwe",
+      "symbolic-execution",
+      "leak",
+      "denial-of-service",
+      "cert"
+    ],
+    "creationDate": "2026-09-04T11:21:08+0000",
+    "updateDate": "2026-09-04T11:21:08+0000",
+    "type": "BUG",
+    "scope": "MAIN",
+    "quickFixAvailable": false,
+    "messageFormattings": [],
+    "codeVariants": [],
+    "cleanCodeAttribute": "COMPLETE",
+    "cleanCodeAttributeCategory": "INTENTIONAL",
+    "impacts": [
+      {
+        "softwareQuality": "RELIABILITY",
+        "severity": "BLOCKER"
+      }
+    ],
+    "issueStatus": "OPEN",
+    "prioritizedRule": false,
+    "fromSonarQubeUpdate": false,
+    "internalTags": [],
+    "linkedTicketStatus": "NOT_LINKED"
+  }
+]
